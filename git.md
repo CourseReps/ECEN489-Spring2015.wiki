@@ -143,7 +143,11 @@ Or to do a fast forward merge (Look it up to see when appropriate)
 >git merge existingBranchName
 
 
+The following website provides a good amount of information on using git 
 
+https://www.atlassian.com/git/
+
+Also, because git is so widely used, a google search will provide a plethora of tutorials and examples.  
 
 
 
