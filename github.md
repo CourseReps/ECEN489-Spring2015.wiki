@@ -10,6 +10,10 @@ Still stuck? [Contact Support!](https://github.com/contact)
 
 GitHub is very friendly and responsive community that highly encourages students to continue learning how to code. They even began an initiative to help with this movement by providing many free resources to students! This special [pack](https://education.github.com/) includes free private repositories, software, and many other developer tools.
 
+**GitHub Gist**
+---
+Announced in 2008, GitHub Gist allows users to create mini repositories for small samples of code. This is very similar to Pastebin and allows people to share and edit small chunks without needing to look at the larger amount of source code. This tool is excellent for getting input when stuck.
+
 **Helpful Links:**
 * [GitHub Main Page](https://github.com/)
 * GitHub GUI downloads: [Windows](https://windows.github.com/) and [Mac](https://mac.github.com/)
