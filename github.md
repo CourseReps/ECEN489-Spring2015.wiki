@@ -15,6 +15,7 @@ GitHub is very friendly and responsive community that highly encourages students
 * GitHub GUI downloads: [Windows](https://windows.github.com/) and [Mac](https://mac.github.com/)
 * [GitHub GIST](https://gist.github.com/)
 * [GitHub Education](https://education.github.com/)
+* [Explore](https://github.com/explore)
 * [Help/FAQ](https://help.github.com/)
 * [Contact Support](https://github.com/contact)
 * [Blog](https://github.com/blog)
