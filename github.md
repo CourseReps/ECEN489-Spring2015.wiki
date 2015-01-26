@@ -2,7 +2,7 @@ GitHub is a hosting service for [Git](http://git-scm.com/) repositories. It is v
 
 The GUI can be downloaded here for [WINDOWS](https://windows.github.com/) and here for [MAC](https://mac.github.com/).
 
-Due to Github's versatility, the repositories can also be accessed through outside GUIs designed for Git. These can be found on the Git website under [Windows GUI Clients](http://git-scm.com/download/gui/win). Please notice that some of these have additional costs. With a wide variety of choices, finding the right GUI often comes down to personal preference.
+Due to GitHub's versatility, the repositories can also be accessed through outside GUIs designed for Git. These can be found on the Git website under [Windows GUI Clients](http://git-scm.com/download/gui/win). Please notice that some of these have additional costs. With a wide variety of choices, finding the right GUI often comes down to personal preference.
 
 If stuck on anything involving GitHub that Google results may not be able to solve, GitHub has an excellent [HELP](https://help.github.com/) page including Frequently Answered Questions as well as step-by-step instructions on how to properly work many parts of GitHub including setting up a repository, cloning a repository, or forking a repository.
 
