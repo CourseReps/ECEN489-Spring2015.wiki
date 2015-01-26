@@ -16,12 +16,14 @@ The benefits to Distributed Version Control include:
 * Still allows centralized control of the server "release" version of the project
 
 
-Torvalds Google Talk on Git circa  2007https://www.youtube.com/watch?v=4XpnKHJAok8  
-Well referenced wikipedia page on GIT   http://en.wikipedia.org/wiki/Git_%28software%29#cite_note-kernel_SCM_saga-6
+Torvalds Google Talk on Git circa 2007  
+https://www.youtube.com/watch?v=4XpnKHJAok8  
+Well referenced wikipedia page on GIT   
+http://en.wikipedia.org/wiki/Git_%28software%29#cite_note-kernel_SCM_saga-6
 
 #GET to know GIT  
 
-The following will cover the basics of using GIT via command line on any linux or unix machine or emulation. Please note there are many alternative ways for accomplishing these tasks, and many of these commands can be slightly edited to accomplish more specific goals.
+The following will cover the basics of using GIT via command line on any linux or unix machine. Please note there are many alternative ways for accomplishing these tasks, and many of these commands can be slightly edited to accomplish more specific goals.
 
 ##Initializing 
 
@@ -54,7 +56,7 @@ Your new favorite git command should be
 
 >git status
 
-This command will show you the current state of the repo, files to be added, and files staged for commits. It's good practice to use git status to verify your current state as you go. 
+This command will show you the current state of the repo, files to be added, and files staged for commit. It's good practice to use git status to verify your current state as you go. 
 
 Say we have 2 files in our repo (java1.java and java2.java) that we have edited, but we only want to save java1 to the repo history. We will do this in two different ways.
 
@@ -62,7 +64,7 @@ Say we have 2 files in our repo (java1.java and java2.java) that we have edited,
 
 >git commit -m "committing java1 to history"
 
-or
+or using the '*' wildcard character
 
 >git *.java   
 
@@ -74,6 +76,74 @@ or
 
 
 Both result in the same outcome. This is the basic flow of committing changes. 
+
+##Reviewing History
+
+The following command can be used to view the repo history. 
+
+>git log
+
+This will output the default format of the history, or 
+
+>git log --oneline
+
+This will output each commit as one line. Useful for getting a project overview
+
+##Branching
+
+Another important feature of git is Branching. Branching is essentially creating a separate line of development that can eventually be merged back into master branch. This should be used for adding new features or files to an existing repository.
+
+To see available branches type
+
+>git branch
+
+To create a new branch type 
+
+>git branch newBranchName
+
+To delete a branch (after merging) type 
+
+>git brach -d branchToDelete
+
+Once a branch is created, in order to work on that branch you must check it out. The following command essentially allows you to switch between existing branches. 
+
+>git checkout existingBranchName
+
+Once on a new branch, this is a common workflow 
+ 
+Do your editing
+
+>git add file
+
+>git commit -m "my commit"
+
+Move back to main branch
+
+>git checkout master 
+
+And then merge
+
+>git merge existingBranchName
+
+>git branch -d existingBranchName
+
+
+Or to do a fast forward merge (Look it up to see when appropriate)
+
+>git checkout existingBranchName
+
+>git add file
+
+>git commit -m "my commit"
+
+>git rebase master
+
+>git checkout master
+
+>git merge existingBranchName
+
+
+
 
 
 
