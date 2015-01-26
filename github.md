@@ -4,8 +4,18 @@ The GUI can be downloaded here for [WINDOWS](https://windows.github.com/) and he
 
 Due to Github's versatility, the repositories can also be accessed through outside GUIs designed for Git. These can be found on the Git website under [Windows GUI Clients](http://git-scm.com/download/gui/win). Please notice that some of these have additional costs. With a wide variety of choices, finding the right GUI often comes down to personal preference.
 
-If stuck on anything involving GitHub that Google results may not be able to solve, GitHub has an excellent [HELP](https://help.github.com/) page including Frequently Answered Questions as well as step-by-step instructions on how to properly work many parts of GitHub including setting up a repository, cloning a reposity, or forking a repository.
+If stuck on anything involving GitHub that Google results may not be able to solve, GitHub has an excellent [HELP](https://help.github.com/) page including Frequently Answered Questions as well as step-by-step instructions on how to properly work many parts of GitHub including setting up a repository, cloning a repository, or forking a repository.
 
-Still stuck? [Contact Support](https://github.com/contact)!
+Still stuck? [Contact Support!](https://github.com/contact)
 
-GitHub is very friendly and responsive community that highly encourages students to continue learning how to code. They even began an initiative to help with this movement by providing many free resources to students! This special [pack](https://education.github.com/)] includes free private repositories, software, and many other developer tools.
+GitHub is very friendly and responsive community that highly encourages students to continue learning how to code. They even began an initiative to help with this movement by providing many free resources to students! This special [pack](https://education.github.com/) includes free private repositories, software, and many other developer tools.
+
+**Helpful Links:**
+* [GitHub Main Page](https://github.com/)
+* GitHub GUI downloads: [Windows](https://windows.github.com/) and [Mac](https://mac.github.com/)
+* [GitHub GIST](https://gist.github.com/)
+* [GitHub Education](https://education.github.com/)
+* [Help/FAQ](https://help.github.com/)
+* [Contact Support](https://github.com/contact)
+* [Blog](https://github.com/blog)
+* [Account Help](https://github.com/account/plans)
