@@ -128,21 +128,6 @@ And then merge
 >git branch -d existingBranchName
 
 
-Or to do a fast forward merge (Look it up to see when appropriate)
-
->git checkout existingBranchName
-
->git add file
-
->git commit -m "my commit"
-
->git rebase master
-
->git checkout master
-
->git merge existingBranchName
-
-
 The following website provides a good amount of information on using git 
 
 https://www.atlassian.com/git/
