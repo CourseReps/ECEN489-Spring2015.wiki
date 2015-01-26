@@ -19,3 +19,7 @@ GitHub is very friendly and responsive community that highly encourages students
 * [Contact Support](https://github.com/contact)
 * [Blog](https://github.com/blog)
 * [Account Help](https://github.com/account/plans)
+
+**Outside Resources:**
+* [Google](http://google.com)
+* GitHub for Beginners: [Part 1](http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1) and [Part 2](http://readwrite.com/2013/10/02/github-for-beginners-part-2)
