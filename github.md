@@ -15,6 +15,7 @@ GitHub is very friendly and responsive community that highly encourages students
 Announced in 2008, GitHub Gist allows users to create mini repositories for small samples of code. This is very similar to Pastebin and allows people to share and edit small chunks without needing to look at the larger amount of source code. This tool is excellent for getting input when stuck.
 
 **Helpful Links:**
+---
 * [GitHub Main Page](https://github.com/)
 * GitHub GUI downloads: [Windows](https://windows.github.com/) and [Mac](https://mac.github.com/)
 * [GitHub GIST](https://gist.github.com/)
@@ -26,6 +27,7 @@ Announced in 2008, GitHub Gist allows users to create mini repositories for smal
 * [Account Help](https://github.com/account/plans)
 
 **Outside Resources:**
+---
 * [Google](http://google.com)
 * [StackOverflow](http://stackoverflow.com/)
 * GitHub for Beginners: [Part 1](http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1) and [Part 2](http://readwrite.com/2013/10/02/github-for-beginners-part-2)
