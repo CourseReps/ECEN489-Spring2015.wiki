@@ -58,15 +58,20 @@ This command will show you the current state of the repo, files to be added, and
 
 Say we have 2 files in our repo (java1.java and java2.java) that we have edited, but we only want to save java1 to the repo history. We will do this in two different ways.
 
->git add java1.java
+>git add java1.java  
+
 >git commit -m "committing java1 to history"
 
 or
 
->git *.java
->git status
->git rm java2.java
->git commit -m "committing java1 to history"
+>git *.java   
+
+>git status  
+
+>git rm java2.java  
+
+>git commit -m "committing java1 to history"  
+
 
 Both result in the same outcome. This is the basic flow of committing changes. 
 
