@@ -8,6 +8,11 @@ If stuck on anything involving GitHub that Google results may not be able to sol
 
 Still stuck? [Contact Support!](https://github.com/contact)
 
+**Adding folders/Files through the website**
+---
+GitHub's web interface is very user friendly to make quick changes. To add a folder, simply click the "+" after the directory you want it to be in, type the folder name, type a "/" and type your file name you want to add and edit. This gif provided by StackOverflow displays these steps.
+![](http://i.stack.imgur.com/9Ifmj.gif)
+
 **Using the GitHub GUI**
 ---
 After downloading, begin by logging into your GitHub account on a page like the one below. If you are having troubles finding this page, click on the COG shape in the top right and choose "Options". Don't forget to fill out the GIT settings with the same information.
