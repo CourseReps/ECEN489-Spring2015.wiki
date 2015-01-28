@@ -4,7 +4,7 @@ Java is a general-purpose computer programming language that is concurrent, clas
 
 # History
 
-Java language project was started in june of 1991, the creator like to consume Java coffee so it was name Java. The syntax was very similar to that of C/C++. Sun Microsystems released Java 1.0 in 1995 and it quickly grow in popularity because of the ability to run Java applets within web pages. In 2006, much of Java was released as free and open-sourced software under the terms of GNU General Public License.
+Java language project was started in june of 1991, the creator like to consume Java coffee so it was name Java. The syntax was very similar to that of C/C++. Sun Microsystems released Java 1.0 in 1995. Because of the ability to run Java applets within web pages it quickly grow in popularity. In 2006, much of Java was released as free and open-sourced software under the terms of GNU General Public License.
 
 ## Principles
 
@@ -18,7 +18,7 @@ It must be "interpreted, threaded, and dynamic"
 
 # How to use Java
 
-All code is written inside classes. A class is blueprint for creating objects. Every data item is an object. Source files must be named after the public class they contain appending the suffix .java. Once compiled with a Java compiler, a .class file with same name would be created. In a .java file there can be only one public class, but it can contain multiple classes with other than public access and any number of public inner classes.
+All code is written inside classes. A class is blueprint for creating objects. Every data item is an object. Source files must be named after the public class they contain appending the suffix .java. Once compiled with a Java compiler, a .class file with same name would be created. In a .java file there can be only one public class, but it can contain multiple classes with other than public access and any number of public inner classes. By convention, method names begin with a lowercase first letter and subsequent words in the name begin with a capital letter.
 
 ## Keyword
 
