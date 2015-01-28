@@ -8,6 +8,28 @@ If stuck on anything involving GitHub that Google results may not be able to sol
 
 Still stuck? [Contact Support!](https://github.com/contact)
 
+**Using the GitHub GUI**
+---
+After downloading, begin by logging into your GitHub account on a page like the one below. If you are having troubles finding this page, click on the COG shape in the top right and choose "Options". Don't forget to fill out the GIT settings with the same information.
+![](http://i.imgur.com/IbFv8uR.png)
+
+After logging in, you'll be able to create new repositories or clone ones you currently are a part of to your computer. For the purpose of this tutorial, we will be cloning the ECEN489-Spring2015 repository. Click "Clone" and choose the proper repository. As you can see, I already have it cloned to my computer.
+![](http://i.imgur.com/JnictUf.png?1)
+![](http://i.imgur.com/AyAGEld.png?1)
+
+The history of all revisions in that repository are now visible in the middle of the screen. Clicking them provides more information. GitHub does an excellent job of working with many Windows features that Windows users are familiar with. To few all of the files within Windows Explorer, simply right click and choose "Open in Explorer". Files and folders can be drag and dropped from this directory on your computer. You can also open up files you want to edit in IntelliJ, notepad++, or similar editing software from this file location on your computer.
+![](http://i.imgur.com/IOhidck.png?1)
+
+For those more comfortable with Git and command line, choosing "Open in Git Shell" will open up the Git Shell. Git's gui can be open from this using the command "git gui"
+![](http://i.imgur.com/YaQ0yAI.png?1)
+
+For this tutorial, I added a folder and README.md under my "students/bladeroybal" directory using Windows Explorer.
+![](http://i.imgur.com/IOhidck.png?1)
+![](http://i.imgur.com/3ykx6MH.png?1)
+
+Time to commit my changes! Return to the GitHub Gui and you'll see that there is now a commit option above the "History" column. Enter all the necessary information and click "Commit to Master". If you made changes you didn't like and don't want to commit, right click on "Files to Commit" and choose "Discard" for anything you don't want to upload. After committing, make sure to sync with the server. Click sync in the top right and you are finished. Your changes are now visible on the website in the repository.
+![](http://i.imgur.com/8qd7MrO.png?1)
+
 **GitHub Gist**
 ---
 Announced in 2008, GitHub Gist allows users to create mini repositories for small samples of code. This is very similar to Pastebin and allows people to share and edit small chunks without needing to look at the larger amount of source code. This tool is excellent for getting input when stuck.
