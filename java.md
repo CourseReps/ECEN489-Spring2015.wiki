@@ -16,10 +16,6 @@ It must be "architecture-neutral and portable"
 It must execute with "high performance"
 It must be "interpreted, threaded, and dynamic"
 
-# Practices
-
-The portability of Java which allow java to run on any combination of hardware and operating system was achieved by compiling Java language code into an intermediate representation called Java bytecode instead of directly to architecture-specific machine code. java bytecode instructions are similar to machine code but they are executed by virtual machine. Java runtime Environment are commonly used on most end users. Java uses automatic garbage collector to manage memory. So garbage collector freed the unreachable memory once there is no references to an object remain. However Java is slower and require more memory than C++. 
-
 # How to use Java
 
 All code is written inside classes. A class is blueprint for creating objects. Every data item is an object. Source files must be named after the public class they contain appending the suffix .java. Once compiled with a Java compiler, a .class file with same name would be created. In a .java file there can be only one public class, but it can contain multiple classes with other than public access and any number of public inner classes.
@@ -38,7 +34,10 @@ which import every class under util
 import java.util.Scanner;
 which import the Scanner class
 
+# Helpful Links
 
-
-
+* [Java Wikipedia Page](http://en.wikipedia.org/wiki/Java_(programming_language))
+* [Java Tutorial](http://docs.oracle.com/javase/tutorial/)
+* [Free Interactive Java Tutorial](http://www.learnjavaonline.org/)
+* [StackOverflow](http://stackoverflow.com/)
 
