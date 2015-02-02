@@ -178,4 +178,34 @@ A popup will appear
 
 A message should appear at the bottom of the screen telling you where the git repo was successfully initialized.
 
-###Cloning a git repo
+###Cloning a GitHub Repo
+
+If instead of initializing a new repo, you would rather clone one from GitHub, the following steps should be followed
+
+>Create a new project  
+
+Once the new Project is Open
+
+>Select VCS from the main menu  
+>Select Checkout from Version Control
+
+This will open the GitHub cloning pop up. (If the authorization is required, enter your info and then the Cloning window will open.)
+
+>Type in the github repo URL  
+>Press Test to ensure the URL is correct  
+>Select the directory you wish to clone into  
+>Give the Directory a name (Usually the same as the repo)  
+>Press Clone
+
+You will be prompted to create a new IntelliJ project for the Clone
+
+>Select Yes
+
+Go through the usual new project from existing sources steps, and presto! You have cloned the repo into an IntelliJ Project. 
+
+### Git Actions with IntelliJ
+
+#### Adding
+
+ 
+
