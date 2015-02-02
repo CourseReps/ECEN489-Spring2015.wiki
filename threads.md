@@ -78,7 +78,7 @@ Here are some guidelines when it comes to ensuring thread safety:
 * Ensure all parents have references to their children (Vectors and ArrayLists are good for this)
 * Do not remove references to a child object until it has reached the end of its run() function
 * Add a public boolean field to the child objects.  Use that field as a guaranteed fail-safe to end a loop
-* Make use of sleep/interrupt, notify, or exception catching to manage your child threads (not covered here)
+* Make use of sleep/notify or exception handling to manage your child threads (not covered here)
 
 To see an example of how to properly control threads, check out the [Safe Threading Demo](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/I-Love-Github/SafeThreadingDemo).
 
