@@ -236,6 +236,36 @@ Note, if your local repo is linked to a remote repo already, you can select to p
 
 #### Pulling
 
-To Pull from an 
- 
+To Pull from a GitHub Repo in IntelliJ is simple
+
+>Select VCS from the Main Menu  
+>Select Git
+>Select Pull
+
+This opens the pull changes window, for basic pulls these options can be left default
+
+>Press Pull
+
+The pull will update your local copy of the repo! Note that the View may be changed, so the Show Changes View might have to be opened again.  
+
+#### Pushing
+
+To push to a GitHub Repo is as easy as pulling in IntelliJ.
+
+>Select VCS from the Main Menu
+>Select Git
+>Select Push
+
+This will open the Push Commits PopUp displaying your commits to be pushed
+
+>Press Push
+
+Your changes will be pushed to the remote repo!
+
+IntelliJ provides many more in depth git related functions. The following link provides much more information
+
+https://www.jetbrains.com/idea/help/using-git-integration.html  
+
+
+
 
