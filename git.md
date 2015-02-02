@@ -205,7 +205,37 @@ Go through the usual new project from existing sources steps, and presto! You ha
 
 ### Git Actions with IntelliJ
 
+IntelliJ provides a View for performing git actions.
+
+>Select VCS From the main menu  
+>Select Show Changes View
+
 #### Adding
 
+To perform the 'git add file' command in IntelliJ from the Show Changes View follow these steps
+
+>Locate the file in the Unversioned Files under the Local Tab  
+>Right click the file
+>Go to Add to VCS
+
+The file is now staged for commit
+
+#### Committing 
+
+To perform the 'git commit' command in IntelliJ from the Show Changes View
+
+>Select the green upward arrow with the VCS label on the left  
+
+This will open the Commit Changes PopUp
+
+>Review your changes
+>Write a commit message
+>Press Commit
+
+Note, if your local repo is linked to a remote repo already, you can select to push your commit at the same time.
+
+#### Pulling
+
+To Pull from an 
  
 
