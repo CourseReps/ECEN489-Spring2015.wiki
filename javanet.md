@@ -27,7 +27,8 @@ So whenever we are dealing with these types of methods we should nest these meth
 **Finally block** – This block contains the logic that needs to executed even in case of exceptions before the program terminates.
 
 Syntax: 
-	        `try {
+
+      `try {
 			Methods that can throw exceptions and the logic to implement them
 		} catch(Exception e) {
 		} finally {
@@ -56,25 +57,34 @@ The _java.net.Socket_ class represents a socket, and the _java.net.ServerSocket_
 The following steps occur when establishing a TCP connection between two computers using sockets:
 
 * The server instantiates a ServerSocket object, denoting which port number communication is to occur on.
-		`ServerSocket listener = new ServerSocket(9000);`
+
+    `ServerSocket listener = new ServerSocket(9000);`
 
 * The server invokes the accept() method of the ServerSocket class. This method waits until a client connects to the server on the given port.
-				`listener.accept()`
+
+    `listener.accept()`
 * After the server is waiting, a client instantiates a Socket object, specifying the server name and port number to connect to. 
-			`Socket socket = new Socket(serverAddress, 9000);`
+
+    `Socket socket = new Socket(serverAddress, 9000);`
 * The constructor of the Socket class attempts to connect the client to the specified server and port number. If communication is established, the client now has a Socket object capable of communicating with the server.
 
-`in = new BufferedReader(`
-        `new InputStreamReader(socket.getInputStream()));`
-`out = new PrintWriter(socket.getOutputStream(), true);`
+         `in = new BufferedReader(`
+          `new InputStreamReader(socket.getInputStream()));`
+          `out = new PrintWriter(socket.getOutputStream(), true);`
 
 * On the server side, the accept() method returns a reference to a new socket on the server that is connected to the client's socket.
 
 * This socket object returned by the accept method is transferred to a thread to facilitate multiple client connections on to the server.
 
-After the connections are established, communication can occur using I/O streams. Each socket has both an OutputStream and an InputStream. The client's OutputStream is connected to the server's InputStream, and the client's InputStream is connected to the server's OutputStream.
+    `new ServerThread(listener.accept(), clientNumber++).start();`
 
-TCP is a two way communication protocol, so data can be sent across both streams at the same time. There are following usefull classes providing complete set of methods to implement sockets.
+* After the connections are established, communication can occur using I/O streams. Each socket has both an OutputStream and an InputStream. The client's OutputStream is connected to the server's InputStream, and the client's InputStream is connected to the server's OutputStream.
+
+* TCP is a two way communication protocol, so data can be sent across both streams at the same time. There are following usefull classes providing complete set of methods to implement sockets.
+
+* To close the communication the socket has to be closed using close() method.
+
+   `socket.close();`
 
 ***
 The _**ServerSocket**_ class has four constructors:
