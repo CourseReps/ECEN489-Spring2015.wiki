@@ -135,5 +135,26 @@ https://www.atlassian.com/git/
 Also, because git is so widely used, a google search will provide a plethora of tutorials and examples.  
 
 
+#GIT, GitHub, and IntelliJ
 
+Three tools that are used extensively are git, GitHub, and IntelliJ. These three tools can be integrated together to improve productivity. Above you will find a git command line tutorial. Tutorials for GitHub and IntelliJ can be found in the Tutorials folder of this repo. The following tutorial will assume you are familiar with each tool individually, and will show you how to use the three mentioned tools together. 
+
+First, there are some basic git functions not yet covered. Namely Pull and Push. 
+
+Pull and Push are used to sync your local repository and remote repository together. 
+
+>git pull
+
+Actually performs the two operations:
+
+>git fetch
+>git merge origin/'currentBranch'
+
+The result is that the remote repository is connected to, the remote's copy of the current branch is fetched, and then the changes are merged into your local copy. This essentially updates your local copy with the remote repo changes. 
+
+Once you have your own local commits to add to a remote repository, push is used.
+
+>git push
+
+This takes all your local commits on a branch and merges them to the remote repo. This command is safe in that it will not let you overwrite other peoples commits by stopping the push if it is not a fast-forward merge. If your push gets halted, the smart thing to do is to perform a pull, merge your changes locally, and then try pushing again.  
 
