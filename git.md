@@ -161,3 +161,21 @@ Once you have your own local commits to add to a remote repository, push is used
 This takes all your local commits on a branch and merges them to the remote repo. This command is safe in that it will not let you overwrite other peoples commits by stopping the push if it is not a fast-forward merge. If your push gets halted, the smart thing to do is to perform a pull, merge your changes locally, and then try pushing again.  
 
 ##Integrating with IntelliJ
+
+Because of the popularity of git and GitHub, IntelliJ actually comes packaged with built in tools for using them. IntelliJ provides a GUI for using git, which some might find less daunting or more convenient than the command line. 
+
+###Initializing a Git Repo
+
+In order to initialize a local git repo on an existing project simply
+>Open the project  
+>Go to VCS in the main menu  
+>Select Enable Version Control Integration  
+
+A popup will appear
+
+>Select git from the drop down menu  
+>Press OK
+
+A message should appear at the bottom of the screen telling you where the git repo was successfully initialized.
+
+###Cloning a git repo
