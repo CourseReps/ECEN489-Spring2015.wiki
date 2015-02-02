@@ -141,6 +141,8 @@ Three tools that are used extensively are git, GitHub, and IntelliJ. These three
 
 First, there are some basic git functions not yet covered. Namely Pull and Push. 
 
+##Pull and Push
+
 Pull and Push are used to sync your local repository and remote repository together. 
 
 >git pull
@@ -158,3 +160,4 @@ Once you have your own local commits to add to a remote repository, push is used
 
 This takes all your local commits on a branch and merges them to the remote repo. This command is safe in that it will not let you overwrite other peoples commits by stopping the push if it is not a fast-forward merge. If your push gets halted, the smart thing to do is to perform a pull, merge your changes locally, and then try pushing again.  
 
+##Integrating with IntelliJ
