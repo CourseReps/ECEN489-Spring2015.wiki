@@ -102,7 +102,11 @@ Alternatively, you can declare a synchronize block around a variable, this locks
 # Helpful Links
 
 [Java Concurrency Tutorial] (http://docs.oracle.com/javase/tutorial/essential/concurrency/)
+
 [Java Thread API] (http://docs.oracle.com/javase/7/docs/api/java/lang/Thread.html)
+
 [Tutorialspoint Multithreading Tutorial] (http://www.tutorialspoint.com/java/java_multithreading.htm)
+
 [Javabeginner.com Tutorial] (http://www.javabeginner.com/learn-java/java-threads-tutorial)
+
 [Youtube Tutorial: Multithreading in Java Part 1 | Introduction to Threads in Java] (https://www.youtube.com/watch?v=O_Ojfq-OIpM)
