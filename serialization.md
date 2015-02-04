@@ -47,8 +47,14 @@ Here is a set of example programs that explain the use of `transient` keyword. T
 have the same functionality as `WriteCars.java` and `ReadCars.java`, but they operate on the objects of `CarsTransient.java` class. 
 On running the `WriteCarsTransient.java` followed by `ReadCarsTransient.java`, we see that `Model` datatype displayed as `NULL` in both the recreated objects. This clearly explains the use of the `transient` keyword.
 
+### Serialization of an object via Client/Server Connection ###
+**Example:**
+The project [SerializationNetworking](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/tjnagaraj/SerializationNetworking/src/com/company) has three classes- `Cars.java`, `Client.java` and `Server.java`. `Cars.java` is the same class we had used for the first two examples. `Server.java` implements a server that is hosted at PORT:8000. `Client.java` implements a client that get connected to the Server and gets input details of a car and serializes the object containing these details and sends it across the network to the Server. Server receives the serialized object, deserializes it and prints the details on Screen. 
+
+
 ##References##
 * [Tutorial- Java T point](http://www.javatpoint.com/serialization-in-java)
 * [Tutorial - tutorialspoint](http://www.tutorialspoint.com/java/java_serialization.htm)
 * [The Java Tutorials - ORACLE](http://docs.oracle.com/javase/tutorial/jndi/objects/serial.html)
 * [Youtube- Java Serializable Interface (Video Tutorial)](https://www.youtube.com/watch?v=YzwiuRDgSSY)
+* [Serializing an Object via a Client/Server Connection](http://www.developer.com/design/article.php/10925_3597071_2/Serializing-an-Object-via-a-ClientServer-Connection.htm)
