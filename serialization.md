@@ -7,7 +7,11 @@ After a serialized object has been saved to a file or transported on a network t
 *Note:* The entire process is JVM independent, meaning an object can be serialized on one platform and can be deserialized on an entirely different platform.  
   
 ### java.io.Serializable interface  
-Serializable is a marker interface(has no body) and is used to mark java classes which support serializing capability. It must be implemented by the class whose object you want to persist. Here is an example classs [Cars](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/SerializationDemo/src/com/company/Cars.java) that has Serializing capability.
+Serializable is a marker interface(has no body) and is used to mark java classes which support serializing capability. It must be implemented by the class whose object you want to persist.
+ 
+**Syntax:** ` public class [ClasssName] _implements_ Serializable { . . .}` 
+
+Here is an example classs [Cars](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/SerializationDemo/src/com/company/Cars.java) that has Serializing capability.
  
 -----  
 ## Classes and Methods:  
@@ -16,13 +20,13 @@ The methods for serializing and deserializing an object is contained in classes 
 ### ObjectOutputStream class ###
 The ObjectOutputStream class contains several useful methods. Some important methods and their description follows.
 
-* `public ObjectOutputStream(OutputStream out) throws IOException {}` creates an ObjectOutputStream that writes to the specified OutputStream.
+* `public ObjectOutputStream(OutputStream out) throws IOException {}` is a constructor that creates an ObjectOutputStream that writes to the specified OutputStream.
 * `public final void writeObject(Object x) throws IOException {}` writes the specified object to the ObjectOutputStream.
 * `public void flush() throws IOException {}` flushes the current output stream.
 * `public void close() throws IOException {}` closes the current output stream.
 
 
-
+Here is an example program Serialize.java that serializes two objects of Cars class. The contents of the objects are stored in 
 
 
 
