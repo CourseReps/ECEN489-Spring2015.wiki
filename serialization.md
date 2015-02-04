@@ -48,4 +48,7 @@ have the same functionality as `WriteCars.java` and `ReadCars.java`, but they op
 On running the `WriteCarsTransient.java` followed by `ReadCarsTransient.java`, we see that `Model` datatype displayed as `NULL` in both the recreated objects. This clearly explains the use of the `transient` keyword.
 
 ##References##
-
+* [Tutorial- Java T point](http://www.javatpoint.com/serialization-in-java)
+* [Tutorial - tutorialspoint](http://www.tutorialspoint.com/java/java_serialization.htm)
+* [The Java Tutorials - ORACLE](http://docs.oracle.com/javase/tutorial/jndi/objects/serial.html)
+* [Youtube- Java Serializable Interface (Video Tutorial)](https://www.youtube.com/watch?v=YzwiuRDgSSY)
