@@ -9,7 +9,7 @@ After a serialized object has been saved to a file or transported on a network t
 ### java.io.Serializable interface  
 Serializable is a marker interface(has no body) and is used to mark java classes which support serializing capability. It must be implemented by the class whose object you want to persist.
  
-**Syntax:** ` public class [ClasssName] _implements_ Serializable { . . .}` 
+**Syntax:** ` public class [ClasssName] implements Serializable { . . .}` 
 
 Here is an example classs [Cars](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/SerializationDemo/src/com/company/Cars.java) that has Serializing capability.
  
@@ -49,7 +49,7 @@ On running the `WriteCarsTransient.java` followed by `ReadCarsTransient.java`, w
 
 ### Serialization of an object via Client/Server Connection ###
 **Example:**
-The project [SerializationNetworking](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/tjnagaraj/SerializationNetworking/src/com/company) has three classes- `Cars.java`, `Client.java` and `Server.java`. `Cars.java` is the same class we had used for the first two examples. `Server.java` implements a server that is hosted at PORT:8000. `Client.java` implements a client that get connected to the Server and gets input details of a car and serializes the object containing these details and sends it across the network to the Server. Server receives the serialized object, deserializes it and prints the details on Screen. 
+The project [SerializationNetworking](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/tjnagaraj/SerializationNetworking/src/com/company) has three classes- `Cars.java`, `Client.java` and `Server.java`. `Cars.java` is the same class we had used for the first two examples. `Server.java` hosts a Server at PORT:8000. `Client.java` implements a client that gets connected to the Server, gets input of details about a car(Make,Model,Year) from the user, and serializes the object containing these details and sends it across the network to the Server. Server receives the serialized object, deserializes it and prints the details on Screen. 
 
 
 ##References##
