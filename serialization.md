@@ -7,9 +7,7 @@ After a serialized object has been saved to a file or transported on a network t
 *Note:* The entire process is JVM independent, meaning an object can be serialized on one platform and can be deserialized on an entirely different platform.  
   
 ### java.io.Serializable interface  
-Serializable is a marker interface(has no body) and is used to mark java classes which support serializing capability. It must be implemented by the class whose object you want to persist. Following is an example of a class that has serialization capability.
-
-
+Serializable is a marker interface(has no body) and is used to mark java classes which support serializing capability. It must be implemented by the class whose object you want to persist. Here is an example classs [Cars](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/SerializationDemo/src/com/company/Cars.java) that has Serializing capability.
  
 -----  
 ## Classes and Methods:  
