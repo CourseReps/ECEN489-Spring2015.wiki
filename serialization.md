@@ -25,9 +25,21 @@ The ObjectOutputStream class contains several useful methods. Some important met
 * `public void flush() throws IOException {}` flushes the current output stream.
 * `public void close() throws IOException {}` closes the current output stream.
 
+**Example:**
 
-Here is an example program Serialize.java that serializes two objects of Cars class. The contents of the objects are stored in 
+Here is an example program [WriteCars.java](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/SerializationDemo/src/com/company/WriteCars.java) that serializes two objects of Cars class and stores them to the binary file [Carlist.bin](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/SerializationDemo/Carlist.bin).
 
+### ObjectInputStream class ###
+
+ObjectInputStream deserializes objects and primitive data written using an ObjectOutputStream. This class contains several useful methods. Some commonly used methods and their description follows.
+
+* `public ObjectInputStream (InputStream in) throws IOException {} ` is a constructor that creates an ObjectInputStream that reads from specified InputStream.
+* `public final Object readObject() throws IOException, ClassNotFoundException{}` reads an object from the input stream
+* `public void close() throws IOException {} ` closes ObjectInputStream.
+
+**Example:**
+
+Here is an example program [ReadCars.java](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/SerializationDemo/src/com/company/ReadCars.java) that deserializes two objects of Cars class from the binary file [Carlist.bin](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/SerializationDemo/Carlist.bin) and prints them on screen.
 
 
 
