@@ -26,7 +26,6 @@ The ObjectOutputStream class contains several useful methods. Some important met
 * `public void close() throws IOException {}` closes the current output stream.
 
 **Example:**
-
 Here is an example program [WriteCars.java](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/SerializationDemo/src/com/company/WriteCars.java) that serializes two objects of Cars class and stores them to the binary file [Carlist.bin](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/SerializationDemo/Carlist.bin).
 
 ### ObjectInputStream class ###
@@ -38,9 +37,16 @@ ObjectInputStream deserializes objects and primitive data written using an Objec
 * `public void close() throws IOException {} ` closes ObjectInputStream.
 
 **Example:**
-
 Here is an example program [ReadCars.java](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/SerializationDemo/src/com/company/ReadCars.java) that deserializes two objects of Cars class from the binary file [Carlist.bin](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/SerializationDemo/Carlist.bin) and prints them on screen.
 
+###Transient Keyword###
+We can prevent some data members of a Serializable class from getting Serialized by prefixing the keyword `transient` when defining the instance variables.
 
+**Example:**
+Here is a set of example programs that explain the use of `transient` keyword. The class [CarsTransient](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/SerializationDemo/src/com/company/CarsTransient.java) is a modified version of class `Cars.java` with the `Model` data member defined as `transient`.  [WriteCarsTransient.java](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/SerializationDemo/src/com/company/WriteCarsTransient.java)   
+ and [ReadCarsTransient.java](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/SerializationDemo/src/com/company/ReadCarsTransient.java)   
+have the same functionality as `WriteCars.java` and `ReadCars.java`, but they operate on the objects of `CarsTransient.java` class. 
+On running the `WriteCarsTransient.java` followed by `ReadCarsTransient.java`, we see that `Model` datatype displayed as `NULL` in both the recreated objects. This clearly explains the use of the `transient` keyword.
 
+##References##
 
