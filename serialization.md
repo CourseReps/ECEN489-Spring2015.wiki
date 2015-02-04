@@ -43,8 +43,7 @@ Here is an example program [ReadCars.java](https://github.com/CourseReps/ECEN489
 We can prevent some data members of a Serializable class from getting Serialized by prefixing the keyword `transient` when defining the instance variables.
 
 **Example:**
-Here is a set of example programs that explain the use of `transient` keyword. The class [CarsTransient](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/SerializationDemo/src/com/company/CarsTransient.java) is a modified version of class `Cars.java` with the `Model` data member defined as `transient`.  [WriteCarsTransient.java](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/SerializationDemo/src/com/company/WriteCarsTransient.java)   
- and [ReadCarsTransient.java](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/SerializationDemo/src/com/company/ReadCarsTransient.java)   
+Here is a set of example programs that explain the use of `transient` keyword. The class [CarsTransient](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/SerializationDemo/src/com/company/CarsTransient.java) is a modified version of class `Cars.java` with the `Model` data member defined as `transient`. [WriteCarsTransient.java](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/SerializationDemo/src/com/company/WriteCarsTransient.java) and [ReadCarsTransient.java](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/SerializationDemo/src/com/company/ReadCarsTransient.java)   
 have the same functionality as `WriteCars.java` and `ReadCars.java`, but they operate on the objects of `CarsTransient.java` class. 
 On running the `WriteCarsTransient.java` followed by `ReadCarsTransient.java`, we see that `Model` datatype displayed as `NULL` in both the recreated objects. This clearly explains the use of the `transient` keyword.
 
