@@ -2,13 +2,28 @@
 ----
 Java provides a mechanism called object serialization to represent an object as a sequence of bytes that includes the object's data as well as information about the object's type and types of data stored in object.
 
-After a serialized object has been saved to a file or sent through a socket to other machines, it can be read from the file or socket bound to the incoming port and deserialized. Deserialization means that the type information and bytes that represent the object and its data can be used to recreate the object in memory. 
+After a serialized object has been saved to a file or transported on a network to sockets of other machines, it can be read from the file or socket bound to the incoming port and deserialized. Deserialization means that the type information and bytes that represent the object and its data can be used to recreate the object in memory. 
 
-*Note:* The entire process is JVM independent, meaning an object can be serialized on one platform and can be deserialized on an entirely different platform.
+*Note:* The entire process is JVM independent, meaning an object can be serialized on one platform and can be deserialized on an entirely different platform.  
+  
+### java.io.Serializable interface  
+Serializable is a marker interface(has no body) and is used to mark java classes which support serializing capability. It must be implemented by the class whose object you want to persist. Following is an example of a class that has serialization capability.
 
-### Classes and Methods for Serialization/Deserialization: ###
 
-The methods for serializing and deserializing an object is contained in classes **ObjectInputStream** and ObjectOutputStream**.
+ 
+-----  
+## Classes and Methods:  
+The methods for serializing and deserializing an object is contained in classes **ObjectOutputStream** and **ObjectInputStream** respectively.
+
+### ObjectOutputStream class ###
+The ObjectOutputStream class contains several useful methods. Some important methods and their description follows.
+
+* `public ObjectOutputStream(OutputStream out) throws IOException {}` creates an ObjectOutputStream that writes to the specified OutputStream.
+* `public final void writeObject(Object x) throws IOException {}` writes the specified object to the ObjectOutputStream.
+* `public void flush() throws IOException {}` flushes the current output stream.
+* `public void close() throws IOException {}` closes the current output stream.
+
+
 
 
 
