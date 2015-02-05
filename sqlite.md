@@ -12,13 +12,15 @@ SQLite is a software library that implements a self-contained, serverless, zero-
 * create tables
 >create table student(ID, name varchar(20), Major varchar(10));
 
+* edit entries
+>insert into student values(101, 'Stephanie', 'EE');
+>insert into student values(102, 'Henry', 'ME');
+>insert into student values(103, 'John', 'CE');
+
 * Display the table
 >select * from student;    
->
 
-* edit entries
+* Delete entries
 >
-
-delete entries
 
 #Data Types
