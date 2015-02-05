@@ -5,14 +5,20 @@ SQLite is a software library that implements a self-contained, serverless, zero-
 * No server needed, easy to transfer
 * Usually used to mobile device
 
-
 ##Basic command
+* create a database 
+>sqlite3 database.db
 
-create a database 
+* create tables
+>create table student(ID, name varchar(20), Major varchar(10));
 
-create tables
+* Display the table
+>select * from student;    
+>
 
-edit entries
+* edit entries
+>
 
 delete entries
 
+#Data Types
