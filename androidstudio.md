@@ -7,6 +7,6 @@ Additional Features include (not limited to):
 * Pro Guard (app-signing capabilities)
 
 ### Download Information
-Make sure your computer has the latest Java SE ([JDK](http://www.oracle.com/technetwork/articles/javase/index-jsp-138363.html)) is installed.
+Make sure your computer has the latest Java SE ([JDK](http://www.oracle.com/technetwork/articles/javase/index-jsp-138363.html)) is installed.  
 For Windows 8 users go to Control Panel -> System -> Advanced system settings -> Environment Variables  
 and make sure to add JAVA_HOME to environment variables and the the location where the JDK was installed on your computer.
