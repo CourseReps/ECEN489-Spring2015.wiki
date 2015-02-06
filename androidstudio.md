@@ -23,8 +23,9 @@ Additional features found in this IDE include (not limited to):
     * Each Activity has an onCreate method which initializes your activity with the associated xml layout described in `setContentView(int);`
 * User Interface/Layout-Design (XML)
     * Contains all your buttons, ImageViews, TextViews, Widgets, etc... that you want to integrate into your design.
-
-Can utilize a virtual device from the AVD manager for testing
+##### Testing
+* Can utilize a virtual device from the AVD manager
+* Actual Device
 
 ### Helpful Tips
 1. Under Help->Default Keymap References, you can find all available keyboard shortcuts.
