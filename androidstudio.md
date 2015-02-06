@@ -13,5 +13,8 @@ Additional features found in this IDE include (not limited to):
 
 3. Download [Android Studio](http://developer.android.com/sdk/index.html) and install any additional packages from the SDK manager that you need.
 
-### Setting up a New Application
+### Android Studio Tour
+![Image] (http://developer.android.com/images/tools/studio-helloworld-design.png)
+Can utilize a virtual device for testing under AVD Manager
+
 
