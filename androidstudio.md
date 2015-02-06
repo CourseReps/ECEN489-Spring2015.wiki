@@ -17,8 +17,10 @@ Additional features found in this IDE include (not limited to):
 ![Image] (http://developer.android.com/images/tools/studio-helloworld-design.png)
 #### Structure of a Basic App
 #####Activities (Screens)
+* AndroidManifest.xml
+Contains all created activities. Searches for the property called LAUNCHER, which tells android studio where the starting point of your app is.
 * User Interface/Layout-Design (XML)
-* Brain (Java)
+* Intelligence behind Interface (Java)
 
 Can utilize a virtual device from the AVD manager for testing
 
@@ -27,5 +29,7 @@ Can utilize a virtual device from the AVD manager for testing
 2. To display line numbers, right click on left hand side of your code and select show line numbers
 
 ### Helpful Links
+* [Android Studio Tutorial]http://developer.android.com/tools/studio/index.html)
+* [The New Boston](https://www.thenewboston.com/videos.php?cat=278)
 
 
