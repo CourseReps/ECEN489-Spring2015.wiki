@@ -1,5 +1,5 @@
 # Android Studio
-The official IDE for Android Application development, based on IntelliJ IDEA.
+The official IDE for Android Application development is based on IntelliJ IDEA.
 Additional Features include (not limited to):
 * Gradle-based build system
 * Code Templates
