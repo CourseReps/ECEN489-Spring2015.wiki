@@ -19,6 +19,6 @@ SQLite is a software library that implements a self-contained, serverless, zero-
 >select * from student;    
 
 * Delete entries
->
+>DELETE FROM student WHERE ID=101;
 
 #Data Types
