@@ -36,6 +36,7 @@ SQLite allows you to store BLOB data in any column, even columns that are declar
 
 * Stand-in For An Enterprise RDBMS. SQLite is often used as a surrogate for an enterprise RDBMS for demonstration purposes or for testing. SQLite is fast and requires no setup, which takes a lot of the hassle out of testing and which makes demos perky and easy to launch.
 
-
-#Introduction To The SQLite C/C++ Interface
-* over 200 distinct APIs
+Useful Links:
+* [sqlite.org](https://www.sqlite.org/)
+* http://zetcode.com/db/sqlite/datamanipulation/
+* http://www.tutorialspoint.com/sqlite/sqlite_delete_query.htm
