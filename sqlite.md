@@ -4,6 +4,7 @@ SQLite is a software library that implements a self-contained, serverless, zero-
 ##Advantages: 
 * No server needed, easy to transfer
 * Usually used to mobile device
+![](http://4.bp.blogspot.com/-3iS-Oc8JKJ4/T3HzGEqqFdI/AAAAAAAAAEY/bhHFKbQ2QDw/s1600/android_sqlite.png)
 
 ##Basic command([SQLite Syntax](http://www.sqlite.org/lang.html))
 * create a database 
