@@ -18,9 +18,11 @@ Additional features found in this IDE include (not limited to):
 #### Structure of a Basic App
 #####Activities (Screens)
 * AndroidManifest.xml
-Contains all created activities. Searches for the property called LAUNCHER, which tells android studio where the starting point of your app is.
-* User Interface/Layout-Design (XML)
+    * Contains all created activities. Searches for the property called LAUNCHER, which tells android studio where the starting point of your app is.
 * Intelligence behind Interface (Java)
+    * Each Activity has an onCreate method which initializes your activity with the associated xml layout described in `setContentView(int);`
+* User Interface/Layout-Design (XML)
+    * Contains all your buttons, ImageViews, TextViews, Widgets, etc... that you want to integrate into your design.
 
 Can utilize a virtual device from the AVD manager for testing
 
