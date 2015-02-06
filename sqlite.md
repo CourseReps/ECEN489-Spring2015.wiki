@@ -22,11 +22,11 @@ SQLite is a software library that implements a self-contained, serverless, zero-
 >DELETE FROM student WHERE ID=101;
 
 *  AUTOINCREMENT field(integer primary key)
->CREATE TABLE t1(
+CREATE TABLE t1( 
   a INTEGER PRIMARY KEY,
   b INTEGER
 );
->INSERT INTO t1 VALUES(NULL,123);
+INSERT INTO t1 VALUES(NULL,123);
 
 
 #Data Types supported 
