@@ -15,6 +15,13 @@ Additional features found in this IDE include (not limited to):
 
 ### Android Studio Tour
 ![Image] (http://developer.android.com/images/tools/studio-helloworld-design.png)
-Can utilize a virtual device for testing under AVD Manager
+##### Structure of a Basic App
+Can utilize a virtual device from the AVD manager for testing
+
+### Helpful Tips
+1. Under Help->Default Keymap References, you can find all available keyboard shortcuts.
+2. To display line numbers, right click on left hand side of your code and select show line numbers
+
+### Helpful Links
 
 
