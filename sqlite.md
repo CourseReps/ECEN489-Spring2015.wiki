@@ -5,7 +5,7 @@ SQLite is a software library that implements a self-contained, serverless, zero-
 * No server needed, easy to transfer
 * Usually used to mobile device
 
-##Basic command
+##Basic command([SQLite Syntax](http://www.sqlite.org/lang.html))
 * create a database 
 >sqlite3 database.db
 
@@ -14,8 +14,6 @@ SQLite is a software library that implements a self-contained, serverless, zero-
 
 * edit entries
 >insert into student values(101, 'Stephanie', 'EE');
->insert into student values(102, 'Henry', 'ME');
->insert into student values(103, 'John', 'CE');
 
 * Display the table
 >select * from student;    
