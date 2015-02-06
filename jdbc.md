@@ -7,8 +7,22 @@ Simply, JDBC makes it possible to do the following things within a Java applicat
 * Establish a connection with a data source
 * Send queries and update statements to the data source
 * Process the results
-! [The Following figure shows the components of the JDBC model]
-(C:\Users\Benito\Pictures)
 
-##
+The Following figure shows the components of the JDBC model
+
+![](http://i.imgur.com/4mCJK62.jpg)
+
+The Java application calls JDBC classes and interfaces to submit SQL statements and retrieve results.
+
+The JDBC API is implemented through the JDBC driver. The JDBC Driver is a set of classes that implement the JDBC interfaces to process JDBC calls and return result sets to a Java application. The database (or data store) stores the data retrieved by the application using the JDBC Driver.
+
+## The main objects of the JDBC API include:
+
+__**DataSource object**__ is used to establish connections. Although the Driver Manager can also be used to establish a connection, connecting through a DataSource object is the preferred method.
+
+_**Connection object**_ controls the connection to the database. An application can alter the behavior of a connection by invoking the methods associated with this object. An application uses the connection object to create statements.
+
+_**Statement, PreparedStatement, and CallableStatement objects**_ are used for executing SQL statements. A PreparedStatement object is used when an application plans to reuse a statement multiple times. The application prepares the SQL it plans to use. Once prepared, the application can specify values for parameters in the prepared SQL statement. The statement can be executed multiple times with different parameter values specified for each execution. A CallableStatement is used to call stored procedures that return values. The CallableStatement has methods for retrieving the return values of the stored procedure.
+
+_**ResultSet object**_ contains the results of a query. A ResultSet is returned to an application when a SQL query is executed by a statement object. The ResultSet object provides methods for iterating through the results of the query.
 
