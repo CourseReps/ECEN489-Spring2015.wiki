@@ -21,4 +21,15 @@ SQLite is a software library that implements a self-contained, serverless, zero-
 * Delete entries
 >DELETE FROM student WHERE ID=101;
 
-#Data Types
+*  AUTOINCREMENT field(integer primary key)
+>CREATE TABLE t1(
+  a INTEGER PRIMARY KEY,
+  b INTEGER
+);
+>INSERT INTO t1 VALUES(NULL,123);
+
+
+#Data Types supported 
+SQLite uses dynamic typing. Content can be stored as INTEGER, REAL, TEXT, BLOB, or as NULL.
+
+#
