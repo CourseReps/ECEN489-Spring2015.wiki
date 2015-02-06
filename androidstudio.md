@@ -11,4 +11,7 @@ Additional features found in this IDE include (not limited to):
     
 2. For Windows 8 users go to Control Panel -> System -> Advanced system settings -> Environment Variables and add **JAVA_HOME** as a new system variable that points to your JDK folder.
 
-3. Download [Android Studio](http://developer.android.com/sdk/index.html) and install any additional packages from the SDK manager that you would like (Optional).
+3. Download [Android Studio](http://developer.android.com/sdk/index.html) and install any additional packages from the SDK manager that you need.
+
+### Setting up a New Application
+
