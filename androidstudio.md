@@ -7,8 +7,8 @@ Additional features found in this IDE include (not limited to):
 * Pro Guard (app-signing capabilities)
 
 ### Download Information
-1 Make sure your computer has the latest Java SE ([JDK](http://www.oracle.com/technetwork/articles/javase/index-jsp-138363.html)) installed.  
+1. Make sure your computer has the latest Java SE ([JDK](http://www.oracle.com/technetwork/articles/javase/index-jsp-138363.html)) installed.  
     
-2 For Windows 8 users go to Control Panel -> System -> Advanced system settings -> Environment Variables and make sure to add **JAVA_HOME** as a new system variable that points to your JDK folder.
+2. For Windows 8 users go to Control Panel -> System -> Advanced system settings -> Environment Variables and make sure to add **JAVA_HOME** as a new system variable that points to your JDK folder.
 
 3. Download [Android Studio](http://developer.android.com/sdk/index.html) and install any packages from the SDK manager that you would like (Optional).
