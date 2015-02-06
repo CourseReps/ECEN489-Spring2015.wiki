@@ -26,3 +26,5 @@ _**Statement, PreparedStatement, and CallableStatement objects**_ are used for e
 
 _**ResultSet object**_ contains the results of a query. A ResultSet is returned to an application when a SQL query is executed by a statement object. The ResultSet object provides methods for iterating through the results of the query.
 
+
+
