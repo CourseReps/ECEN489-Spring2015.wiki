@@ -22,7 +22,7 @@ SQLite is a software library that implements a self-contained, serverless, zero-
 >DELETE FROM student WHERE ID=101;
 
 #Data Types supported 
-SQLite uses dynamic typing. Content can be stored as INTEGER, REAL, TEXT, BLOB, or as NULL.
+SQLite uses dynamic typing. Content can be stored as INTEGER, REAL, TEXT,[BLOB](http://en.wikipedia.org/wiki/Binary_large_object), or as NULL.
 
 #Suggested Uses For SQLite:
 * Application File Format. Rather than using fopen() to write XML, JSON, CSV, or some proprietary format into disk files used by your application, use an SQLite database. You'll avoid having to write and troubleshoot a parser, your data will be more easily accessible and cross-platform, and your updates will be transactional. (more...)
