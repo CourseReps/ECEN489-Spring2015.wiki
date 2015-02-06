@@ -35,3 +35,7 @@ SQLite allows you to store BLOB data in any column, even columns that are declar
 * Website Database. Because it requires no configuration and stores information in ordinary disk files, SQLite is a popular choice as the database to back small to medium-sized websites.
 
 * Stand-in For An Enterprise RDBMS. SQLite is often used as a surrogate for an enterprise RDBMS for demonstration purposes or for testing. SQLite is fast and requires no setup, which takes a lot of the hassle out of testing and which makes demos perky and easy to launch.
+
+
+#Introduction To The SQLite C/C++ Interface
+* over 200 distinct APIs
