@@ -16,13 +16,14 @@ Additional features found in this IDE include (not limited to):
 ### Android Studio Tour
 ![Image] (http://developer.android.com/images/tools/studio-helloworld-design.png)
 #### Structure of a Basic App
-#####Activities (Screens)
+##### Activities (Screens)
 * AndroidManifest.xml
     * Contains all created activities. Searches for the property called LAUNCHER, which tells android studio where the starting point of your app is.
 * Intelligence behind Interface (Java)
     * Each Activity has an onCreate method which initializes your activity with the associated xml layout described in `setContentView(int);`
 * User Interface/Layout-Design (XML)
-    * Contains all your buttons, ImageViews, TextViews, Widgets, etc... that you want to integrate into your design.
+    * Contains all your buttons, ImageViews, TextViews, Widgets, etc... that you want to integrate into your design.  
+
 ##### Testing
 * Can utilize a virtual device from the AVD manager
 * Actual Device
