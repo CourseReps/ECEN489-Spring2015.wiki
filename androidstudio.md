@@ -7,4 +7,4 @@ Additional Features include (not limited to):
 * Pro Guard (app-signing capabilities)
 
 ### Download Information
-Make sure your computer has the latest Java SE (JDK) installed. [JDK](http://www.oracle.com/technetwork/articles/javase/index-jsp-138363.html)
+Make sure your computer has the latest Java SE ([JDK](http://www.oracle.com/technetwork/articles/javase/index-jsp-138363.html)) installed. 
