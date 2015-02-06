@@ -29,7 +29,7 @@ Can utilize a virtual device from the AVD manager for testing
 2. To display line numbers, right click on left hand side of your code and select show line numbers
 
 ### Helpful Links
-* [Android Studio Tutorial]http://developer.android.com/tools/studio/index.html)
+* [Android Studio Tutorial](http://developer.android.com/tools/studio/index.html)
 * [The New Boston](https://www.thenewboston.com/videos.php?cat=278)
 
 
