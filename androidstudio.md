@@ -16,6 +16,10 @@ Additional features found in this IDE include (not limited to):
 ### Android Studio Tour
 ![Image] (http://developer.android.com/images/tools/studio-helloworld-design.png)
 ##### Structure of a Basic App
+* Activities (Screens)
+* User Interface/Layout-Design (XML)
+* Brain (Java)
+
 Can utilize a virtual device from the AVD manager for testing
 
 ### Helpful Tips
