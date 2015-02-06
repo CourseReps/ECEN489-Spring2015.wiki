@@ -4,7 +4,11 @@ JDBC allows you to use Java to utilize "Write Once, Run Anywhere" capabilities f
 
 ## How JDBC Works
 Simply, JDBC makes it possible to do the following things within a Java application:
-*Establish a connection with a data source
-***Send queries and update statements to the data source
-***Process the results
+* Establish a connection with a data source
+* Send queries and update statements to the data source
+* Process the results
+! [The Following figure shows the components of the JDBC model]
+(C:\Users\Benito\Pictures)
+
+##
 
