@@ -8,6 +8,6 @@ Additional Features include (not limited to):
 
 ### Download Information
 Make sure your computer has the latest Java SE ([JDK](http://www.oracle.com/technetwork/articles/javase/index-jsp-138363.html)) installed.    
-For Windows 8 users go to Control Panel -> System -> Advanced system settings -> Environment Variables and make sure to add **JAVA_HOME** as a user-variable with a value = path of JDK on C drive.
+For Windows 8 users go to Control Panel -> System -> Advanced system settings -> Environment Variables and make sure to add **JAVA_HOME** as a new system variable that points to your JDK folder.
 
-Download [Android Studio](http://developer.android.com/sdk/index.html)
+Download [Android Studio](http://developer.android.com/sdk/index.html) and install any packages from the SDK manager that you would like (Optional).
