@@ -1,1 +1,1 @@
-Stuff
+[image] (http://www.techotopia.com/index.php/Image:Android_architecture2.png)
