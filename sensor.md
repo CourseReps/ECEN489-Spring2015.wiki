@@ -11,7 +11,7 @@ Android devices have a wide variety of sensors that can capture measurements abo
 ## Sensor Framework
 
 To integrate sensors in our application, we require three classes and one interface from the android.hardware package:  
-*SensorManager  
+<*>SensorManager  
 *Sensor  
 *SensorEvent  
 *SensorEventInterface
