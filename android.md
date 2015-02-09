@@ -9,9 +9,14 @@ There are five main layers of building blocks that make up the Android operating
 
 ## Linux Kernel
 The base layer is the Linux Kernel. The whole Android OS is built on top of the Linux Kernel with some further architectural changes.  Based on Linux version 2.6, the kernel provides preemptive multitasking, low-level core system services such as memory, process and power management in addition to providing a network stack and all of the necessary device drivers for hardware such as the device display, Wi-Fi, Bluetooth, audio, etc.
-The Linux kernel also acts as an abstraction layer between the hardware and other software layers.  Since the Android operating system is built on such a popular and trustworthy foundation, the programming Android to variety of different devices is now a relatively painless task.
+The Linux kernel also acts as an abstraction layer between the hardware and other software layers.  
+Also, since the Android operating system is built on such a popular and trustworthy foundation, the programming Android to variety of different devices is now a relatively painless task.
 
 ### Libraries
+#### Java
+Java Interoperability Libraries
+Android applications are predominantly developed using the Java programming language. The Standard Java development environment includes a vast array of classes that are contained in the core Java runtime libraries. These libraries provide support for tasks such as string handling, networking and file manipulation (to name but a few) and are both familiar to, and widely used by Java developers regardless of platform.
+The Java Interoperability Libraries are an open source implementation (based on the Apache Harmony project) of a subset of the Standard Java core libraries that have been adapted and transformed for use by applications running within a Dalvik VM.
 The next layer is the Android’s native libraries. It is this layer that enables the device to handle different types of data. These libraries are written in c or c++ language and are specific for a particular hardware.
 
 Some of the important native libraries include the following:
