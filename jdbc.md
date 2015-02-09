@@ -57,3 +57,9 @@ _**ResultSet object**_ contains the results of a query. A ResultSet is returned 
      String sMakeSelect = "SELECT response from dummy";
      ResultSet rs = stmt.executeQuery(sMakeSelect);
 
+### Helpful Links and Resources
+* https://www.progress.com/products/datadirect-connect/jdbc-drivers/jdbc-developer-center/jdbc-faqs/how-does-jdbc-work 
+* http://www.techopedia.com/definition/1212/java-database-connectivity-jdbc 
+* http://www.webopedia.com/TERM/J/JDBC.html
+* http://www.oracle.com/technetwork/java/overview-141217.html
+* http://en.wikipedia.org/wiki/Java_Database_Connectivity
