@@ -100,6 +100,14 @@ Applications are the top layer in the Android architecture.  This is where you'r
 http://developer.android.com/samples/index.html
 http://developer.android.com/reference/packages.html
 
+![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t1.0-9/10983426_956045861073661_2113936045128816933_n.jpg?oh=5c1e7824aa1706e839f0557ed15048b9&oe=55573602&__gda__=1432108648_7e9219289e31f6cf7efba3cbad720377)
+
+![](https://scontent-a-dfw.xx.fbcdn.net/hphotos-xfp1/v/t1.0-9/14178_956045881073659_8537007433163667675_n.jpg?oh=d95b1883c2fbe37ce050dad0ff20310c&oe=55606926)
+
+![](https://fbcdn-sphotos-c-a.akamaihd.net/hphotos-ak-xpf1/v/t1.0-9/10985537_956045924406988_1784657017020250117_n.jpg?oh=9d8052fe96ad0136ebb590a4915c2fac&oe=555B543E&__gda__=1430960212_c5576a976cb3f8a4ada092308fe2a537)
+
+![](https://fbcdn-sphotos-c-a.akamaihd.net/hphotos-ak-xpf1/v/t1.0-9/10985537_956045924406988_1784657017020250117_n.jpg?oh=9d8052fe96ad0136ebb590a4915c2fac&oe=555B543E&__gda__=1430960212_c5576a976cb3f8a4ada092308fe2a537)
+
 ## Sources and Further Reading
 https://source.android.com/devices/#
 http://www.techotopia.com/index.php/An_Overview_of_the_Android_Architecture
