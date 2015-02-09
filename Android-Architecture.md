@@ -1,1 +1,0 @@
-![Image](http://www.techotopia.com/images/1/1b/Android_architecture2.png)
