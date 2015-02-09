@@ -70,7 +70,8 @@ In order for an application to use sensors, it needs to follow certain sequence 
         `// first we need to check the event corresponds to accelerometer reading`  
        ` if(event.sensor.getType()== Sensor.TYPE_ACCELEROMETER){`  
   
-            `displayReading.setText(" X: "+event.values[0]+"\n Y: " +event.values[1]+"\n Z: "+event.values[2]);`  
+            `displayReading.setText(" X: "+event.values[0]+"\n Y: "  
+             +event.values[1]+"\n Z: "+event.values[2]); `
   
         `}`
   
