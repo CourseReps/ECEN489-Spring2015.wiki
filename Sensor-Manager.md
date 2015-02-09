@@ -1,4 +1,3 @@
-#SENSOR MANAGER
 
 ##Sensors Overview
 Android devices have a wide variety of sensors that can capture measurements about the device and its environment. There are three broad categories of sensors supported by the Android platform:  
