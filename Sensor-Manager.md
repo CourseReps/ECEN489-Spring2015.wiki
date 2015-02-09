@@ -43,7 +43,7 @@ In order for an application to use sensors, it needs to follow certain sequence 
    `sensor = sm.getDefaultSensor(Sensor.TYPE_ACCELEROMETER);`
  
 4. Then register a listener for that sensor which waits for the SensorEvent to happen and callsback two methods: `onSensorChanged` method passing in the `SensorEvent` class corresponding to the new reading and `OnAccuracyChanged` method passing in the sensor that changed and the new accuracy  
-  * To register a listener, first implement the main class of the application with `sensoreventlistener`. For example  
+  * To register a listener, first implement the main class of the application with `sensoreventlistener` interface. For example  
         `public class MainActivity extends ActionBarActivity implements SensorEventListener {`
   * Then register a listener by calling the `registerListener` method. This registration is generally done in the `onResume` method rather than in `onCreate` method to save power.  
 `@Override`    
