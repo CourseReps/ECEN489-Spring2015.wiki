@@ -80,7 +80,7 @@ In order for an application to use sensors, it needs to follow certain sequence 
 2. [For applications to read raw accelerometer readings ]()  
   
 ## References
-1. To know about the data interpretation algorithms applied on the raw sensor data, go through the following book written by google developers  
+1. To know about the data interpretation algorithms applied on the raw sensor data, go through the 'professional_android_sensor_programming' book written by google developers  
   
 2. <http://developer.android.com/guide/topics/sensors/sensors_overview.html>  
 3. For a sample code, <http://davidcrowley.me/?p=356>
