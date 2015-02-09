@@ -32,21 +32,20 @@ The next layer is Android’s native libraries. It is this layer that enables th
 **android.util** – A set of utility classes for performing tasks such as string and number conversion, XML handling and date and time manipulation.
 
 This just names a few of the Android native libraries, and does not include any of the core Java libraries.
-package com.example.android.basicnetworking;
 
-`import android.content.Context;
-import android.net.ConnectivityManager;
-import android.net.NetworkInfo;
-import android.os.Bundle;
-import android.support.v4.app.FragmentActivity;
-import android.util.TypedValue;
-import android.view.Menu;
-import android.view.MenuItem;
-
-import com.example.android.common.logger.Log;
-import com.example.android.common.logger.LogFragment;
-import com.example.android.common.logger.LogWrapper;
-import com.example.android.common.logger.MessageOnlyLogFilter;`
+    package com.example.android.basicnetworking;
+    import android.content.Context;
+    import android.net.ConnectivityManager;
+    import android.net.NetworkInfo;
+    import android.os.Bundle;
+    import android.support.v4.app.FragmentActivity;
+    import android.util.TypedValue;
+    import android.view.Menu;
+    import android.view.MenuItem;
+    import com.example.android.common.logger.Log;
+    import com.example.android.common.logger.LogFragment;
+    import com.example.android.common.logger.LogWrapper;
+    import com.example.android.common.logger.MessageOnlyLogFilter;
 
 ## Android Runtime
 Android Runtime consists of Dalvik Virtual machine and Java Core libraries.
