@@ -66,7 +66,7 @@ Resource Manager: Manage the various types of resources we use in our Applicatio
 
 ### Applications
 Applications are the top layer in the Android architecture.  This is where you're every-day Android mobile device user is going to stay, and within this layer users can perform just about any function they need their device to perform.  
-![Image](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0CAcQjRw&url=https%3A%2F%2Flitmus.com%2Fblog%2Fintroducing-email-testing-for-android-webmail-clients&ei=JyrZVJylBMX6PP6QgLAB&psig=AFQjCNEiNcjpMWkPXVqW0mkhkiwpRjEtxA&ust=1423604506530422)
+![Image] (https://litmus.com/blog/wp-content/uploads/2013/05/email-app-icons.jpg)
 
 http://developer.android.com/samples/index.html
 
