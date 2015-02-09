@@ -17,9 +17,11 @@ To integrate sensors in our application, we require three classes and one interf
 * SensorManager: It's the system service that manages sensors. Applications get a reference to the sensor manager by calling `getSystemService` method by passing the argument `CONTEXT.SENSOR_SERVICE`. For example,
                  
 
-* Sensor: 
+* Sensor:  This class creates an instance of a specific sensor. It provides various methods that determine a sensor's capabilities like `getResolution(),getMaximumRange(),getPower(), getVendor(), getVersion()`.These methods are generally used to determine the data interpretation algorithms that are applied on the raw sensor data.  
+
 * SensorEvent: Sensor readings are represented as instances of the `SensorEvent` class. The data this class holds depends on the specific kind of sensor that generated the reading but will include the sensor type, time stamp, accuracy, measurement data associated with that new reading.  
 
-* SensorEventInterface: If an Application wants to receive information from a sensor, then it will have to implement a sensor event listener. This interface defines Call back methods: `OnAccuracyChanged` method and `onSensorChanged`method that are invoked when accuracy of a sensor changes or when the sensor has a new reading resp.
+* SensorEventListener: If an Application wants to receive information from a sensor, then it will have to implement a sensor event listener. This interface defines Call back methods: `OnAccuracyChanged` method and `onSensorChanged`method that are invoked when accuracy of a sensor changes or when the sensor has a new reading resp.
 
 In order for an application to use sensors, it needs to follow certain steps:  
+
