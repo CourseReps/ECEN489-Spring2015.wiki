@@ -44,7 +44,9 @@ Running applications in virtual machines provides a number of advantages. First,
 
 Unlike the JVM, the Dalvik Virtual Machine doesn’t run .class files, instead it runs .dex files. .dex files are built from .class file at the time of compilation and provide increased efficiency in low resource environments. The DVM allows multiple instances to be created simultaneously providing security, isolation, memory management and threading support. 
 
-Trivia: The Dalvik Virtual Machine was developed by Dan Bornstein of Google.
+![Trivia: The Dalvik Virtual Machine was developed by Dan Bornstein of Google.](https://dl-web.dropbox.com/get/tamu/SPRING%202015/ECEN%20489-501/Networking%20sample%20screenshota/Screenshots_2015-02-09-15-17-36.png?_subject_uid=118449238&w=AAAn7cSdFk3MnljFmxvSy4ny-00vvk5rZAOfn9s2e_2pdw)
+
+
 
 ### Core Java Libraries
 These are different from Java SE and Java ME libraries. However these libraries provides most of the functionalities defined in the Java SE libraries.
