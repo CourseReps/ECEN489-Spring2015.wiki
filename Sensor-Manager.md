@@ -5,8 +5,7 @@ Android devices have a wide variety of sensors that can capture measurements abo
    category includes accelerometers, gravity sensors and gyroscope sensors  
 2. Environmental sensors: These sensors measure various environmental parameters, such as pressure and 
    illumination.  
-3. Position sensors: These sensors measure the physical position of a device. This category includes orientation  
-   sensors and magnetometers.  
+3. Position sensors: These sensors measure the physical position of a device. This category includes orientation sensors and magnetometers.  
 
 [To know more about the sensortypes supported by the Android platform click on this link](http://developer.android.com/guide/topics/sensors/sensors_overview.html). This tutorial is about how to acquire raw sensor data from the physical sensors in our applications.
 
@@ -76,8 +75,8 @@ In order for an application to use sensors, it needs to follow certain sequence 
         `}`
   
 ## Sample Code
-1. [For applications to view list of sensors available on a device ]() 
-2. [For applications to read raw accelerometer readings ]()  
+1. [For applications to view list of sensors available on a device ](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/epranaykumar/ViewSensorList/app/src/main/java/com/example/pranaykumar/viewsensorlist) 
+2. [For applications to read raw accelerometer readings ]( https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/epranaykumar/Accelerometer/app/src/main/java/com/example/pranaykumar/accelerometer)  
   
 ## References
 1. To know about the data interpretation algorithms applied on the raw sensor data, go through the 'professional_android_sensor_programming' book written by google developers  
