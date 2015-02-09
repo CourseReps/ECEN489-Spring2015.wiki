@@ -19,12 +19,30 @@ The JDBC API is implemented through the JDBC driver. The JDBC Driver is a set of
 ## The main objects of the JDBC API include:
 
 __**DataSource object**__ is used to establish connections. Although the Driver Manager can also be used to establish a connection, connecting through a DataSource object is the preferred method.
+**Used to establish a connection to the Driver**
+     Class.forName("org.sqlite.JDBC");
 
 _**Connection object**_ controls the connection to the database. An application can alter the behavior of a connection by invoking the methods associated with this object. An application uses the connection object to create statements.
+**Used to establish a connection to the Database**
+     DriverManager.getConnection("jdbc:sqlite:client.db");
 
 _**Statement, PreparedStatement, and CallableStatement objects**_ are used for executing SQL statements. A PreparedStatement object is used when an application plans to reuse a statement multiple times. The application prepares the SQL it plans to use. Once prepared, the application can specify values for parameters in the prepared SQL statement. The statement can be executed multiple times with different parameter values specified for each execution. A CallableStatement is used to call stored procedures that return values. The CallableStatement has methods for retrieving the return values of the stored procedure.
+**Basic statement to Create a table**
+      String sMakeTable = "CREATE TABLE dummy (id numeric, response text)";
+      Statement stmt = conn.createStatement();
+      stmt.executeUpdate(sMakeTable);
+**Basic statement to insert to table**
+     String sMakeInsert = "CREATE TABLE dummy (id numeric, response text)";
+     Statement stmt = conn.createStatement();
+     stmt.executeUpdate(sMakeInsert);
+**Basic Prepare Statement to update table**
+     String updateTableSQL = "UPDATE DBUSER SET USERNAME = ?" + " WHERE USER_ID = ?";
+     preparedStatement = conn.prepareStatement(updateTableSQL);
+     preparedStatement.executeUpdate(updateTableSQL);
 
 _**ResultSet object**_ contains the results of a query. A ResultSet is returned to an application when a SQL query is executed by a statement object. The ResultSet object provides methods for iterating through the results of the query.
 
-
+**This is the Result Set code to select a result**
+     String sMakeSelect = "SELECT response from dummy";
+     ResultSet rs = stmt.executeQuery(sMakeSelect);
 
