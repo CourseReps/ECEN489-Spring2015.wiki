@@ -25,3 +25,6 @@ To integrate sensors in our application, we require three classes and one interf
 
 In order for an application to use sensors, it needs to follow certain steps:  
 
+
+   
+
