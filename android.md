@@ -31,20 +31,22 @@ The next layer is Android’s native libraries. It is this layer that enables th
 
 **android.util** – A set of utility classes for performing tasks such as string and number conversion, XML handling and date and time manipulation.
 
-Some of the important native libraries include the following:
+This just names a few of the Android native libraries, and does not include any of the core Java libraries.
 
-WebKit: It is the browser engine used to display HTML content
+## Android Runtime
+Android Runtime consists of Dalvik Virtual machine and Java Core libraries.
 
-OpenGL: Used to render 2D or 3D graphics content to the screen
+### Dalvik Virtual Machine
 
-### Android Runtime
-Android Runtime consists of Dalvik Virtual machine and Core Java libraries.
+Each application used on the Android platform runs withing its own instance of a DVM.  It is a type of JVM used to run apps and is optimized for low processing power and low memory environments. 
 
-Dalvik Virtual Machine
+Running applications in virtual machines provides a number of advantages. First, applications are unable interfere (intentionally or otherwise) with the operating system or other applications, nor can they directly access the device hardware. Second, this level of abstraction makes applications platform neutral in that they are never tied to any specific hardware.
 
-It is a type of JVM used in android devices to run apps and is optimized for low processing power and low memory environments. Unlike the JVM, the Dalvik Virtual Machine doesn’t run .class files, instead it runs .dex files. .dex files are built from .class file at the time of compilation and provides hifger efficiency in low resource environments. The Dalvik VM allows multiple instance of Virtual machine to be created simultaneously providing security, isolation, memory management and threading support. It is developed by Dan Bornstein of Google.
+Unlike the JVM, the Dalvik Virtual Machine doesn’t run .class files, instead it runs .dex files. .dex files are built from .class file at the time of compilation and provide increased efficiency in low resource environments. The DVM allows multiple instances to be created simultaneously providing security, isolation, memory management and threading support. 
 
-Core Java Libraries
+Trivia: The Dalvik Virtual Machine was developed by Dan Bornstein of Google.
+
+### Core Java Libraries
 These are different from Java SE and Java ME libraries. However these libraries provides most of the functionalities defined in the Java SE libraries.
 
 ### Application Framework
@@ -63,14 +65,8 @@ Location Manager: Location management, using GPS or cell tower
 Resource Manager: Manage the various types of resources we use in our Application
 
 ### Applications
-Applications are the top layer in the Android architecture and this is where our applications are gonna fit. Several standard applications comes pre-installed with every device, such as:
-
-SMS client app
-Dialer
-Web browser
-Contact manager
-As a developer we are able to write an app which replace any existing system app. That is, you are not limited in accessing any particular feature. You are practically limitless and can whatever you want to do with the android (as long as the users of your app permits it). Thus Android is opening endless opportunities to the developer.
-
+Applications are the top layer in the Android architecture.  This is where you're every-day Android mobile device user is going to stay, and within this layer users can perform just about any function they need their device to perform.  
+![Image](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0CAcQjRw&url=https%3A%2F%2Flitmus.com%2Fblog%2Fintroducing-email-testing-for-android-webmail-clients&ei=JyrZVJylBMX6PP6QgLAB&psig=AFQjCNEiNcjpMWkPXVqW0mkhkiwpRjEtxA&ust=1423604506530422)
 
 http://developer.android.com/samples/index.html
 
