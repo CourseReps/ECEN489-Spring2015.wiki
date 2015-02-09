@@ -6,6 +6,12 @@ Android devices have a wide variety of sensors that can capture measurements abo
 2. Environmental sensors: These sensors measure various environmental parameters, such as pressure and illumination.  
 3. Position sensors: These sensors measure the physical position of a device. This category includes orientation sensors and magnetometers.  
 
-[To know more about the sensortypes supported by the Android platform](http://developer.android.com/guide/topics/sensors/sensors_overview.html). This tutorial is about how to acquire raw sensor data from the physical sensors in our application.
+[To know more about the sensortypes supported by the Android platform click on this link](http://developer.android.com/guide/topics/sensors/sensors_overview.html). This tutorial is about how to acquire raw sensor data from the physical sensors in our applications.
 
-## Sensors Overview
+## Sensor Framework
+
+To integrate sensors in our application, we require three classes and one interface from the android.hardware package:  
+*SensorManager  
+*Sensor  
+*SensorEvent  
+*SensorEventInterface
