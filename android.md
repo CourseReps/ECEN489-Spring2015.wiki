@@ -54,7 +54,7 @@ These are the blocks that our applications directly interacts with. These progra
 
 Important blocks of Application framework are:
 
-Activity Manager: Manages the activity life cycle of applications
+ActivityManager: Manages the activity life cycle of applications
 
 Content Providers: Manage the data sharing between applications
 
@@ -69,6 +69,7 @@ Applications are the top layer in the Android architecture.  This is where you'r
 ![Image] (https://litmus.com/blog/wp-content/uploads/2013/05/email-app-icons.jpg)
 
 http://developer.android.com/samples/index.html
+http://developer.android.com/reference/packages.html
 
 ## Sources and Further Reading
 https://source.android.com/devices/#
