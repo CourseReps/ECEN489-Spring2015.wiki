@@ -18,11 +18,17 @@ Also, since the Android operating system is built on such a popular and trustwor
 The next layer is Android’s native libraries. It is this layer that enables the device to handle different types of data to send through the Linux Kernel to command the hardware to perform specific functions****. 
 
 **android.opengl** – A Java interface to the OpenGL ES 3D graphics rendering API.
+
 **android.os** – Provides applications with access to standard operating system services including messages, system services and inter-process communication.
+
 **android.media** – Provides classes to enable playback of audio and video.
+
 **android.net** – A set of APIs providing access to the network stack. Includes android.net.wifi, which provides access to the device’s wireless stack.
+
 **android.provider** – A set of convenience classes that provide access to standard Android content provider databases such as those maintained by the calendar and contact applications.
+
 **android.text** – Used to render and manipulate text on a device display.
+
 **android.util** – A set of utility classes for performing tasks such as string and number conversion, XML handling and date and time manipulation.
 
 Some of the important native libraries include the following:
@@ -64,3 +70,10 @@ Dialer
 Web browser
 Contact manager
 As a developer we are able to write an app which replace any existing system app. That is, you are not limited in accessing any particular feature. You are practically limitless and can whatever you want to do with the android (as long as the users of your app permits it). Thus Android is opening endless opportunities to the developer.
+
+
+http://developer.android.com/samples/index.html
+
+## Sources and Further Reading
+https://source.android.com/devices/#
+http://www.techotopia.com/index.php/An_Overview_of_the_Android_Architecture
