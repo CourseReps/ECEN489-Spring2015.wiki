@@ -9,6 +9,7 @@ There are five main layers of building blocks that make up the Android operating
 
 ## Linux Kernel
 ![](https://www.duosecurity.com/static/images/blog/2012/02/nexus-s-alsr1.png)
+
 The base layer is the Linux Kernel. The whole Android OS is built on top of the Linux Kernel with some further architectural changes.  Based on Linux version 2.6, the kernel provides preemptive multitasking, low-level core system services such as memory, process and power management in addition to providing a network stack and all of the necessary device drivers for hardware such as the device display, Wi-Fi, Bluetooth, audio, etc.
 
 The Linux kernel also acts as an abstraction layer between the hardware and other software layers.  
