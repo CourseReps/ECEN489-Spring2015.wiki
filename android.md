@@ -60,13 +60,8 @@ Unlike the JVM, the Dalvik Virtual Machine doesn’t run .class files, instead i
 
 ![Trivia: The Dalvik Virtual Machine was developed by Dan Bornstein of Google.](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xfp1/v/t1.0-9/10984134_956045854406995_3259677526604846412_n.jpg?oh=e4d765c9d244ad93f11df970575a0f3e&oe=5557F0B7&__gda__=1435721022_488820a5ce4d337fd804519d0d5bd42b)
 
-
-
-### Core Java Libraries
-These are different from Java SE and Java ME libraries. However these libraries provides most of the functionalities defined in the Java SE libraries.
-
 ### Application Framework
-These are the blocks that our applications directly interacts with. These programs manage the basic functions of phone like resource management, voice call management etc. As a developer, you just consider these are some basic tools with which we are building our applications.
+These are the blocks that our applications directly interacts with. These programs manage the basic functions of phone like resource management, voice call management, etc. As a developer, consider these as some basic tools with which we are building our applications.
 
 Important blocks of Application framework are:
 
@@ -80,6 +75,24 @@ Location Manager: Location management, using GPS or cell tower
 
 Resource Manager: Manage the various types of resources we use in our Application
 
+     private void checkNetworkConnection() {
+      // BEGIN_INCLUDE(connect)
+      ConnectivityManager connMgr =
+          (ConnectivityManager) getSystemService(Context.CONNECTIVITY_SERVICE);
+      NetworkInfo activeInfo = connMgr.getActiveNetworkInfo();
+      if (activeInfo != null && activeInfo.isConnected()) {
+          wifiConnected = activeInfo.getType() == ConnectivityManager.TYPE_WIFI;
+          mobileConnected = activeInfo.getType() == ConnectivityManager.TYPE_MOBILE;
+          if(wifiConnected) {
+              Log.i(TAG, getString(R.string.wifi_connection));
+          } else if (mobileConnected){
+              Log.i(TAG, getString(R.string.mobile_connection));
+          }
+      } else {
+          Log.i(TAG, getString(R.string.no_wifi_or_mobile));
+      }
+      // END_INCLUDE(connect)
+    }
 ### Applications
 Applications are the top layer in the Android architecture.  This is where you're every-day Android mobile device user is going to stay, and within this layer users can perform just about any function they need their device to perform.  
 ![Image] (https://litmus.com/blog/wp-content/uploads/2013/05/email-app-icons.jpg)
