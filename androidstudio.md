@@ -51,6 +51,31 @@ The Manifest does a number of things in addition to declaring the app's componen
 * Declare hardware and software features used or required by the app, such as the camera, bluetooth services, or a multi-touch screen.
 * API libraries the app needs to be linked against such as the Google Maps library.
 
+##### Declaring Components
+The primary task of the manifest is to inform the system about the app's components. For example, a manifest file can declare an activity as follows:
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<manifest ... >
+    <application android:icon="@drawable/app_icon.png" ... >
+        <activity android:name="com.example.project.ExampleActivity"
+                  android:label="@string/example_label" ... >
+        </activity>
+        ...
+    </application> 
+</manifest>
+
+In the `<application>` element, the `android:icon` attribute points to resources for an icon that identifies the app.  
+In the `<activity>` element, the `android:` attribute specifies the fully qualified class name of the Activity subclass and the `android:label` attributes specifies a string to use as the user-visible label for the activity.  
+
+You must declare all app components this way:
+* `<activity>` elements for activities
+* `<service>` elements for services
+* `<receiver>` elements for broadcast receivers
+* `<provider>` elements for content providers
+ 
+##### Declaring component capabilities
+You can use an `Intent` to start activities, services and broadcast receivers. The way the system identifies the components that can respond to an intent is by comparing the intent received to the intent filters provided in the manifest file.
 ##### Testing
 * Can utilize a virtual device from the AVD manager
 * Actual Device
