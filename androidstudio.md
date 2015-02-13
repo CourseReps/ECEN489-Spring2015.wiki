@@ -26,16 +26,21 @@ are your XML files.
 
 * Java
     * Can be found under the src/main/java directory
+    * Controls the intent of an activity
 * Resources 
+    * Found under the res folder
     * *Drawable* folders that hold images
     * *Layout* folder with XML that represents the screen designs
     * *Menu* folder with XML of the items that will appear on the Action Bar
     * *Values* folder with XML containing dimensions, strings, and styles
-* AndroidManifest.xml
-    * Informs your system of the app's hardware and software requirements and contains your app's name, icon and version. Also filters the Intents coming in.
 
 #### The Manifest File
-Before the system can start an app component, the system must know that component exists by reading the app's AndroidManifest.xml file. Your app must declare all its components in this file, which must be at the root of the app project directory.  
+Before the system can start an any app component, the system must know that component exists by reading the app's AndroidManifest.xml file. Your app must declare all its components in this file, which must be at the root of the app project directory.  
+* App Components
+    * Activities
+    * Services
+    * Content Providers
+    * Broadcast Recievers
 
 The Manifest does a number of things in addition to declaring the app's components, such as:  
 * Identify any user permission the app requires, such as Internet access or read-access to the user's contacts.
