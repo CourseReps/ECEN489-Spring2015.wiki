@@ -1,10 +1,10 @@
 # LocationManager #
 
-The basic concepts involved in accessing the current geographical location(latitude, longitude) from a GPS enabled android device will be discussed in this tutorial. 
+ The basic concepts involved in accessing the current geographical location(latitude, longitude) from a GPS enabled android device will be discussed in this tutorial. 
 LocationManager class provides access to the system location services. These services allow applications to obtain periodic updates of the device's geographical location, or to fire an application-specified `Intent` when the device enters the proximity of a given geographical location.
 
-The instance of this class is generally retrieved through
- `Context.getSystemService(Context.LOCATION_SERVICE)` 
+ The instance of this class is generally retrieved through
+  `Context.getSystemService(Context.LOCATION_SERVICE)` 
 
 
 ## Important Public Methods and Constants ##
@@ -32,8 +32,133 @@ The instance of this class is generally retrieved through
  * `minDistance` - minimum distance between location updates, in meters
  * `listener` - a LocationListener whose onLocationChanged(Location) method will be called for each location update
 
-7. `public void setTestProviderLocation (String provider, Location loc)`
+7. `public void setTestProviderLocation (String provider, Location location)`
  * Sets a mock location for the given provider.
  * This location will be used in place of any actual location from the provider. The location object must have a minimum number of fields set to be considered a valid LocationProvider Location, as per documentation on Location class.
+
+## LocationListener Interface ##
+
+ `LocationListener` is a public interface used for receiving notifications from the `LocationManager` when the location has changed. The following methods are called if the `LocationListener` has been registered with the location manager service using the `requestLocationUpdates (String provider, long minTime, float minDistance, LocationListener listener)` method.
+
+1. `public abstract void onLocationChanged (Location location)` - called when the location has changed
+2. `public abstract void onProviderDisabled (String provider)` - called when the provider is disabled by the user. If the requestLocationUpdates is called on an already disabled provider, this method is called immediately.
+3. `public abstract void onProviderEnabled (String provider)` - called when the provider is enabled by the user.
+4. `public abstract void onStatusChanged (String provider, int status, Bundle extras)` - called when the provider status changes. This method is called when a provider is unable to fetch a location or if the provider has recently become available after a period of unavailability.
+
+##Permissions##
+ The following two permission need to added to the `AndroidManifest.xml` file to access the GPS services.
+ * ` <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" /> `
+ * ` <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />`
+ 
+## Example Android App ##
+
+### Activity ###
+
+    package com.nagaraj.locationmanagertutorial;
+
+    import android.app.Activity;
+    import android.app.AlertDialog;
+    import android.content.Context;
+    import android.content.DialogInterface;
+    import android.content.Intent;
+    import android.location.Location;
+    import android.location.LocationListener;
+    import android.location.LocationManager;
+    import android.os.Bundle;
+    import android.view.Menu;
+    import android.view.MenuItem;
+    import android.widget.TextView;
+
+    public class GeolocationActivity extends Activity {
+    TextView latitudeText;
+    TextView longitudeText;
+    Context context =this;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_geolocation);
+        latitudeText=(TextView)findViewById(R.id.latitude_text);
+        longitudeText=(TextView)findViewById(R.id.longitude_text);
+        LocationManager locationManager =(LocationManager) getSystemService(Context.LOCATION_SERVICE);
+        LocationListener locationListener= new MyLocationListener();
+        locationManager.requestLocationUpdates(LocationManager.GPS_PROVIDER,0,0,locationListener);
+
+    }
+    private void gpsAlert(){
+    AlertDialog.Builder alertDialogBuilder =new AlertDialog.Builder(context);
+    alertDialogBuilder.setTitle("GPS Alert!");
+    alertDialogBuilder
+            .setMessage("GPS disabled! Press 'Go to Settings' to enable.")
+            .setCancelable(true)
+            .setPositiveButton("Go to Settings", new DialogInterface.OnClickListener() {
+                public void onClick(DialogInterface dialog, int id) {
+                    // if this button is clicked, Redirect to GPS Settings
+                    startActivityForResult(new Intent(android.provider.Settings.ACTION_LOCATION_SOURCE_SETTINGS),    
+                    0);
+                }
+            })
+            .setNegativeButton("Cancel",new DialogInterface.OnClickListener() {
+                public void onClick(DialogInterface dialog,int id) {
+                    // if this button is clicked, just close the dialog box and do nothing
+                    dialog.cancel();
+                }
+            });
+    // create alert dialog
+    AlertDialog alertDialog = alertDialogBuilder.create();
+
+    // show it
+    alertDialog.show();
+
+    }
+    private class MyLocationListener implements LocationListener{
+    @Override
+    public void onLocationChanged(Location location) {
+        if (location != null) {
+            Double latitude = location.getLatitude();
+            Double longitude = location.getLongitude();
+            latitudeText.setText(Double.toString(latitude));
+            longitudeText.setText(Double.toString(longitude));
+        }
+    }
+
+    @Override
+    public void onStatusChanged(String provider, int status, Bundle extras) {
+
+    }
+
+    @Override
+    public void onProviderEnabled(String provider) {
+
+    }
+
+    @Override
+    public void onProviderDisabled(String provider) {
+       gpsAlert();
+    }
+    }
+
+    @Override
+    public boolean onCreateOptionsMenu(Menu menu) {
+        // Inflate the menu; this adds items to the action bar if it is present.
+        getMenuInflater().inflate(R.menu.menu_geolocation, menu);
+        return true;
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(MenuItem item) {
+        // Handle action bar item clicks here. The action bar will
+        // automatically handle clicks on the Home/Up button, so long
+        // as you specify a parent activity in AndroidManifest.xml.
+        int id = item.getItemId();
+
+        //noinspection SimplifiableIfStatement
+        if (id == R.id.action_settings) {
+            return true;
+        }
+
+        return super.onOptionsItemSelected(item);
+    }
+    }
 
 
