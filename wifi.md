@@ -123,7 +123,7 @@ Let us have a small example code that uses this WifiManager class to get list of
     }
 
 
-We need to implement some user permissions in the Maifest.XML to permit our app to have certain WIFI access permissions.
+We need to implement some user permissions in the Maifest.XML to permit our app to have certain WIFI access permissions.  
 `<uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />`  
 `<uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />`  
 
