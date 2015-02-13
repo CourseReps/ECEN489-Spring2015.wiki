@@ -36,6 +36,10 @@ LocationManager class provides access to the system location services. These ser
  * Sets a mock location for the given provider.
  * This location will be used in place of any actual location from the provider. The location object must have a minimum number of fields set to be considered a valid LocationProvider Location, as per documentation on Location class.
 
+8. `public void addProximityAlert (double latitude, double longitude, float radius, long expiration, PendingIntent intent)`
+ * Set a proximity alert for the location given by the position (latitude, longitude) and the given radius.
+ * When the device detects that it has entered or exited the area surrounding the location, the given PendingIntent will be used to create an Intent to be fired
+ 
 ## LocationListener Interface ##
 
  `LocationListener` is a public interface used for receiving notifications from the `LocationManager` when the location has changed. The following methods are called if the `LocationListener` has been registered with the location manager service using the `requestLocationUpdates (String provider, long minTime, float minDistance, LocationListener listener)` method.
@@ -169,3 +173,10 @@ LocationManager class provides access to the system location services. These ser
    ![Sreenshot-3](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/LocationManagerTutorial/rsz_locationmanager1.png)
 
 
+## References ##
+
+* [LocationManager - Android developer Website](http://developer.android.com/reference/android/location/LocationManager.html)
+
+* [Tutorials Point - Location based services](http://www.tutorialspoint.com/android/android_location_based_services.htm)
+
+* [Geolocation tutorial - Youtube](https://www.youtube.com/watch?v=7-n6p6RxSS8)
