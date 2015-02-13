@@ -36,11 +36,11 @@ are your XML files.
 
 App components are the essential building blocks of an Android App. Each component is a different point through which the system can enter your app. There are four different type of app components. Each type serves a distinct purpose and has a distinct lifecycle that defines how the component is created and destroyed. Here are the four types of app components:  
 
-* App Components
-    * Activities
-    * Services
-    * Content Providers
-    * Broadcast Recievers
+##### App Components
+* Activities
+* Services
+* Content Providers
+* Broadcast Receivers
 
 #### The Manifest File
 Before the system can start an any app component, the system must know that component exists by reading the app's AndroidManifest.xml file. Your app must declare all its components in this file, which must be at the root of the app project directory.  
