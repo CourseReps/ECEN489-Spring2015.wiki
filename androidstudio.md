@@ -75,7 +75,25 @@ You must declare all app components this way:
 * `<provider>` elements for content providers
  
 ##### Declaring component capabilities
-You can use an `Intent` to start activities, services and broadcast receivers. The way the system identifies the components that can respond to an intent is by comparing the intent received to the intent filters provided in the manifest file.
+You can use an `Intent` to start activities, services and broadcast receivers. The way the system identifies the components that can respond to an intent is by comparing the intent received to the intent filters provided in the manifest file.  
+You can declare an intent filter for your component by adding an `<intent-filter>` element as a child of the component's declaration element.  
+For example, if you built an email app with an activity for composing a new email, you can declare an intent filter to respond to "send" intents (in order to send a new email) like this:
+
+```xml
+<manifest ... >
+    ...
+    <application ... >
+        <activity android:name="com.example.project.ComposeEmailActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <data android:type="*/*" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
+```  
+Then, if another app creates an intent withe `ACTION_SEND` action and pass it to `startActivity()`, the system may start your activity so the user can draft and send an email.
 ##### Testing
 * Can utilize a virtual device from the AVD manager
 * Actual Device
