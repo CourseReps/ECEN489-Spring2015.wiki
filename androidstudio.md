@@ -14,28 +14,35 @@ Additional features found in this IDE include (not limited to):
 3. Download [Android Studio](http://developer.android.com/sdk/index.html) and install any additional packages from the SDK manager that you need.
 
 ### Android Studio Tour
-![Image] (http://developer.android.com/images/tools/studio-helloworld-design.png)
-
 #### Android Project Structure
-* _Gradle_ takes your Java code and XML layout and then uses the latest Android build tool to create the app package file, also known as an APK file. With Gradle you can customize your configurations to have development or production versions of the app that behave differently, or add dependencies for third-party libraries.
-
-Your App has two main entities:
+###### Your App has two main entities:  
 1. What you want your app to do 
 2. How you want your app to look 
-Android Studio has a distinct way of managing these two entities. One is your JAVA files the other
-is your XML files.
 
-##### Activities (Screens)
+Android Studio has a distinct way of managing these two entities. One are your JAVA files, the other
+are your XML files.
+
+![Image] (http://developer.android.com/images/tools/studio-helloworld-design.png)
+
 * Java
-    * Under the src/main/java directory
+    * Can be found under the src/main/java directory
 * Resources 
     * *Drawable* folders that hold images
     * *Layout* folder with XML that represents the screen designs
     * *Menu* folder with XML of the items that will appear on the Action Bar
     * *Values* folder with XML containing dimensions, strings, and styles
 * AndroidManifest.xml
-    * Informs your system of the app's hardware and software requirements and contains your app's name,icon and version. Also filters the Intents coming in.
-* 
+    * Informs your system of the app's hardware and software requirements and contains your app's name, icon and version. Also filters the Intents coming in.
+
+#### The Manifest File
+Before the system can start an app component, the system must know that component exists by reading the app's AndroidManifest.xml file. Your app must declare all its components in this file, which must be at the root of the app project directory.  
+
+The Manifest does a number of things in addition to declaring the app's components, such as:  
+* Identify any user permission the app requires, such as Internet access or read-access to the user's contacts.
+* Declare the minimum API Level required by the app, based on which APIs the app uses.
+* Declare hardware and software features used or required by the app, such as the camera, bluetooth services, or a multi-touch screen.
+* API libraries the app needs to be linked against such as the Google Maps library.
+
 ##### Testing
 * Can utilize a virtual device from the AVD manager
 * Actual Device
