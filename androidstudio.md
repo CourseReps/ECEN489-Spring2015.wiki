@@ -64,9 +64,9 @@ The primary task of the manifest is to inform the system about the app's compone
         ...
     </application> 
 </manifest>
-
+```
 In the `<application>` element, the `android:icon` attribute points to resources for an icon that identifies the app.  
-In the `<activity>` element, the `android:` attribute specifies the fully qualified class name of the Activity subclass and the `android:label` attributes specifies a string to use as the user-visible label for the activity.  
+In the `<activity>` element, the `android:name` attribute specifies the fully qualified class name of the Activity subclass and the `android:label` attributes specifies a string to use as the user-visible label for the activity.  
 
 You must declare all app components this way:
 * `<activity>` elements for activities
