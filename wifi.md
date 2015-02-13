@@ -121,4 +121,15 @@ Let us have a small example code that uses this WifiManager class to get list of
 
         }
     }
-`}`
+
+
+We need to implement some user permissions in the Maifest.XML to permit our app to have certain WIFI access permissions.
+`<uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />`  
+`<uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />`  
+
+## References
+[http://www.tutorialspoint.com/android/android_wi_fi.htm](http://www.tutorialspoint.com/android/android_wi_fi.htm)  
+[http://developer.android.com/reference/android/net/wifi/WifiManager.html](http://developer.android.com/reference/android/net/wifi/WifiManager.html)  
+[http://developer.android.com/reference/android/net/wifi/WifiManager.MulticastLock.html](http://developer.android.com/reference/android/net/wifi/WifiManager.MulticastLock.html)  
+[http://developer.android.com/reference/android/net/wifi/WifiManager.WifiLock.html](http://developer.android.com/reference/android/net/wifi/WifiManager.WifiLock.html)  
+[http://developer.android.com/reference/android/net/wifi/WifiManager.WpsCallback.html](http://developer.android.com/reference/android/net/wifi/WifiManager.WpsCallback.html)
