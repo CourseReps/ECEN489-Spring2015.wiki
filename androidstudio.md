@@ -34,13 +34,16 @@ are your XML files.
     * *Menu* folder with XML of the items that will appear on the Action Bar
     * *Values* folder with XML containing dimensions, strings, and styles
 
-#### The Manifest File
-Before the system can start an any app component, the system must know that component exists by reading the app's AndroidManifest.xml file. Your app must declare all its components in this file, which must be at the root of the app project directory.  
+App components are the essential building blocks of an Android App. Each component is a different point through which the system can enter your app. There are four different type of app components. Each type serves a distinct purpose and has a distinct lifecycle that defines how the component is created and destroyed. Here are the four types of app components:  
+
 * App Components
     * Activities
     * Services
     * Content Providers
     * Broadcast Recievers
+
+#### The Manifest File
+Before the system can start an any app component, the system must know that component exists by reading the app's AndroidManifest.xml file. Your app must declare all its components in this file, which must be at the root of the app project directory.  
 
 The Manifest does a number of things in addition to declaring the app's components, such as:  
 * Identify any user permission the app requires, such as Internet access or read-access to the user's contacts.
