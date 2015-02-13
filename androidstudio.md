@@ -110,9 +110,10 @@ android:minSdkVersion="7" android:targetSdkVersion="19" />
 </manifest>
 ```
 Now, devices that do not have a camera and have and Android API lower than 7 cannot install your app.
+
 ##### Testing
 * Can utilize a virtual device from the AVD manager
-* Actual Device
+* Can use an android device
 
 ### Helpful Tips
 1. Under Help->Default Keymap References, you can find all available keyboard shortcuts.
@@ -121,5 +122,5 @@ Now, devices that do not have a camera and have and Android API lower than 7 can
 ### Helpful Links
 * [Android Studio Tutorial](http://developer.android.com/tools/studio/index.html)
 * [The New Boston](https://www.thenewboston.com/videos.php?cat=278)
-
+* [Application Fundamentals|Android] (http://developer.android.com/guide/components/fundamentals.html)
 
