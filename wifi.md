@@ -127,7 +127,7 @@ We need to implement some user permissions in the Maifest.XML to permit our app 
 `<uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />`  
 `<uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />`  
 
-![WiFi App](C:\Users\tungala\Desktop\Mobile Sensing\img.png)
+![WiFi App](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/nranudeep1990/img.png)
 
 ## References
 [http://www.tutorialspoint.com/android/android_wi_fi.htm](http://www.tutorialspoint.com/android/android_wi_fi.htm)  
