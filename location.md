@@ -27,10 +27,10 @@ The instance of this class is generally retrieved through
  * The result from this method can be used to alert the user to enable GPS.
 
 6. `public void requestLocationUpdates (String provider, long minTime, float minDistance, LocationListener listener)`
- *`provider` - the name of the provider with which to register
- *`minTime`  - minimum time interval between location updates, in milliseconds
- *`minDistance` - minimum distance between location updates, in meters
- *`listener` - a LocationListener whose onLocationChanged(Location) method will be called for each location update
+ * `provider` - the name of the provider with which to register
+ * `minTime`  - minimum time interval between location updates, in milliseconds
+ * `minDistance` - minimum distance between location updates, in meters
+ * `listener` - a LocationListener whose onLocationChanged(Location) method will be called for each location update
 
 7. `public void setTestProviderLocation (String provider, Location loc)`
  * Sets a mock location for the given provider.
