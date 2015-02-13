@@ -163,12 +163,12 @@ LocationManager class provides access to the system location services. These ser
 
 ## Screenshots of the app ##
 
-![Screenshot -1](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/LocationManagerTutorial/rsz_Locationmanager-3.png)
+![Screenshot -1](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/LocationManagerTutorial/rsz_locationmanager-3.png)
 
 
-![Screenshot -2](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/LocationManagerTutorial/rsz_Locationmanager2.png)
+![Screenshot -2](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/LocationManagerTutorial/rsz_locationmanager2.png)
 
 
-![Sreenshot-3](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/LocationManagerTutorial/rsz_Locationmanager1.png)
+![Sreenshot-3](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/tjnagaraj/LocationManagerTutorial/rsz_locationmanager1.png)
 
 
