@@ -27,7 +27,6 @@ The instance of this class is generally retrieved through
  * The result from this method can be used to alert the user to enable GPS.
 
 6. `public void requestLocationUpdates (String provider, long minTime, float minDistance, LocationListener listener)`
- Parameters:
  *`provider` - the name of the provider with which to register
  *`minTime`  - minimum time interval between location updates, in milliseconds
  *`minDistance` - minimum distance between location updates, in meters
