@@ -36,9 +36,9 @@ The list returned by this `startScan()` method of wifimanger is of ScanResult ty
 `(wifiList.get(1)).toString(); //converts data of ScanResult() to String`  
 
 Let us have a small example code that uses this WifiManager class to get list of available networks.  
-`package com.example.tungala.tutorialwifimanager;
+`package com.example.tungala.tutorialwifimanager;`
 
-import android.annotation.SuppressLint;
+`import android.annotation.SuppressLint;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
@@ -51,12 +51,12 @@ import android.view.Menu;
 import android.view.MenuItem;
 import android.widget.ArrayAdapter;
 import android.widget.ListView;
-import android.widget.ScrollView;
+import android.widget.ScrollView;`
 
-import java.util.List;
+`import java.util.List;`
 
 
-public class MainActivity extends ActionBarActivity {
+`public class MainActivity extends ActionBarActivity {`
 
     WifiManager wifiManager;
     NetworkScanner scanner;
