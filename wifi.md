@@ -121,5 +121,4 @@ Let us have a small example code that uses this WifiManager class to get list of
 
         }
     }
-}
-`
+`}`
