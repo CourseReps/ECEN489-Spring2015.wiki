@@ -6,7 +6,14 @@ Applications developed on Android can have access to the state of Wireless conne
 The information that an application can access includes connected network's link speed,IP address, negotiation state, other networks information. Applications can also scan, add, save, terminate and initiate WiFi connections.
 
 This WifiManager class object can be instantiated using following syntax  
-`WifiManager wifimanager = (WifiManager) getSystemService(Context.WIFI_SERVICE);`   
+`WifiManager wifimanager = (WifiManager) getSystemService(Context.WIFI_SERVICE);`
+
+WifiManager class has three nested classes in it  
+* [WifiManager.MulticastLock](http://developer.android.com/reference/android/net/wifi/WifiManager.MulticastLock.html) Allows an application to receive Wifi Multicast packets.
+* [WifiManager.WifiLock](http://developer.android.com/reference/android/net/wifi/WifiManager.WifiLock.html)  Allows an application to keep the Wi-Fi radio awake.
+* [WifiManager.WpsCallback](http://developer.android.com/reference/android/net/wifi/WifiManager.WpsCallback.html) Interface for callback invocation on a start WPS action .
+
+   
 This `wifimanager` object can access many methods that can provide almost all details as mentioned in second paragraph. List of some common syntax's are as follows   
 `To get BSSID :: wifiManager.getConnectionInfo().getBSSID()`   
 `To get RSSID :: wifiManager.getConnectionInfo().getRssi()`   
@@ -27,4 +34,5 @@ Here to get the list of available networks i.e to read the startScan() of wifima
 The list returned by this `startScan()` method of wifimanger is of ScanResult type. The information in these list objects can be accessed as follows:  
 `List<ScanResult> wifiList = wifimanager.startScan();`  
 `(wifiList.get(1)).toString(); //converts data of ScanResult() to String`  
-  
+
+Let us have a small example code that uses this WifiManager class to get list of available networks.
