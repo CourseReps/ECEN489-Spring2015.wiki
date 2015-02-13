@@ -75,8 +75,10 @@ You must declare all app components this way:
 * `<provider>` elements for content providers
  
 ##### Declaring component capabilities
-You can use an `Intent` to start activities, services and broadcast receivers. The way the system identifies the components that can respond to an intent is by comparing the intent received to the intent filters provided in the manifest file.  
+You can use an `Intent` to start activities, services and broadcast receivers. The way the system identifies the components that can respond to an intent is by comparing the intent received to the intent filters provided in the manifest file. 
+ 
 You can declare an intent filter for your component by adding an `<intent-filter>` element as a child of the component's declaration element.  
+
 For example, if you built an email app with an activity for composing a new email, you can declare an intent filter to respond to "send" intents (in order to send a new email) like this:
 
 ```xml
@@ -94,6 +96,20 @@ For example, if you built an email app with an activity for composing a new emai
 </manifest>
 ```  
 Then, if another app creates an intent withe `ACTION_SEND` action and pass it to `startActivity()`, the system may start your activity so the user can draft and send an email.
+
+##### Declaring app requirements
+Try to clearly define what features are needed by your app by declaring it in the manifest file. That way devices that lack a certain feature cannot install your app. For example, if your app requires a camera and uses APIs introduced in API level 7, you should declare these as requirements in your manifest file:
+
+```xml
+<manifest ... >
+    <uses-feature android:name="android.hardware.camera.any"
+                  android:required="true" />
+    <uses-sdk 
+android:minSdkVersion="7" android:targetSdkVersion="19" />
+    ...
+</manifest>
+```
+Now, devices that do not have a camera and have and Android API lower than 7 cannot install your app.
 ##### Testing
 * Can utilize a virtual device from the AVD manager
 * Actual Device
