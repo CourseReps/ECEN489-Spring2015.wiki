@@ -128,6 +128,9 @@ After calling the BluetoothAdapter class, attributes can now be obtained or set 
   * others can be found [here.](http://developer.android.com/reference/android/bluetooth/BluetoothAdapter.html)
 
 ---
+######Code can be found:
+[Here.](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/gmnealusn/Bluetooth%20Tutorial%20Code)
+---
 ####References
 History and Specifications: [Bluetooth.com](http://www.bluetooth.com/Pages/Fast-Facts.aspx)
 
@@ -137,6 +140,8 @@ OBEX information: [Bluetooth.com](https://developer.bluetooth.org/TechnologyOver
 
 Bluetooth Android Package Info: [Android Studio Developers](http://developer.android.com/reference/android/bluetooth/package-summary.html)
 
+
+
 ---
-########Special Thanks to:
+######Special Thanks to:
 George Sullivan for assistance with coding problems.
