@@ -1,4 +1,5 @@
 # Google Fusion Tables
+![](http://icons.iconarchive.com/icons/alecive/flatwoken/512/Apps-Google-Drive-Fusion-Tables-icon.png)
 ## Introduction
 Google Fusion Tables are part of an experimental tool set created by Google to gather and visualize data. They are powered by a online interface that provides a rich feature set to viewing and analyzing data in a whole new way. Fusion Tables are also easily shared with others for viewing or collaboration. Fusion Tables can be used to create many simple graphical representations of collected data such as pie charts, bar charts and line graphs. Aside from conventional representations of data, they can also be used to create interactive visualizations such as dynamically plotting data on a map using geographical coordinates.  
 
@@ -15,31 +16,46 @@ Requests to a Fusion Table are performed using RESTful syntax or SQL statements.
 Table structure, column, style, and template data is handled using RESTful HTTP requests while row data is handled using SQL queries. REST HTTP requests return data as JSON data structures while SQL HTTP requests can return data in either CSV or JSON formats. The URI format used with REST HTTP verbs may look something like:  
 `https://www.googleapis.com/fusiontables/v2/tables/tableId/columns`  
 while the format used with SQL statements may look something like:  
-`https://www.googleapis.com/fusiontables/v2/query?sql=query`
-
-****************************************************************
-
-Data can be added, edited, or removed from a table by using what are essentially SQL statements that are embedded in HTTP requests. The HTTP request consists of the URL of the  For example, a simple SELECT command to view specific data from the table would be formatted as follows:
-
-
-https://www.googleapis.com/fusiontables/v2/query?sql=SELECT  <column_spec> FROM <table_id>
-
-SELECT ROWID, Product, Inventory FROM 1KxVV0wQXhxhMScSDuqr-0Ebf0YEt4m4xzVplKd4
+`https://www.googleapis.com/fusiontables/v2/query?sql=query`  
+More info on REST can be found on these web pages (from the getting started page):  
+[Building Web Services the REST Way](http://www.xfront.com/REST-Web-Services.html)  
+[HTTP 1.1 method definitions](http://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html)  
 
 
-Requests to the Fusion Tables API for public data must be accompanied by an identifier, such as an API key
+## Creating a Google Fusion Tables Project
+### Creating a Project Using the Web Interface
+* First, the you must register with with Google by [creating an account]      (https://www.google.com/accounts/NewAccount) if you have not done so already. 
+* Head to [Google Drive](https://www.google.com/drive/) and login with your Google account
+* Under the _New_ button on the left pane, select _more_ then select _connect more apps_
+* In the search box type in _Fusion Tables_ then click _Connect_
+* Now under the _New_ button in the _more_ category there should be an option to create a new Google Fusion Table
 
+### Creating a Project Using the Developers Console
+* First, the you must register with with Google by [creating an account]      (https://www.google.com/accounts/NewAccount) if you have not done so already. 
+* Next, go to the [Google Developers Console](https://console.developers.google.com/)
+* Click the _Create Project_ button and choose your project name and project ID
 
+### Generating Client IDs and Public API keys
+* Under the _APIs & auth_ section on the left, choose APIs and enable the _Fusion Tables API_ 
+* You will also need your SHA1 key if you are creating a _Client ID_ for an Android application. In order to find the SHA1 key for Android Studio, first find the directory where the `debug.keystore` is located. It will most likely be in a directory similar to `C:\Users\User_Name\.android`. Next, open a terminal and navigate to the directory where the `keytool.exe` program is located. It will most likely be in a directory similar to `C:\Program Files\Java\jre7\bin`. Finally, run the command  
+ `keytool -list -v -keystore C:\Users\User_Name\.android\debug.keystore`. If the terminal asks for a password the default password is _android_. The terminal should then display all certificate fingerprints including your SHA1 key.
+* You should then navigate to the _Consent screen_ under _APIs & auth_ and fill in the appropriate fields for your project. The consent screen is what will be shown to users whenever you request access to their private data using your client ID. Once the information is provided, you can then create a new _Client ID_ with OAuth 2.0
+* Using the SHA1, you can generate a Client ID or a Public API access key under the _Credentials_ screen. The Client ID is used if any personal or private data will be shared such as contact lists, usernames, or passwords and is used to generate a secure access token for the user. The public API key is used when no private information is to be shared. API keys do not require user action or consent and do not grant access to private information nor are they used for user authentication.
+* Additional info on authorization requests can be found [here](https://developers.google.com/fusiontables/docs/v1/using#auth).
 
-The Fusion Tables API allows you to use HTTP requests to programmatically to perform these tasks, which are also available in the Fusion Tables web application:
-Table structure, metadata, and visualization settings are represented as JSON data structures accessible through RESTful HTTP requests. Row data is handled using a subset of SQL statements sent as HTTP requests, and can be retrieved in either CSV or JSON formats.
+![Web Server Applications](https://developers.google.com/accounts/images/webflow.png)
+
 
 
 
 
 
 ## Useful Links
-Getting started: https://developers.google.com/fusiontables/docs/v2/getting_started  
-Using the API: https://developers.google.com/fusiontables/docs/v2/using  
-SQL Queries: https://developers.google.com/fusiontables/docs/v2/sql-reference  
-API Client library for Java: https://developers.google.com/api-client-library/java/apis/fusiontables/v1
+[Tutorials Page](https://support.google.com/fusiontables/answer/184641?hl=en)  
+[Getting Started](https://developers.google.com/fusiontables/docs/v2/getting_starte)  
+[Using the API](https://developers.google.com/fusiontables/docs/v2/using)  
+[SQL Queries](https://developers.google.com/fusiontables/docs/v2/sql-reference)  
+[API Client Library for Java](https://developers.google.com/api-client-library/java/apis/fusiontables/v2)  
+[Google Developers Console](https://console.developers.google.com/)  
+[Using OAuth 2.0 to Access Google APIs](https://developers.google.com/accounts/docs/OAuth2)  
+[Using OAuth 2.0 for Authorization to Fusion Tables in Web Applications](https://developers.google.com/fusiontables/docs/articles/oauthfusiontables)  
