@@ -10,5 +10,12 @@ If your application creates a database, this database is by default saved in the
 
 The parts of the above directory are constructed based on the following rules. DATA is the path which the Environment.getDataDirectory() method returns. APP_NAME is your application name. FILENAME is the name you specify in your application code for the database.
 
-http://www.vogella.com/tutorials/AndroidSQLite/article.html#overview_sqliteandroid
+##SQLite architecture
+1. Packages
+
+>android.database
+contains all necessary classes for working with databases.
+
+>android.database.sqlite
+contains the SQLite specific classe.
 
