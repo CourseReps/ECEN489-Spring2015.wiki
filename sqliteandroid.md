@@ -11,7 +11,7 @@ If your application creates a database, this database is by default saved in the
 The parts of the above directory are constructed based on the following rules. DATA is the path which the Environment.getDataDirectory() method returns. APP_NAME is your application name. FILENAME is the name you specify in your application code for the database.
 
 ##SQLite architecture
-1. Packages
+### Packages
 
 >android.database
 
@@ -21,7 +21,7 @@ The parts of the above directory are constructed based on the following rules. D
 
  contains the SQLite specific classe.
 
-2. Creating and updating database with SQLiteOpenHelper
-   *what is SQLiteOpenHelper
+### Creating and updating database with SQLiteOpenHelper
+1. what is SQLiteOpenHelper
 A helper class to manage database creation and version management.
 You can create a subclass implementing onCreate(SQLiteDatabase), onUpgrade(SQLiteDatabase, int, int) and optionally onOpen(SQLiteDatabase), and this class takes care of opening the database if it exists, creating it if it does not, and upgrading it as necessary. Transactions are used to make sure the database is always in a sensible state.
