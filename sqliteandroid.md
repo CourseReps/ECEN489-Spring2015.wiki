@@ -22,8 +22,20 @@ The parts of the above directory are constructed based on the following rules. D
  contains the SQLite specific classe.
 
 ### Creating and updating database with SQLiteOpenHelper
-1. what is SQLiteOpenHelper? 
+what is SQLiteOpenHelper? 
 
 A helper class to manage database creation and version management.
 
-To create and upgrade a database in your Android application you create a subclass of the > SQLiteOpenHelper class. In the constructor of your subclass you call the super() method of SQLiteOpenHelper, specifying the database name and the current database version.
+To create and upgrade a database in your Android application you create a subclass of the SQLiteOpenHelper class. In the constructor of your subclass you call the super() method of SQLiteOpenHelper, specifying the database name and the current database version.
+
+In this class you need to override the following methods to create and update your database.
+
+* onCreate() - is called by the framework, if the database is accessed but not yet created.
+
+* onUpgrade() - called, if the database version is increased in your application code. This method allows you to update an existing database schema or to drop the existing database and recreate it via the onCreate() method.
+
+Both methods receive an SQLiteDatabase object as parameter which is the Java representation of the database.
+
+The SQLiteOpenHelper class provides the getReadableDatabase() and getWriteableDatabase() methods to get access to an SQLiteDatabase object; either in read or write mode.
+
+The database tables should use the identifier _id for the primary key of the table. Several Android functions rely on this standard.
