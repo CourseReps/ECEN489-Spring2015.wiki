@@ -39,3 +39,43 @@ Both methods receive an SQLiteDatabase object as parameter which is the Java rep
 The SQLiteOpenHelper class provides the getReadableDatabase() and getWriteableDatabase() methods to get access to an SQLiteDatabase object; either in read or write mode.
 
 The database tables should use the identifier _id for the primary key of the table. Several Android functions rely on this standard.
+
+_**Useful Tips:**_
+
+It is good practice to create a separate class per table. This class defines static onCreate() and onUpgrade() methods. These methods are called in the corresponding methods of SQLiteOpenHelper. This way your implementation of SQLiteOpenHelper stays readable, even if you have several tables.
+
+### SQLiteDatabase
+SQLiteDatabase is the base class for working with a SQLite database in Android and provides methods to open, query, update and close the database.
+
+More specifically SQLiteDatabase provides the insert(), update() and delete() methods.
+
+In addition it provides the execSQL() method, which allows to execute an SQL statement directly.
+
+The object ContentValues allows to define key/values. The key represents the table column identifier and the value represents the content for the table record in this column. ContentValues can be used for inserts and updates of database entries.
+
+Queries can be created via the rawQuery() and query() methods or via the SQLiteQueryBuilder class .
+
+rawQuery() directly accepts an SQL select statement as input.
+
+query() provides a structured interface for specifying the SQL query.
+
+SQLiteQueryBuilder is a convenience class that helps to build SQL queries.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Reference 
+http://developer.android.com/
+
+http://www.vogella.com/tutorials/AndroidSQLite/article.html
