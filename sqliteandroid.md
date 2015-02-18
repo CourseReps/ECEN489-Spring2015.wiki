@@ -14,8 +14,14 @@ The parts of the above directory are constructed based on the following rules. D
 1. Packages
 
 >android.database
-contains all necessary classes for working with databases.
+
+ contains all necessary classes for working with databases.
 
 >android.database.sqlite
-contains the SQLite specific classe.
 
+ contains the SQLite specific classe.
+
+2. Creating and updating database with SQLiteOpenHelper
+   *what is SQLiteOpenHelper
+A helper class to manage database creation and version management.
+You can create a subclass implementing onCreate(SQLiteDatabase), onUpgrade(SQLiteDatabase, int, int) and optionally onOpen(SQLiteDatabase), and this class takes care of opening the database if it exists, creating it if it does not, and upgrading it as necessary. Transactions are used to make sure the database is always in a sensible state.
