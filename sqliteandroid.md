@@ -78,4 +78,4 @@ SQLiteQueryBuilder is a convenience class that helps to build SQL queries.
 ## Reference 
 http://developer.android.com/
 
-http://www.vogella.com/tutorials/AndroidSQLite/article.html
+http://www.vogella.com/tutorials/AndroidSQLite/article.html#overview_sqliteandroid
