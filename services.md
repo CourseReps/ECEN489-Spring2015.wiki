@@ -48,3 +48,14 @@ Just like activities, services must be declared in the AndroidManifest.xml file:
           ...
        </application>
     </manifest>
+
+# Sample Code
+
+If you're just here for some sample code.  Refer to this example project to see a working example of how services work.
+
+# Helpful Links
+[Android API: Services](http://developer.android.com/guide/components/services.html)
+[Android API: Bound Services](http://developer.android.com/guide/components/bound-services.html)
+[Android API: Messages](http://developer.android.com/reference/android/os/Message.html)
+[Stackoverflow: Getting an Android Service to Communicate With an Activity](http://stackoverflow.com/questions/2463175/how-to-have-android-service-communicate-with-activity)
+[Stack Overflow: How to Get an Android Bound Service to Survive a Configuration Restart](http://stackoverflow.com/questions/16169488/how-to-get-an-android-bound-service-to-survive-a-configuration-restart)
