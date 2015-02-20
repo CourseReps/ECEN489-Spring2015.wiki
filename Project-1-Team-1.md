@@ -15,8 +15,8 @@ Server:
 Fusion Table:
 * Solve OAuth authentication issues
 
-# Project Deliverables
-## 2/23/15
+## Project Deliverables
+### 2/23/15
 Promiscuous Box (Mandel): Implement promiscuous mode on wireless card. Be able to detect MAC addresses on a connected network.
 
 R2Data (Benito): Investigate database design and format. Determine columns and what types of data the database will hold.
