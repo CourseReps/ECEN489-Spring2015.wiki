@@ -59,3 +59,5 @@ More info on REST can be found on these web pages (from the getting started page
 [Google Developers Console](https://console.developers.google.com/)  
 [Using OAuth 2.0 to Access Google APIs](https://developers.google.com/accounts/docs/OAuth2)  
 [Using OAuth 2.0 for Authorization to Fusion Tables in Web Applications](https://developers.google.com/fusiontables/docs/articles/oauthfusiontables)  
+[OAuth 2.0 Client Library for Java](https://developers.google.com/api-client-library/java/apis/oauth2/v1)
+
