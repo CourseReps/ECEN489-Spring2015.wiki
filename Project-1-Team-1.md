@@ -17,10 +17,10 @@ Fusion Table:
 
 ## Project Deliverables
 ### 2/23/15
-Promiscuous Box (Mandel): Implement promiscuous mode on wireless card. Be able to detect MAC addresses on a connected network.
+Promiscuous Box (Mandel): Process and attempt to parse dumped data from wireless card. 
 
-R2Data (Benito): Investigate database design and format. Determine columns and what types of data the database will hold.
+R2Data (Benito): Collaborate and define interface between PB and R2Data. Investigate database design and format. 
 
-Server (Pranay): Create prototype java server that handles JSON objects.
+Server (Pranay): Create prototype java server that uses SQL database to interface with R2Data.
 
 Fusion Table (Trevor): Investigate OAuth authentication and interfacing the fusion table from the server.
