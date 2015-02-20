@@ -51,7 +51,7 @@ Just like activities, services must be declared in the AndroidManifest.xml file:
 
 # Sample Code
 
-If you're just here for some sample code.  Refer to this example project to see a working example of how services work.
+If you're just here for some sample code.  Refer to [this example project](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/I-Love-Github/Demos-and-Research/HelloBluetooth) to see a working example of how services work.
 
 # Helpful Links
 [Android API: Services](http://developer.android.com/guide/components/services.html)
