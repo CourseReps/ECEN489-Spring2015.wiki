@@ -23,4 +23,4 @@ R2Data (Benito): Collaborate and define interface between PB and R2Data. Investi
 
 Server (Pranay): Create prototype java server that uses SQL database to interface with R2Data.
 
-Fusion Table (Trevor): Investigate OAuth authentication and interfacing the fusion table from the server.
+Fusion Table (Trevor): Investigate OAuth authentication and have an authentication procedure working.
