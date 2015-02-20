@@ -35,4 +35,16 @@ Services created with **onStart()** will persist until the system destroys it to
 
 **START_STICKY**: Once the service is destroyed, the system will automatically restart it and call **onStartcommand()**.  This will allow the service to effectively run forever.
 
-**START_REDELIVER_INTENT**: Once the service is destroyed, it will not restart automatically.  It is up to the activity to recreate it.
+**START_REDELIVER_INTENT**: This wiki is not covering intent-driven services, but this persistence option redelivers the last intent in addition to restarting it whenever it is destroyed.
+
+# Android Manifest
+
+Just like activities, services must be declared in the AndroidManifest.xml file:
+
+`<manifest ... >`
+  `...`
+  `<application ... >`
+      `<service android:name=".ExampleService" />`
+      `...`
+  `</application>`
+`</manifest>`
