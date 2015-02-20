@@ -37,9 +37,9 @@ F - Interface with android
 
 **R2Data**
 
-M - 
+M - Collect database file from PB 
 
-W -
+W - 
 
 F -
 
@@ -53,7 +53,7 @@ F - Push data to fustion table
 
 **el Cloudo**
 
-M - 
+M - Insert data to fusion tables from mock server
 
 W - 
 
