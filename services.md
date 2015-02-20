@@ -17,4 +17,22 @@ Services can run persistently or as one-shot functions.  They can interact with 
 
 ## Communication
 
-Two ways of communicating with services are through Intents and Messages -- this tutorial will not cover these methods, but they are well documented in the Android API.
+Two ways of communicating with services are through Intents and Messages -- this wiki will not cover these methods, but they are well documented in the Android API.
+
+For our purposes, the most convenient way of interacting with a service is by **binding** our activity to it using bindService().  This gives our activity access to that service's public methods.  If we pass a reference of our activity to the service, we get direct two-way communication between the service and our activity.
+
+Always call **onUnbind()** and **stopService()** in the **onStop()** method of your activity.  This ensures that services do not run persistently and waste user resources.  Eventually, the Android system will remove the service to free up resources, but we're responsible adults and should not rely on the system to handle our garbage collection.
+
+## Persistence
+
+Services created with **onBind()** only persist as long as activities are bound to it.  Once all activities are unbound, it will self-destruct.
+
+Calling **stopService()** from an activity or **stopSelf()** from within the service will also cause it to self-destruct.
+
+Services created with **onStart()** will persist until the system destroys it to free up resources.  If this is not desired, there are three levels of persistence that can be used during the creation process:
+
+**START_NOT_STICKY**: Once the service is destroyed, it will not restart automatically.  It is up to the activity to recreate it.
+
+**START_STICKY**: Once the service is destroyed, the system will automatically restart it and call **onStartcommand()**.  This will allow the service to effectively run forever.
+
+**START_REDELIVER_INTENT**: Once the service is destroyed, it will not restart automatically.  It is up to the activity to recreate it.
