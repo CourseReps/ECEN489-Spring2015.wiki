@@ -8,19 +8,52 @@
 
 ## Critical Needs
 
-****Promiscuous Box
+**Promiscuous Box**
 * Turn card into promiscuous mode and detect/read MAC addresses
 * Store MAC addresses in database
 * Push data to android phone 
 
-****R2Data
+**R2Data**
 * Get data from PB using Bluetooth
 * Give data to The Notorious S.V.R using WIFI
 
-****The Notorious S.V.R
+**The Notorious S.V.R**
 * Get data from R2Data using WIFI
 * Give date to el Cloudo using WIFI
 
-****el Cloudo
+**el Cloudo**
 * Get date from The Notorious S.V.R using WIFI
-* Display data 
+* Display data
+
+## Deliverables
+
+**Promiscuous Box**
+M - Read MAC addresses
+
+W - Load data into database
+
+F - Interface with android
+
+**R2Data**
+
+M - 
+
+W -
+
+F -
+
+**The Notorious S.V.R**
+
+M - Create simple server
+
+W - Interface with droid
+
+F - Push data to fustion table
+
+**el Cloudo**
+
+M - 
+
+W - 
+
+F -
