@@ -41,10 +41,10 @@ Services created with **onStart()** will persist until the system destroys it to
 
 Just like activities, services must be declared in the AndroidManifest.xml file:
 
-`<manifest ... >`
-  `...`
-  `<application ... >`
-      `<service android:name=".ExampleService" />`
-      `...`
+`<manifest ... >
+  ...
+  <application ... >
+      <service android:name=".ExampleService" />
+      ...
   `</application>`
 `</manifest>`
