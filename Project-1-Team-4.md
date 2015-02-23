@@ -19,11 +19,10 @@
 
 **The Notorious S.V.R**
 * Get data from R2Data using WIFI
-* Give date to el Cloudo using WIFI
 
 **el Cloudo**
-* Get date from The Notorious S.V.R using WIFI
-* Display data
+* Get data from The Notorious S.V.R
+* Display processed data using Fusion Tables
 
 ## Deliverables
 
@@ -49,12 +48,12 @@ M - Create simple server
 
 W - Interface with droid
 
-F - Push data to fustion table
+F - Interface with el Cloudo
 
 **el Cloudo**
 
-M - Insert data to fusion tables from mock server
+M - Get access to fusion tables using OAuth2 and push data to Cloud
 
-W - 
+W - Data visualization in fusion tables
 
-F -
+F - Interface with Notorious S.V.R and demo a complete working prototype
