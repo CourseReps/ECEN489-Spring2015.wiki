@@ -73,6 +73,7 @@ More info on REST can be found on these web pages (from the getting started page
 [OAuth2 Client Library for Java](https://developers.google.com/api-client-library/java/apis/oauth2/v2)  
 [Google API Sample Java Code Bundle](https://samples.google-api-java-client.googlecode.com/archive/b9f8cdb9ef45d027079e946d51a10452c6f5910b.zip)  
 [Apache Tomcat 7](http://tomcat.apache.org/download-70.cgi)  
+[Servlet API](https://drive.google.com/open?id=0B8nAMK2N4ng_bS1ROXNfekpxaFk&authuser=0)
 
 
 
