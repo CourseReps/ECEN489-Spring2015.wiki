@@ -40,4 +40,4 @@ Status: We have a server program in Java that will read a .db file from R2Data a
 Write data to Fusion tables using Java.
 
 
-*Monday 2/23/2014 Deliverables:* Oauth
+*Monday 2/23/2014 Deliverables:* Oauth (work on as a group)
