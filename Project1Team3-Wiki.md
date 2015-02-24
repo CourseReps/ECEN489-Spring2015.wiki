@@ -21,15 +21,17 @@ Next, we need to solve problems with connecting devices and sharing content via 
 Collaborate with PB team lead to find a suitable interface for collecting data from the PB.  Have an Android app that is able to receive data from the PB and store it into a local SQLite database.
 
 *Monday 2/23/2014 Deliverables:* Get interface between PB and R2Data. 
+Status: We have an Android prototype that will send a .db file created by the Android device to a Java server.
 
 ## Server (The Notorious S.V.R.)
 
 **Module Lead: Kevin**
 ###Essentials:  
 
-We currently have programs that read data from an Android device and can store said data into a SQLite database.  Current goal is to solve issues regarding writing data to Fusion Tables. This program will read the SQLite database, pull data from the read database and write it into a database local to the server computer, and will run a check to ensure that no duplicate data is written into the server database file.
+We currently have programs that read data from an Android device and can store said data into a SQLite database.  This program will read the SQLite database, pull data from the read database and write it into a database local to the server computer, and will run a check to ensure that no duplicate data is written into the server database file.
 
 *Monday 2/23/2014 Deliverables:* Present a server program that will read a SQLite database file from an Android device into a SQLite database into the Linux Server.  
+Status: We have a server program in Java that will read a .db file and name it with a timestamp to distinguish it from other files.
 
 ## Fusion Tables (El Cloudo)
 
