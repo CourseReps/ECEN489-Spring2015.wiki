@@ -48,8 +48,8 @@ More info on REST can be found on these web pages (from the getting started page
 ![Web Server Applications](https://developers.google.com/accounts/images/webflow.png)
 
 ###Setting Up the Java Project to Utilize the Fusion Tables API
-* Add the appropriate JAR files to your project class path. The majority of the JAR files can be obtained from the [API Client Library for Java](https://developers.google.com/resources/api-libraries/download/fusiontables/v2/java) I added the entire _lib_ folder along with `google-api-services-fusiontables-v2-rev1-1.19.1` JAR file.  
-* You will also need to add the _servlet-api_ JAR to the class path. I obtained this JAR from the [Apache Tomcat](http://tomcat.apache.org/download-70.cgi) _lib_ folder.
+* Add the appropriate JAR files to your project class path. The majority of the JAR files can be obtained from the [API Client Library for Java.](https://developers.google.com/resources/api-libraries/download/fusiontables/v2/java) I added the entire _lib_ folder along with `google-api-services-fusiontables-v2-rev1-1.19.1` JAR file.  
+* You will also need to add the `servlet-api` JAR to the class path. I obtained this JAR from the [Apache Tomcat](http://tomcat.apache.org/download-70.cgi) _lib_ folder. It can also be obtained from other sources but I found this to be the easiest. You may also download it from my [Google Drive.](https://drive.google.com/open?id=0B8nAMK2N4ng_bS1ROXNfekpxaFk&authuser=0)
 
 
 
