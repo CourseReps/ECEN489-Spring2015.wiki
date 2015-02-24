@@ -36,7 +36,7 @@ More info on REST can be found on these web pages (from the getting started page
 * Click the _Create Project_ button and choose your project name and project ID
 
 ### Generating Client IDs and Public API keys
-* Under the _APIs & auth_ section on the left, choose APIs and enable the _Fusion Tables API_ 
+* Under the _APIs & auth_ section on the left, choose _APIs_ and enable the _Fusion Tables API_ 
 * You will also need your SHA1 key if you are creating a _Client ID_ for an Android application. In order to find the SHA1 key for Android Studio, first find the directory where the `debug.keystore` is located. It will most likely be in a directory similar to `C:\Users\User_Name\.android`. Next, open a terminal and navigate to the directory where the `keytool.exe` program is located. It will most likely be in a directory similar to `C:\Program Files\Java\jre7\bin`. Finally, run the command  
  `keytool -list -v -keystore C:\Users\User_Name\.android\debug.keystore`. If the terminal asks for a password the default password is _android_. The terminal should then display all certificate fingerprints including your SHA1 key.
 * You should then navigate to the _Consent screen_ under _APIs & auth_ and fill in the appropriate fields for your project. You **must** at the very least include your _email address_ and _product name_ to create a working client ID. The consent screen is what will be shown to users whenever you request access to their private data using your client ID. Once the information is provided, you can then create a new _Client ID_ with OAuth 2.0
