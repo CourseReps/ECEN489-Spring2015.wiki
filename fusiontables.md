@@ -71,7 +71,7 @@ More info on REST can be found on these web pages (from the getting started page
 ###Downloads
 [Fusion Tables API Client Library for Java](https://developers.google.com/api-client-library/java/apis/fusiontables/v2)  
 [OAuth2 Client Library for Java](https://developers.google.com/api-client-library/java/apis/oauth2/v2)  
-
+[Google API Sample Java Code Bundle](https://samples.google-api-java-client.googlecode.com/archive/b9f8cdb9ef45d027079e946d51a10452c6f5910b.zip)  
 [Apache Tomcat 7](http://tomcat.apache.org/download-70.cgi)  
 
 
