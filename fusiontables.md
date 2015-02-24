@@ -65,11 +65,11 @@ More info on REST can be found on these web pages (from the getting started page
 [Using the API](https://developers.google.com/fusiontables/docs/v2/using)  
 [SQL Queries](https://developers.google.com/fusiontables/docs/v2/sql-reference)  
 [Using OAuth 2.0 to Access Google APIs](https://developers.google.com/accounts/docs/OAuth2)  
-[Using OAuth 2.0 for Authorization to Fusion Tables in Web Applications](https://developers.google.com/fusiontables/docs/articles/oauthfusiontables) 
+[Using OAuth 2.0 for Authorization to Fusion Tables in Web Applications](https://developers.google.com/fusiontables/docs/articles/oauthfusiontables)   
 [Building Web Services the REST Way](http://www.xfront.com/REST-Web-Services.html)  
 [HTTP 1.1 method definitions](http://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html)   
 ###Downloads
 [Fusion Tables API Client Library 2.0 for Java](https://developers.google.com/api-client-library/java/apis/fusiontables/v2)  
-[OAuth 2.0 Client Library for Java](https://developers.google.com/api-client-library/java/apis/oauth2/v1)
+[OAuth 2.0 Client Library for Java](https://developers.google.com/api-client-library/java/apis/oauth2/v2)
 
 
