@@ -23,7 +23,7 @@ More info on REST can be found on these web pages (from the getting started page
 
 
 ## Creating a Google Fusion Tables Project
-### Creating a Project Using the Web Interface
+### Creating a Fusion Table in Google Drive
 * First, the you must register with with Google by [creating an account]      (https://www.google.com/accounts/NewAccount) if you have not done so already. 
 * Head to [Google Drive](https://www.google.com/drive/) and login with your Google account
 * Under the _New_ button on the left pane, select _more_ then select _connect more apps_
@@ -39,7 +39,8 @@ More info on REST can be found on these web pages (from the getting started page
 * Under the _APIs & auth_ section on the left, choose APIs and enable the _Fusion Tables API_ 
 * You will also need your SHA1 key if you are creating a _Client ID_ for an Android application. In order to find the SHA1 key for Android Studio, first find the directory where the `debug.keystore` is located. It will most likely be in a directory similar to `C:\Users\User_Name\.android`. Next, open a terminal and navigate to the directory where the `keytool.exe` program is located. It will most likely be in a directory similar to `C:\Program Files\Java\jre7\bin`. Finally, run the command  
  `keytool -list -v -keystore C:\Users\User_Name\.android\debug.keystore`. If the terminal asks for a password the default password is _android_. The terminal should then display all certificate fingerprints including your SHA1 key.
-* You should then navigate to the _Consent screen_ under _APIs & auth_ and fill in the appropriate fields for your project. The consent screen is what will be shown to users whenever you request access to their private data using your client ID. Once the information is provided, you can then create a new _Client ID_ with OAuth 2.0
+* You should then navigate to the _Consent screen_ under _APIs & auth_ and fill in the appropriate fields for your project. You **must** at the very least include your _email address_ and _product name_ to create a working client ID. The consent screen is what will be shown to users whenever you request access to their private data using your client ID. Once the information is provided, you can then create a new _Client ID_ with OAuth 2.0
+* To create a Client ID for a **Java application** (i.e. for an application created in IntelliJ), click _Create new Client ID_ under the _Credentials_ tab. Then choose the _Installed application_ button then choose the _Other_ button. Click _Create Client ID_ to generate a new ID for use. Once the ID is generated, click the _Download JSON_ button to obtain the JSON object used in the Java application for OAuth2 authorization. 
 * Using the SHA1, you can generate a Client ID or a Public API access key under the _Credentials_ screen. The Client ID is used if any personal or private data will be shared such as contact lists, usernames, or passwords and is used to generate a secure access token for the user. The public API key is used when no private information is to be shared. API keys do not require user action or consent and do not grant access to private information nor are they used for user authentication.
 * Additional info on authorization requests can be found [here](https://developers.google.com/fusiontables/docs/v1/using#auth).
 
