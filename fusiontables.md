@@ -70,6 +70,9 @@ More info on REST can be found on these web pages (from the getting started page
 [HTTP 1.1 method definitions](http://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html)   
 ###Downloads
 [Fusion Tables API Client Library for Java](https://developers.google.com/api-client-library/java/apis/fusiontables/v2)  
-[OAuth2 Client Library for Java](https://developers.google.com/api-client-library/java/apis/oauth2/v2)
+[OAuth2 Client Library for Java](https://developers.google.com/api-client-library/java/apis/oauth2/v2)  
+
+[Apache Tomcat 7](http://tomcat.apache.org/download-70.cgi)  
+
 
 
