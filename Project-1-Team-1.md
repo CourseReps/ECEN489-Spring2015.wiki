@@ -28,7 +28,7 @@ Notorious S.V.R.(Pranay): Create prototype java server that uses SQL database to
 ### Progress Update
 Promiscuous Box (Mandel): Progress made monitoring client mac addresses on network. Wrote script and parser that utilizes hashmaps to find and track users on the network.
 
-R2Data (Benito): 
+R2Data (Benito): Still working.
 
 Notorious S.V.R.(Pranay): Defined database layout.
 
