@@ -69,7 +69,7 @@ More info on REST can be found on these web pages (from the getting started page
 [Building Web Services the REST Way](http://www.xfront.com/REST-Web-Services.html)  
 [HTTP 1.1 method definitions](http://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html)   
 ###Downloads
-[Fusion Tables API Client Library 2.0 for Java](https://developers.google.com/api-client-library/java/apis/fusiontables/v2)  
-[OAuth 2.0 Client Library for Java](https://developers.google.com/api-client-library/java/apis/oauth2/v2)
+[Fusion Tables API Client Library for Java](https://developers.google.com/api-client-library/java/apis/fusiontables/v2)  
+[OAuth2 Client Library for Java](https://developers.google.com/api-client-library/java/apis/oauth2/v2)
 
 
