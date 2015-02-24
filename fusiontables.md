@@ -48,8 +48,8 @@ More info on REST can be found on these web pages (from the getting started page
 ![Web Server Applications](https://developers.google.com/accounts/images/webflow.png)
 
 ###Setting Up the Java Project to Utilize the Fusion Tables API
-* Add the appropriate JAR files to your project class path. The majority of the JAR files can be obtained from the [API Client Library for Java.](https://developers.google.com/resources/api-libraries/download/fusiontables/v2/java)  
-* You will also need to add the _'Servlet_API'_ 
+* Add the appropriate JAR files to your project class path. The majority of the JAR files can be obtained from the [API Client Library for Java](https://developers.google.com/resources/api-libraries/download/fusiontables/v2/java) I added the entire _lib_ folder along with `google-api-services-fusiontables-v2-rev1-1.19.1` JAR file.  
+* You will also need to add the _servlet-api_ JAR to the class path. I obtained this JAR from the [Apache Tomcat](http://tomcat.apache.org/download-70.cgi) _lib_ folder.
 
 
 
@@ -65,4 +65,3 @@ More info on REST can be found on these web pages (from the getting started page
 [Using OAuth 2.0 to Access Google APIs](https://developers.google.com/accounts/docs/OAuth2)  
 [Using OAuth 2.0 for Authorization to Fusion Tables in Web Applications](https://developers.google.com/fusiontables/docs/articles/oauthfusiontables)  
 [OAuth 2.0 Client Library for Java](https://developers.google.com/api-client-library/java/apis/oauth2/v1)
-
