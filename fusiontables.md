@@ -48,6 +48,8 @@ More info on REST can be found on these web pages (from the getting started page
 ![Web Server Applications](https://developers.google.com/accounts/images/webflow.png)
 
 
+##Setting Up the Java Application to Interact with the Fusion Tables API
+
 
 
 
