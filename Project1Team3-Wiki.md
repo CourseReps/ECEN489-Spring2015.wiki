@@ -31,7 +31,7 @@ Status: We have an Android prototype that will send a .db file created by the An
 We currently have programs that read data from an Android device and can store said data into a SQLite database.  This program will read the SQLite database, pull data from the read database and write it into a database local to the server computer, and will run a check to ensure that no duplicate data is written into the server database file.
 
 *Monday 2/23/2014 Deliverables:* Present a server program that will read a SQLite database file from an Android device into a SQLite database into the Linux Server.  
-Status: We have a server program in Java that will read a .db file and name it with a timestamp to distinguish it from other files.
+Status: We have a server program in Java that will read a .db file from R2Data and name it with a timestamp to distinguish it from other .db files read from R2Data.
 
 ## Fusion Tables (El Cloudo)
 
