@@ -25,7 +25,7 @@ Notorious S.V.R.(Pranay): Create prototype java server that uses SQL database to
 
 **DONE** El Cloud (Trevor): Investigate OAuth authentication and have an authentication procedure working.
 
-### Progress Update
+### *Progress Update*
 Promiscuous Box (Mandel): Progress made monitoring client mac addresses on network. Wrote script and parser that utilizes hashmaps to find and track users on the network.
 
 R2Data (Benito): Still working.
