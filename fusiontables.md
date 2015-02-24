@@ -49,19 +49,27 @@ More info on REST can be found on these web pages (from the getting started page
 
 ###Setting Up the Java Project to Utilize the Fusion Tables API
 * Add the appropriate JAR files to your project class path. The majority of the JAR files can be obtained from the [API Client Library for Java.](https://developers.google.com/resources/api-libraries/download/fusiontables/v2/java) I added the entire _lib_ folder along with `google-api-services-fusiontables-v2-rev1-1.19.1` JAR file.  
-* You will also need to add the `servlet-api` JAR to the class path. I obtained this JAR from the [Apache Tomcat](http://tomcat.apache.org/download-70.cgi) _lib_ folder. It can also be obtained from other sources but I found this to be the easiest. You may also download it from my [Google Drive.](https://drive.google.com/open?id=0B8nAMK2N4ng_bS1ROXNfekpxaFk&authuser=0)
+* You will also need to add the `servlet-api` JAR to the class path. This is used to launch a web page which allows the client to authenticate and allow changes to be made to the client Fusion Table. I obtained this JAR from the [Apache Tomcat](http://tomcat.apache.org/download-70.cgi) _lib_ folder. It can also be obtained from other sources but I found this to be the easiest. You may also download it from my [Google Drive.](https://drive.google.com/open?id=0B8nAMK2N4ng_bS1ROXNfekpxaFk&authuser=0)
+* You will need to then obtain the Client ID JSON object (detailed in the previous section) for your project. Add this file to the application project in the main `src` directory. 
+* The application should now be configured to run and any additional changes needed by the user can be made. I have uploaded a commented _sample project_ to GitHub that simply needs to be configured using the method described above. Just be sure to use your respective Client ID JSON and the Fusion Table(s) located in your Google Drive. 
 
 
 
 
 
 ## Useful Links
-[Tutorials Page](https://support.google.com/fusiontables/answer/184641?hl=en)  
+###Documentation
+[Google Developers Console](https://console.developers.google.com/)  
+[Fusion Tables Tutorials Page](https://support.google.com/fusiontables/answer/184641?hl=en)  
 [Getting Started](https://developers.google.com/fusiontables/docs/v2/getting_starte)  
 [Using the API](https://developers.google.com/fusiontables/docs/v2/using)  
 [SQL Queries](https://developers.google.com/fusiontables/docs/v2/sql-reference)  
-[API Client Library for Java](https://developers.google.com/api-client-library/java/apis/fusiontables/v2)  
-[Google Developers Console](https://console.developers.google.com/)  
 [Using OAuth 2.0 to Access Google APIs](https://developers.google.com/accounts/docs/OAuth2)  
-[Using OAuth 2.0 for Authorization to Fusion Tables in Web Applications](https://developers.google.com/fusiontables/docs/articles/oauthfusiontables)  
+[Using OAuth 2.0 for Authorization to Fusion Tables in Web Applications](https://developers.google.com/fusiontables/docs/articles/oauthfusiontables) 
+[Building Web Services the REST Way](http://www.xfront.com/REST-Web-Services.html)  
+[HTTP 1.1 method definitions](http://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html)   
+###Downloads
+[Fusion Tables API Client Library 2.0 for Java](https://developers.google.com/api-client-library/java/apis/fusiontables/v2)  
 [OAuth 2.0 Client Library for Java](https://developers.google.com/api-client-library/java/apis/oauth2/v1)
+
+
