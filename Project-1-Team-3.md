@@ -1,6 +1,12 @@
-#Critical Path
+#Project 1
+##Team Members
+* Hong Pan, [hongpan0507](https://github.com/hongpan0507) | PromiscuousBox 
+* Yajie Zeng, [yjzeng8833](https://github.com/yjzeng8833) | R2Data
+* Kevin Christopher Wilkens, [kevinwilkens22](https://github.com/kevinwilkens22) | The Notorious S.E.R.V.E.R.
+* Evelyn Susanah Cifuentes, [cifuentesevelyn](https://github.com/cifuentesevelyn) | elCloudo
 
-## Sensor Box (Promiscuous Box)
+
+##Critical Needs
 
 **Module Lead: Hong**
 ###Essentials:  
@@ -49,4 +55,3 @@ Write data to Fusion tables using Java.
 Status: in Progress
 
 Wednesday:  Get Oath working.
-
