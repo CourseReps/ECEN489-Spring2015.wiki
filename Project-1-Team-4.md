@@ -49,7 +49,7 @@ M - Create simple server - Complete
 
 That server listens for R2Data. 
 
-W - Interface with droid
+W - Interface with droid, merge database files
 
 **RESOLVE: Are we pushing a serialized object or DB file?** Resolved: the .db file will be sent over the bluetooth connection and then that same .db file will be sent over file input/output stream to the Not. SVR.
 
