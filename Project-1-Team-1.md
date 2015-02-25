@@ -15,9 +15,9 @@ Notorious S.V.R.:
 El Cloud:
 * Solve OAuth authentication issues
 
-# Interface Between Modules
+## Interface Between Modules
 
-## Interface Between R2data and Notorious server
+### Interface Between R2data and Notorious server
 
 
 # Project Deliverables
