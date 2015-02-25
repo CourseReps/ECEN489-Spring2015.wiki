@@ -27,15 +27,12 @@ The data collected in the server's database file will be represented using Fusio
 | February 25   | PB needs to sort out user MAC addresses and remove access point MACs while sorting DB |Y|
 | February 27   |               |       |
 
-### Promiscuous Box
-* Monday- Set wifi card to monitor mode and detect MAC addresses with timestamps.
-* Wednesday - Clean up your act, possible shared memory implementation with Hong, agree with interface with R2Data teams.
-* Friday
-
-### R2Data Mule
-* Monday
-* Wednesday
-* Friday
+| Date          | Deliverable   | Met?|
+| ------------- |:-------------:|:---:|
+| February 20   | Define an interface to push data from PB to R2Data.    |Y|
+| February 23   | Have R2D receive database files over bluetooth         |Y|
+| February 25   |               |     |
+| February 27   |               |     |
 
 ### The Notorious S.V.R.
 * Monday
