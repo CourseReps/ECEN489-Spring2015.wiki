@@ -31,10 +31,10 @@ The data collected in the server's database file will be represented using Fusio
 #### The Notorious S.V.R.: Joshua Cano (jacano23)
 ***
 | Date          | Deliverable   | Met?|
-|------------- |:-------------:|:---:|
-| February 23   | Collect data over wifi and store data in a local SQLite database.  |:+1:|
-| February 25   | Delete duplicates of database entries and agree with other teams on the interface | |
-| February 27   |               |     |
+|:--------------:|:-------------:|:---:|
+| February 23  | Collect data over wifi and store data in a local SQLite database.  |:+1:|
+| February 25  | Delete duplicates of database entries and agree with other teams on the interface | |
+| February 27  |               |     |
 
 #### El Cloudo: Rong Liu (liur180855)
 ***
