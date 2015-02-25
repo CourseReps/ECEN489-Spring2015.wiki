@@ -15,6 +15,11 @@ Notorious S.V.R.:
 El Cloud:
 * Solve OAuth authentication issues
 
+# Interface Between Modules
+
+## Interface Between R2data and Notorious server
+
+
 # Project Deliverables
 ## 2/23/15 
 **DONE** Promiscuous Box (Mandel): Process and attempt to parse dumped data from wireless card. 
