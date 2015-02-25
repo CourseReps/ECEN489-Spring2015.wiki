@@ -33,7 +33,7 @@ The data collected in the server's database file will be represented using Fusio
 | Date          | Deliverable   | Met?| Working on|
 |:--------------:|:-------------:|:---:|:---:|
 | February 23  | Collect data over wifi and store data in a local SQLite database  |:+1:| |
-| February 25  | Delete duplicates of database entries and agree with other teams on the interface | |
+| February 25  | Delete duplicates of database entries and agree with other teams on the interface | | Interface between R2 and Server is agreed upon. Working on removing duplicates |
 | February 27  |                 |     |     | 
 
 #### El Cloudo: Rong Liu (liur180855)
@@ -41,5 +41,5 @@ The data collected in the server's database file will be represented using Fusio
 | Date          | Deliverable   | Met?| Working on|
 |:-------------:|:-------------:|:---:|:---:|
 | February 23   | Resolve Oath issue with the fusion tables  |:-1:| |
-| February 25   | Complete Deliverable from Feb 23  |:+1:| Currently looking at putting db file into fusion table |
+| February 25   | Complete Deliverable from Feb 23  |:+1:| Currently looking at putting db file into fusion table|
 | February 27   |               |     |     |
