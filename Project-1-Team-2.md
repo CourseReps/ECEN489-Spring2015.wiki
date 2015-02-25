@@ -27,17 +27,13 @@ The data collected in the server's database file will be represented using Fusio
 
 ### The Notorious S.V.R.
 * Monday
-* Wednesday
+* Wednesday Delete duplicates of database entries
 * Friday
 
 ### Fusion Tables
 * Monday - Get Oath working Status: Deliverable not reached
 * Wednesday - Get Oath working
 * Friday
-Building a database, shared memory implementation with Hong, agree with interface with other Teams.
 
-Joshua:
-Delete duplicates of database entries
 
-Rong:
-Failure to deliver ____, will work on Wednesday.
+
