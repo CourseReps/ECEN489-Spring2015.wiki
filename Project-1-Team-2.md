@@ -16,9 +16,17 @@ Will continuously retrieve Sqlite database files from the R2Data application thr
 
 ### El Cloudo
 The data collected in the server's database file will be represented using Fusion Tables.
+
 ## Deliverables:
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
 ### Promiscuous Box
-* Monday- Turn WiFi card into promiscuous mode, detect MAC addresses and timestamps.
+* Monday- Set wifi card to monitor mode and detect MAC addresses with timestamps.
 * Wednesday - Clean up your act, possible shared memory implementation with Hong, agree with interface with R2Data teams.
 * Friday
 
@@ -36,5 +44,4 @@ The data collected in the server's database file will be represented using Fusio
 * Monday - Get Oath working Status: Deliverable not reached
 * Wednesday - Get Oath working
 * Friday
-
 
