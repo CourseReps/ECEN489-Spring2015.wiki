@@ -10,33 +10,36 @@ Will continuously retrieve Sqlite database files from the R2Data application thr
 ***
 ### El Cloudo
 The data collected in the server's database file will be represented using Fusion Tables.
-***
+
 ## Deliverables
 #### Promiscuous Box: George Sullivan (I-Love-Github)
-
+***
 | Date          | Deliverable   | Met?|
 | ------------- |:-------------:|:---:|
-| February 23   | Set wifi card to monitor mode and sniff, sort, and store MACs in a DB  |Y|
-| February 25   | PB needs to sort out user MAC addresses and remove access point MACs while sorting DB |Y|
+| February 23   | Set wifi card to monitor mode and sniff, sort, and store MACs in a DB  |:+1:|
+| February 25   | PB needs to sort out user MAC addresses and remove access point MACs while sorting DB |:+1:|
 | February 27   |               |       |
 
 #### R2DATA Mule: Anudeep Tungala (nranudeep1990)
+***
 | Date          | Deliverable   | Met?|
 | ------------- |:-------------:|:---:|
-| February 23   | Define an interface to push data from PB to R2Data.         |Y|
+| February 23   | Define an interface to push data from PB to R2Data.         |:+1:|
 | February 25   | Have R2D receive database files over bluetooth              | |
 | February 27   |               |     |
 
 #### The Notorious S.V.R.: Joshua Cano (jacano23)
+***
 | Date          | Deliverable   | Met?|
-| ------------- |:-------------:|:---:|
-| February 23   | Collect data over wifi and store data in a local SQLite database.  |Y|
+|------------- |:-------------:|:---:|
+| February 23   | Collect data over wifi and store data in a local SQLite database.  |:+1:|
 | February 25   | Delete duplicates of database entries and agree with other teams on the interface | |
 | February 27   |               |     |
 
 #### El Cloudo: Rong Liu (liur180855)
+***
 | Date          | Deliverable   | Met?|
 | ------------- |:-------------:|:---:|
-| February 23   | Solve all issues using Oath  |N|
-| February 25   | Continue on Deliverable from Feb 23  | |
+| February 23   | Solve any issues using Oath  |:-1:|
+| February 25   | Complete Deliverable from Feb 23  | |
 | February 27   |               |     |
