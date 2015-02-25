@@ -45,7 +45,8 @@ Progress 2/25/14: Have met with the rest of R2Data group and discussed interface
 
 Notorious S.V.R. (Pranay): Define serializable object on wiki. Ensure other groups are using same object. 
 
-Progress 2/25/14: Discussed with other groups and finalized the interface between the R2data and SVR. The R2Data sends a .db file with two tables (these tables were defined by the PB box group) and the server receives the .db file and parses it and appends it to the existing sqLite database. The server also makes sure that there are no duplicates (same timestamp and Macaddress) of the entries in the sqLite database.  
+Progress 2/25/14:    
+Discussed with other groups and finalized the interface between the R2data and SVR. The R2Data sends a .db file with two tables (these tables were defined by the PB box group) and the server receives the .db file and parses it and appends it to the existing sqLite database. The server also makes sure that there are no duplicates (same timestamp and Macaddress) of the entries in the sqLite database.  
 
 Working on the server that receives .db file from the android device.
 
