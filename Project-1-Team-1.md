@@ -53,6 +53,14 @@ Working on the server that receives .db file from the android device.
 El Cloud (Trevor): Update Google Fusion Table wiki page. Demonstrate working code to class.
 
 ###Progress Update
+Promiscuous Box (Mandel): 
+
+R2Data (Benito):  
+
+Notorious S.V.R.(Pranay): 
+
+El Cloud (Trevor): 
+
 
 ##2/27/15
 Promiscuous Box (Mandel): 
