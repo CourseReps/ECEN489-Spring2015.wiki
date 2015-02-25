@@ -18,9 +18,10 @@ Will continuously retrieve Sqlite database files from the R2Data application thr
 The data collected in the server's database file will be represented using Fusion Tables.
 
 ## Deliverables:
+### Promiscuous Box: George Francis Sullivan
 
 | Date          | Deliverable   | Met?|
-| ------------- |:-------------:| ---:|
+| ------------- |:-------------:|:---:|
 | February 20   | Set wifi card to monitor mode and detect MAC addresses |Y|
 | February 23   | Have PB sniff, sort, and store MACs in a DB            |Y|
 | February 25   | PB needs to sort out user MAC addresses and remove access point MACs while sorting DB |Y|
