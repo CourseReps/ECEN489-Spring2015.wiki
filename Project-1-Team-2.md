@@ -1,13 +1,13 @@
 ## Project Goals
 ### Promiscuous Box
 The program in this directory will use the PCAP library to access the wireless card directly and pull MAC data from Ethernet frames flying through the air. It outputs the information into a SQLite database and creates a new database every so many entries (default: every 100,000 frames). The intention is that a second Java program will come in behind it every so often and parse the files/populate an SQLite database.
-***
+
 ### R2DATA MULE
 Create an interface between the PB and an Android App using Bluetooth, where incoming data with a root table and a primary table (w/ time stamps and MAC addresses) will be gathered and stored in a Sqlite database and then send it to the Linux server.
-***
-### The Notorious S.V.R
+
+### Notorious S.V.R
 Will continuously retrieve Sqlite database files from the R2Data application through a socket over a WiFi connection. Everything collected from the app will be stored in a single Sqlite database local to the server's computer. Lastly, the server will ensure that there is no duplicate data being stored in the .db file.
-***
+
 ### El Cloudo
 The data collected in the server's database file will be represented using Fusion Tables.
 
