@@ -41,5 +41,5 @@ The data collected in the server's database file will be represented using Fusio
 | Date          | Deliverable   | Met?| Working on|
 |:-------------:|:-------------:|:---:|:---:|
 | February 23   | Resolve Oath issue with the fusion tables  |:-1:| |
-| February 25   | Complete Deliverable from Feb 23  |:+1:| |
+| February 25   | Complete Deliverable from Feb 23  |:+1:| Currently looking at putting db file into fusion table |
 | February 27   |               |     |     |
