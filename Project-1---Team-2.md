@@ -38,7 +38,7 @@ El Cloudo (Rong): Continue resolving OAuth issue with the fusion tables.
 ### Update 2/25/15
 Promiscuous Box (George): PB can sort out user MAC addresses and remove access point MACs while sorting DB.
   
-R2Data (Anudeep):  
+R2Data (Anudeep): Tried implementing the interface PB as a server and Android as client. Able to make connection, but facing problems in ServerHandler implementation for Obex. Server not responding for client request to get data.  
 
 Notorious S.V.R.(Joshua):  
 
