@@ -15,7 +15,7 @@ The data collected in the server's database file will be represented using Fusio
 #### Promiscuous Box: George Sullivan (I-Love-Github)
 ***
 | Date          | Deliverable   | Met?|
-| ------------- |:-------------:|:---:|
+|:-------------:|:-------------:|:---:|
 | February 23   | Set wifi card to monitor mode and sniff, sort, and store MACs in a DB  |:+1:|
 | February 25   | PB needs to sort out user MAC addresses and remove access point MACs while sorting DB |:+1:|
 | February 27   |               |       |
@@ -23,7 +23,7 @@ The data collected in the server's database file will be represented using Fusio
 #### R2DATA Mule: Anudeep Tungala (nranudeep1990)
 ***
 | Date          | Deliverable   | Met?|
-| ------------- |:-------------:|:---:|
+|:-------------:|:-------------:|:---:|
 | February 23   | Define an interface to push data from PB to R2Data.         |:+1:|
 | February 25   | Have R2D receive database files over bluetooth              | |
 | February 27   |               |     |
@@ -39,7 +39,7 @@ The data collected in the server's database file will be represented using Fusio
 #### El Cloudo: Rong Liu (liur180855)
 ***
 | Date          | Deliverable   | Met?|
-| ------------- |:-------------:|:---:|
+|:-------------:|:-------------:|:---:|
 | February 23   | Solve any issues using Oath  |:-1:|
 | February 25   | Complete Deliverable from Feb 23  | |
 | February 27   |               |     |
