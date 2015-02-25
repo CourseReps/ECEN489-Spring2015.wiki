@@ -14,32 +14,32 @@ The data collected in the server's database file will be represented using Fusio
 ## Deliverables
 #### Promiscuous Box: George Sullivan (I-Love-Github)
 ***
-| Date          | Deliverable   | Met?|
-|:-------------:|:-------------:|:---:|
-| February 23   | Set wifi card to monitor mode and sniff, sort, and store MACs in a DB  |:+1:|
-| February 25   | PB needs to sort out user MAC addresses and remove access point MACs while sorting DB |:+1:|
-| February 27   |               |       |
+| Date          | Deliverable   | Met?| Working on|
+|:-------------:|:-------------:|:---:|:---:|
+| February 23   | Set wifi card to monitor mode and sniff, sort, and store MACs in a DB  |:+1:|  |
+| February 25   | PB needs to sort out user MAC addresses and remove access point MACs while sorting DB |:+1:| |
+| February 27   |               |     |     |
 
 #### R2DATA Mule: Anudeep Tungala (nranudeep1990)
 ***
-| Date          | Deliverable   | Met?| If|
+| Date          | Deliverable   | Met?| Working on|
 |:-------------:|:-------------:|:---:|:---:|
-| February 23   | Define an interface to push data from PB to R2Data|:+1:|
-| February 25   | Have R2D receive database files over bluetooth| |
+| February 23   | Define an interface to push data from PB to R2Data|:+1:| |
+| February 25   | Have R2D receive database files over bluetooth|:+1:| |
 | February 27   | Implement the interface PB as a server and Android as client |:-1:| Able to make connection, but facing problems in ServerHandler implementation for Obex. Server not responding for client request to get data|
 
 #### The Notorious S.V.R.: Joshua Cano (jacano23)
 ***
-| Date          | Deliverable   | Met?|
-|:--------------:|:-------------:|:---:|
-| February 23  | Collect data over wifi and store data in a local SQLite database  |:+1:|
+| Date          | Deliverable   | Met?| Working on|
+|:--------------:|:-------------:|:---:|:---:|
+| February 23  | Collect data over wifi and store data in a local SQLite database  |:+1:| |
 | February 25  | Delete duplicates of database entries and agree with other teams on the interface | |
-| February 27  |               |     |
+| February 27  |                 |     |     | 
 
 #### El Cloudo: Rong Liu (liur180855)
 ***
-| Date          | Deliverable   | Met?|
-|:-------------:|:-------------:|:---:|
-| February 23   | Resolve Oath issue with the fusion tables  |:-1:|
-| February 25   | Complete Deliverable from Feb 23  |:+1:|
-| February 27   |               |     |
+| Date          | Deliverable   | Met?| Working on|
+|:-------------:|:-------------:|:---:|:---:|
+| February 23   | Resolve Oath issue with the fusion tables  |:-1:| |
+| February 25   | Complete Deliverable from Feb 23  |:+1:| |
+| February 27   |               |     |     |
