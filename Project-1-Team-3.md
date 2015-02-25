@@ -65,4 +65,5 @@ Write data to Fusion tables using Java.
 *Monday 2/23/2014 Deliverables:* Oauth (work on as a group)
 Status: in Progress
 
-*Wednesday:*  Get Oath working.
+*Wednesday:*  Get Oauth working.
+**Status:** Oauth is setup and working.
