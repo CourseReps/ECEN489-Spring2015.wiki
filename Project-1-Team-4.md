@@ -15,10 +15,10 @@
 
 **R2Data**
 * Get data from PB using Bluetooth - Transferring .db file via bluetooth from PB to R2Data successful. 23Feb15
-* Give data to The Notorious S.V.R using WIFI
+* Give data to The Notorious S.V.R using WIFI, successful 25Feb15
 
 **The Notorious S.V.R**
-* Get data from R2Data using WIFI - Have successfully transferred .db file over socket from java client to Not. SVR, will port over to Android.
+* Get data from R2Data using WIFI - Have successfully transferred .db file over socket from java client to Not. SVR, will port over to Android. 
 
 **el Cloudo**
 * Get data from The Notorious S.V.R - 
@@ -38,9 +38,10 @@ F - Interface with android
 
 M - Collect database file from PB - Complete
 
-W - (Ahead of curve) Transfer database from the local file to Notorious S.V.R
+W - (Ahead of curve) Transfer database from the local file to Notorious S.V.R. Began unifying the android apps to receive and send the .db file from PB to R2 to SVR.(25Feb15)
 
-F -
+
+F - Have a working app that unifies the PB and SVR android apps that will send the .db file from pb to R2 and then to SVR.
 
 **The Notorious S.V.R**
 
@@ -50,7 +51,7 @@ That server listens for R2Data.
 
 W - Interface with droid
 
-**RESOLVE: Are we pushing a serialized object or DB file?**
+**RESOLVE: Are we pushing a serialized object or DB file?** Resolved: the .db file will be sent over the bluetooth connection and then that same .db file will be sent over file input/output stream to the Not. SVR.
 
 F - Interface with el Cloudo
 
