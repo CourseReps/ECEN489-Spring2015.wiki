@@ -14,7 +14,7 @@ Notorious S.V.R.:
 * Vote on whether local server (Nuk box) or static IP server should be used
 * Define interface between device and server
 
-El Cloud:
+El Cloudo:
 * Solve OAuth authentication issues
 
 # Project Deliverables
