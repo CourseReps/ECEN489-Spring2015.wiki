@@ -29,13 +29,13 @@ R2Data (Anudeep): R2D receives database file over bluetooth.
 Notorious S.V.R.(Joshua): Make server able to receive database file from android device.  
 El Cloudo (Rong): Continue resolving OAuth issue with the fusion tables.  
 
-## Update 2/25/15
+### Update 2/25/15
 Promiscuous Box (George): PB can sort out user MAC addresses and remove access point MACs while sorting DB.  
 R2Data (Anudeep): 
 Notorious S.V.R.(Joshua): 
 El Cloudo (Rong): 
 
-## Update 2/27/15
+### Update 2/27/15
 Promiscuous Box (George): 
 R2Data (Anudeep): 
 Notorious S.V.R.(Joshua): 
