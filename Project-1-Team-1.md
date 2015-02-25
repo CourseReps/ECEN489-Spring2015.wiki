@@ -39,6 +39,9 @@ El Cloud (Trevor): Created working java code that can manipulate a Fusion Table.
 ##2/25/15
 Promiscuous Box (Mandel): 
 
+Further filtering of data using MAC address companies.
+Create DB from filtered data
+
 R2Data (Benito): 
 
 Progress 2/25/14: Have met with the rest of R2Data group and discussed interfaces between PB-R2Data and R2Data-TNSVR. For interface between PB-R2Data we will have a database file sent through bluetoth and then that database file will be sent through a WIFI connection to the TNSVR. The database will consist of two tables. Table one has a time stamp column and a mac address column. Table two has the PBID number. Currently working on the android app that will both receive and send the db files.(Cont.)
