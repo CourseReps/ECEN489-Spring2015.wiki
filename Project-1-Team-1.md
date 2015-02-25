@@ -43,7 +43,9 @@ El Cloud (Trevor): Created working java code that can manipulate a Fusion Table.
 Promiscuous Box (Mandel): 
 
 R2Data (Benito): 
+Progress 2/25/14: Have met with the rest of R2Data group and discussed interfaces between PB-R2Data and R2Data-TNSVR. For interface between PB-R2Data we will have a database file sent through bluetoth and then that database file will be sent through a WIFI connection to the TNSVR. The database will consist of two tables. Table one has a time stamp column and a mac address column. Table two has the PBID number. (Cont.)
 
 Notorious S.V.R. (Pranay): Define serializable object on wiki. Ensure other groups are using same object. 
 
 El Cloud (Trevor): Update Google Fusion Table wiki page. Demonstrate working code to class.
+
