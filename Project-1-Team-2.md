@@ -40,6 +40,13 @@ The data collected in the server's database file will be represented using Fusio
 | February 27   |               |     |
 
 ### Fusion Tables
+### The Notorious S.V.R.
+| Date          | Deliverable   | Met?|
+| ------------- |:-------------:|:---:|
+| February 23   | Get Oath working  |N|
+| February 25   | Get Oath working  | |
+| February 27   |               |     |
+
 * Monday - Get Oath working Status: Deliverable not reached
 * Wednesday - Get Oath working
 * Friday
