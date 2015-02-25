@@ -22,22 +22,22 @@ The data collected in the server's database file will be represented using Fusio
 
 | Date          | Deliverable   | Met?|
 | ------------- |:-------------:|:---:|
-| February 20   | Set wifi card to monitor mode and detect MAC addresses |Y|
-| February 23   | Have PB sniff, sort, and store MACs in a DB            |Y|
+| February 23   | Set wifi card to monitor mode and sniff, sort, and store MACs in a DB  |Y|
 | February 25   | PB needs to sort out user MAC addresses and remove access point MACs while sorting DB |Y|
 | February 27   |               |       |
 
 | Date          | Deliverable   | Met?|
 | ------------- |:-------------:|:---:|
-| February 20   | Define an interface to push data from PB to R2Data.    |Y|
-| February 23   | Have R2D receive database files over bluetooth         |Y|
-| February 25   |               |     |
+| February 23   | Define an interface to push data from PB to R2Data.         |Y|
+| February 25   | Have R2D receive database files over bluetooth              | |
 | February 27   |               |     |
 
 ### The Notorious S.V.R.
-* Monday
-* Wednesday Delete duplicates of database entries
-* Friday
+| Date          | Deliverable   | Met?|
+| ------------- |:-------------:|:---:|
+| February 23   | Collect data over wifi and store data in a local SQLite database.  |Y|
+| February 25   | Delete duplicates of database entries              |     |
+| February 27   |               |     |
 
 ### Fusion Tables
 * Monday - Get Oath working Status: Deliverable not reached
