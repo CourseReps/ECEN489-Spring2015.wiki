@@ -11,7 +11,7 @@
 **Promiscuous Box**
 * Turn card into promiscuous mode and detect/read MAC addresses - complete
 * Store MAC addresses in database - complete
-* Push data to android phone 
+* Push data to android phone - complete
 
 **R2Data**
 * Get data from PB using Bluetooth - Transferring .db file via bluetooth from PB to R2Data successful. 23Feb15
