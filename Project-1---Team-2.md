@@ -42,7 +42,7 @@ R2Data (Anudeep):
 
 Notorious S.V.R.(Joshua):  
 
-El Cloudo (Rong):  
+El Cloudo (Rong):  OAuth is done. Currently looking at putting db file into fusion table.
 
 
 ### Update 2/27/15
