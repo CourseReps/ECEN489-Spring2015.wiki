@@ -19,11 +19,11 @@ The data collected in the server's database file will be represented using Fusio
 
 ## Deliverables:
 
-| Tables        | Are           | Cool  |
+| Date          | Deliverable   | Cool  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| February 23   | Set wifi card to monitor mode and detect MAC addresses with timestamps | $1600 |
+| February 25   | centered      |   $12 |
+| February 27   | are neat      |    $1 |
 
 ### Promiscuous Box
 * Monday- Set wifi card to monitor mode and detect MAC addresses with timestamps.
@@ -44,4 +44,3 @@ The data collected in the server's database file will be represented using Fusio
 * Monday - Get Oath working Status: Deliverable not reached
 * Wednesday - Get Oath working
 * Friday
-
