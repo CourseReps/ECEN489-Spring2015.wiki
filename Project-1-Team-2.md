@@ -19,11 +19,12 @@ The data collected in the server's database file will be represented using Fusio
 
 ## Deliverables:
 
-| Date          | Deliverable   | Cool  |
+| Date          | Deliverable   | Met?  |
 | ------------- |:-------------:| -----:|
-| February 23   | Set wifi card to monitor mode and detect MAC addresses with timestamps | $1600 |
-| February 25   | centered      |   $12 |
-| February 27   | are neat      |    $1 |
+| February 20   | Set wifi card to monitor mode and detect MAC addresses | Y |
+| February 23   | Have PB sniff, sort, and store MACs in a DB            | Y |
+| February 25   | PB needs to sort out user MAC addresses and remove access point MACs while sorting DB | Y |
+| February 27   |               |       |
 
 ### Promiscuous Box
 * Monday- Set wifi card to monitor mode and detect MAC addresses with timestamps.
