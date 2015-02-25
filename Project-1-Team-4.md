@@ -30,7 +30,7 @@
 
 M - Read MAC addresses & Load data into database- Complete
 
-W - Improve parsing to filter results to remove duplicate MAC addresses
+W - Improve parsing to filter results to remove duplicate MAC addresses, to within one second.
 
 F - Interface with android
 
