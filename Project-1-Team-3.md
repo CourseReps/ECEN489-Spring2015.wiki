@@ -66,4 +66,5 @@ Write data to Fusion tables using Java.
 Status: in Progress
 
 *Wednesday:*  Get Oauth working.
-**Status:** Oauth is setup and working.
+
+**Status:** Oauth is setup and working. Next step is getting data into fusion tables.
