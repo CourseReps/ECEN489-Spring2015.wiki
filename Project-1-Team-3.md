@@ -54,6 +54,7 @@ filtering the the mac based on the type of the device
 *Wendesday:*  Need to coordinate with other teams to get a common transfer method from PB to R2Data.
 **Status: Completed** The transfer method via bluetooth has been agreed upon by all R2DATA team leads.  
 
+*Friday:* Finish transferring file from PB to SVR.
 ####Linux Server (Notorious SVR)
 
 *Monday 2/23/2014 Deliverables:* Present a server program that will read a SQLite database file from an Android device into a SQLite database into the Linux Server.
@@ -66,7 +67,7 @@ filtering the the mac based on the type of the device
 
 2/25/2014 status:  Completed Wednesday deliverable commitment.
 
-*Friday:* Have a method of filtering duplicate entries from the main database on the server.
+*Friday:* Have a method of filtering duplicate entries from the main database on the server.  Send R2Data timestamp of last entry in the .db file we receive, and pbid each time a .db file is received.  Send the timestamp and pbid as two separate lines.
 
 ####Fusion Tables (El Cloud)
 
@@ -76,3 +77,5 @@ Status: in Progress
 *Wednesday:*  Get Oauth working.
 
 **Status:** Oauth is setup and working. Next step is getting data into fusion tables.
+
+*Friday:* Push data from SVR to El Cloudo.
