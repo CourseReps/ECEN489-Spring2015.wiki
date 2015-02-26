@@ -39,8 +39,9 @@ El Cloud (Trevor): Created working java code that can manipulate a Fusion Table.
 ##2/25/15
 Promiscuous Box (Mandel): 
 
-Further filtering of data using MAC address companies.
-Create DB from filtered data
+Further filtering of data using MAC address companies.  
+
+Create DB from filtered data.
 
 R2Data (Benito): 
 
