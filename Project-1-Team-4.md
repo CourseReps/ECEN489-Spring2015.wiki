@@ -38,7 +38,7 @@ F - Interface with android
 
 M - Collect database file from PB - Complete
 
-W - (Ahead of curve) Transfer database from the local file to Notorious S.V.R. Began unifying the android apps to receive and send the .db file from PB to R2 to SVR.(25Feb15)
+W - Transfer database from the local file to Notorious S.V.R. Began unifying the android apps to receive and send the .db file from PB to R2 to SVR.(25Feb15)
 
 
 F - Have a working app that unifies the PB and SVR android apps that will send the .db file from pb to R2 and then to SVR.
