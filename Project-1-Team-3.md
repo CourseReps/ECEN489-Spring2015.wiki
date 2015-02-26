@@ -41,6 +41,10 @@ Write data to Fusion tables using Java.
 
 *Wednesday:* Knock readings down to a 1 second interval.  Store and organize MAC Addresses in SQLite database.
 
+*Friday:*
+insert mac to database;
+filtering the the mac based on the type of the device
+
 ####Android Mule (R2DATA)
 
 *Monday 2/23/2014 Deliverables:* Get interface between PB and R2Data. 
@@ -58,9 +62,11 @@ Write data to Fusion tables using Java.
 
 *Wednesday:* Synchronize with other teams to get a common interface between R2Data and Server.  Implement one of the interfaces and organize data into a single, organized database.
 
+**Status:**  It has been established that we will be reading database from the Android device.  The databases will be named with a timestamp based on when R2Data pulled the data from the PB, and the SVR will parse the databases received from R2Data into a single organized database. There will be two tables in each .db file received from R2Data, one table will include only the PBID of the box that the data is pulled from, and the other table will include the MAC address and date/time stamp info. The final SQLite database on the SVR will have 3 columns, one column with date/time stamp, one column with the MAC address, and another column with a PBID that tells which promiscuous box the date, time, and MAC address came from.
+
 2/25/2014 status:  Completed Wednesday deliverable commitment.
 
-**Status:**  It has been established that we will be reading database from the Android device.  The databases will be named with a timestamp based on when R2Data pulled the data from the PB, and the SVR will parse the databases received from R2Data into a single organized database. There will be two tables in each .db file received from R2Data, one table will include only the PBID of the box that the data is pulled from, and the other table will include the MAC address and date/time stamp info. The final SQLite database on the SVR will have 3 columns, one column with date/time stamp, one column with the MAC address, and another column with a PBID that tells which promiscuous box the date, time, and MAC address came from.
+*Friday:* Have a method of filtering duplicate entries from the main database on the server.
 
 ####Fusion Tables (El Cloud)
 
