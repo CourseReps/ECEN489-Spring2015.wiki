@@ -57,17 +57,17 @@ Working on the server that receives .db file from the android device.
 El Cloud (Trevor): Update Google Fusion Table wiki page. Demonstrate working code to class.
 
 ###Progress Update
-Promiscuous Box (Mandel): 
+Promiscuous Box (Mandel): Scripting mostly complete. Working on refining filtering algorithm of incoming packets. 
 
-R2Data (Benito):  
+R2Data (Benito):  Successfully received data from PBox. Working on finalizing interface between R2Data and NSVR.
 
 Notorious S.V.R.(Pranay): 
 
-El Cloud (Trevor): 
+El Cloud (Trevor): Finished updating wiki page and uploaded sample fusion table application to GitHub.
 
 
 ##2/27/15
-Promiscuous Box (Mandel): 
+Promiscuous Box (Mandel): Have timing interval updated to 1 sec. Have working prototype demonstrating parsing and filtering abilities of detected mac addresses.
 
 R2Data (Benito):  
 
