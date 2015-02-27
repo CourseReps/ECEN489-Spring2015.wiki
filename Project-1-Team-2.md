@@ -34,7 +34,7 @@ The data collected in the server's database file will be represented using Fusio
 |:--------------:|:-------------:|:---:|:---:|
 | February 23  | Collect data over wifi and store data in a local SQLite database  |:+1:| |
 | February 25  | Delete duplicates of database entries and agree with other teams on the interface | | Interface between R2 and Server is agreed upon. Working on removing duplicates |
-| February 27  |                 |     |     | 
+| February 27  |  Ready a prototype that works at least with individual components |  :+1:    |  Need to check with server code(Joshua)   | 
 
 #### El Cloudo: Rong Liu (liur180855)
 ***
