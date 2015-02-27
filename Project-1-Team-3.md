@@ -45,6 +45,9 @@ Write data to Fusion tables using Java.
 insert mac to database;
 filtering the the mac based on the type of the device
 
+*Monday 3/2/2015:*
+PB reads MAC info, filters out devices that don't represent a person, and only adds one entry to the database per second.  Also sends the database to the android via bluetooth.
+
 ####Android Mule (R2DATA)
 
 *Monday 2/23/2014 Deliverables:* Get interface between PB and R2Data. 
@@ -55,9 +58,13 @@ filtering the the mac based on the type of the device
 **Status: Completed** The transfer method via bluetooth has been agreed upon by all R2DATA team leads.  
 
 *Friday:* Finish transferring file from PB to SVR.
+
+*Monday 3/2/2014 Deliverables:* Receive a database file successfully via bluetooth from the nuc and place it in the documents folder.  Also send the .db file to the Server.
+
+
 ####Linux Server (Notorious SVR)
 
-*Monday 2/23/2014 Deliverables:* Present a server program that will read a SQLite database file from an Android device into a SQLite database into the Linux Server.
+*Monday 2/23/2014 Deliverables:* 
 
 **2/23/2014 Status:** We have a server program in Java that will read a .db file from R2Data and name it with a timestamp to distinguish it from other .db files read from R2Data.  
 
@@ -69,6 +76,8 @@ filtering the the mac based on the type of the device
 
 *Friday:* Have a method of filtering duplicate entries from the main database on the server.  Send R2Data timestamp of last entry in the .db file we receive, and pbid each time a .db file is received.  Send the timestamp and pbid as two separate lines.
 
+*Monday 3/2/2014 Deliverables:* Receive a database file successfully via wifi from the android, and place it in the main database file on the server without duplicating information.  Also need to send data successfully to a fusion table.
+
 ####Fusion Tables (El Cloud)
 
 *Monday 2/23/2014 Deliverables:* Oauth (work on as a group)
@@ -79,3 +88,5 @@ Status: in Progress
 **Status:** Oauth is setup and working. Next step is getting data into fusion tables.
 
 *Friday:* Push data from SVR to El Cloudo.
+
+*Monday 3/2/2014 Deliverables:* Receive data from the main database on the server and display the data.
