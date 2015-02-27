@@ -43,4 +43,4 @@ The data collected in the server's database file will be represented using Fusio
 |:-------------:|:-------------:|:---:|:---:|
 | February 23   | Resolve Oath issue with the fusion tables  |:-1:| |
 | February 25   | Complete Deliverable from Feb 23  |:+1:| Currently looking at putting db file into fusion table|
-| February 27   | Parse a db file and upload it to fusion table|     |     |
+| February 27   | Parse a db file and upload it to fusion table|:+1:|I can put db file on there.|
