@@ -64,4 +64,4 @@ W - Data visualization in fusion tables
 Update: Perform Windowing and linear estimate of users in area based on number of MAC addresses in an area
 with respect to the number of actual people there.
 
-F - Interface with Notorious S.V.R and demo a complete working prototype
+F - Data visualization in fusion tables
