@@ -14,8 +14,9 @@
 * Push data to android phone - complete
 
 **R2Data**
-* Get data from PB using Bluetooth - Transferring .db file via bluetooth from PB to R2Data successful. 23Feb15
-* Give data to The Notorious S.V.R using WIFI, successful 25Feb15
+* Get data from PB using Bluetooth - Transferring .db file via bluetooth from PB to R2Data. (Successful 23Feb15)
+* Give data to The Notorious S.V.R using WIFI. (Successful 25Feb15)
+* Merge the bluetooth and wifi Android apps into a unified app that will interface with PB java program and Notorious SVR java program. (Successful 27Feb15) 
 
 **The Notorious S.V.R**
 * Get data from R2Data using WIFI - Have successfully transferred .db file over socket from java client to Not. SVR, will port over to Android. 
@@ -36,12 +37,12 @@ F - Interface with android
 
 **R2Data**
 
-M - Collect database file from PB - Complete
+M - Collect database file from PB - (Complete 23Feb15)
 
-W - Transfer database from the local file to Notorious S.V.R. Began unifying the android apps to receive and send the .db file from PB to R2 to SVR.(25Feb15)
+W - Transfer database from the local file to Notorious S.V.R. Began unifying the android apps to receive and send the .db file from PB to R2 to SVR. (Complete 25Feb15)
 
 
-F - Have a working app that unifies the PB and SVR android apps that will send the .db file from pb to R2 and then to SVR.
+F - Have a working app that unifies the PB and SVR android apps that will send the .db file from pb to R2 and then to SVR. (Complete 27Feb15)
 
 **The Notorious S.V.R**
 
