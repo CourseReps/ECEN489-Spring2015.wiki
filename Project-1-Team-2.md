@@ -26,7 +26,8 @@ The data collected in the server's database file will be represented using Fusio
 |:-------------:|:-------------:|:---:|:---:|
 | February 23   | Define an interface to push data from PB to R2Data|:+1:| |
 | February 25   | Have R2D receive database files over bluetooth|:+1:| |
-| February 27   | Implement the interface PB as a server and Android as client |:-1:| Able to make connection, but facing problems in ServerHandler implementation for Obex. Server not responding for client request to get data|
+| February 25   | Implement the interface PB as a server and Android as client |:-1:| Able to make connection, but facing problems in ServerHandler implementation for Obex. Server not responding for client request to get data|
+| February 27   | Ready a prototype that works at least with individual components |:+1:| Need to check with server code(Joshua)|
 
 #### The Notorious S.V.R.: Joshua Cano (jacano23)
 ***
@@ -34,7 +35,7 @@ The data collected in the server's database file will be represented using Fusio
 |:--------------:|:-------------:|:---:|:---:|
 | February 23  | Collect data over wifi and store data in a local SQLite database  |:+1:| |
 | February 25  | Delete duplicates of database entries and agree with other teams on the interface | | Interface between R2 and Server is agreed upon. Working on removing duplicates |
-| February 27  |  Ready a prototype that works at least with individual components |  :+1:    |  Need to check with server code(Joshua)   | 
+| February 27  |   |     |     | 
 
 #### El Cloudo: Rong Liu (liur180855)
 ***
