@@ -18,7 +18,7 @@ The data collected in the server's database file will be represented using Fusio
 |:-------------:|:-------------:|:---:|:---:|
 | February 23   | Set wifi card to monitor mode and sniff, sort, and store MACs in a DB  |:+1:|  |
 | February 25   | PB needs to sort out user MAC addresses and remove access point MACs while sorting DB |:+1:| |
-| February 27   | Write code that will sort out uninteresting MAC addresses |     |     |
+| February 27   | Write code that will sort out uninteresting MAC addresses |     | Still in-work |
 
 #### R2DATA Mule: Anudeep Tungala (nranudeep1990)
 ***
