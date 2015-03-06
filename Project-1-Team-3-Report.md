@@ -45,20 +45,22 @@ Design Flow for Project
 The first function of Promiscuous Box is to capture the packets and extract the MAC address information when connected to a wireless network. TP-LINK TL-WN722N network interface card is used in Ubuntu 14.04 system to accomplish the first function. The network card is configured into promiscuous mode in order to sniff all the packets in the network. Java does not have any access to the DataLink layer where the MAC address resides, however,  there are two Java libraries that wraps around LibPCAP C library and allow user to use most of the functions in LibPCAP library. The two Java wrapper libraries are JnetPCap and JPcap. For this project, JnetPcap is used. To set up JnetPcap correctly, it is required to have LibPCAP C library installed in the system. A full documentation is available on jnetpcap.com. 
 
 **A typical workflow for JnetPcap is as following:**
-Setup an error buffer. 
 
-Get a list of all available interfaces and pick one (see Pcap.findAllDevs()
-Open either a live network interface, discovered in previous step, or open an offline, a capture file (see Pcap.openLive() or Pcap.openOffline())
+1. Setup an error buffer. 
 
-Read either one packet at a time (Pcap.nextEx()) or setup a dispatch loop (see Pcap.loop() or Pcap.dispatch())
+2. Get a list of all available interfaces and pick one (see Pcap.findAllDevs()
 
- If using a dispatch loop, wait in your callback method (see PcapPacketHandler.nextPacket()) and receive incoming packets.
+3. Open either a live network interface, discovered in previous step, or open an offline, a capture file (see Pcap.openLive() or Pcap.openOffline())
 
- Once you have received a packet, typically the packet is either processed on the spot or put on a queue that is read by another thread
+4. Read either one packet at a time (Pcap.nextEx()) or setup a dispatch loop (see Pcap.loop() or Pcap.dispatch())
 
-When the dispatch loop exists due to either an interruption (see Pcap.breakLoop())or simply the requested number of packets at the time the loop was setup, then process the queue if it hasn't been handed off or cleanup
+5.  If using a dispatch loop, wait in your callback method (see PcapPacketHandler.nextPacket()) and receive incoming packets.
 
-Always the last step is to close the pcap handle (see Pcap.close()) to allow Pcap to release all its resources held
+6.  Once you have received a packet, typically the packet is either processed on the spot or put on a queue that is read by another thread
+
+7. When the dispatch loop exists due to either an interruption (see Pcap.breakLoop())or simply the requested number of packets at the time the loop was setup, then process the queue if it hasn't been handed off or cleanup
+
+8. Always the last step is to close the pcap handle (see Pcap.close()) to allow Pcap to release all its resources held
 
 An “Ethernet” object is set up to extract the MAC addresses in the PcapPacketHandler. The method “netPacket” is called when a packet is captured. To extract the MAC, “Ethernet.source()” and “Ethernet.destination()” can be called to get the MAC addresses. The returned MAC is formatted into Human readable format using FormatUtils.mac() method provided by JnetPcaP. To get unique MAC addresses in one second time frame, all the MAC addresses that are captured in one second are dumped into Java Hashset. Because HashSet does not allow duplicate entries, it will only keep uniques MAC addresses. The set up one second frame, Java Instant object is called twice to record the time when the first packet in the one second frame is captured, new time instant is recorded and compared to the first time instant to check if one second has been reached.
 The second task for Promiscuous Box is to get all the MAC address into a sqlite database, so that it can be transferred over the bluetooth connection. A time stamp from the captured packet is also recorded into database.  It is recommended to use sqlite-jdbc-3.7.2 if the operating system is linux based. An repetitive “insert data” call to the database is used to record all the MAC address, then the PB server (discussed by R2Data) copies the database created by the network packet capturing program in a time frame set up by the programmer.
