@@ -5,9 +5,11 @@ The name of the android application created for project 1 is called R2Data. This
 ##NOTORIOUS S.V.R
 The purpose of the Notorious Server is to 
 * Receive Sqlite database files collected by the R2Data mule and merge them into a single Master Sqlite database.  
-* Perform a duplicate check to ensure that there are no duplicates with same timestamp, macaddress and PBID in the Master database file. 
-List out the databases you will be creating during the whole process.
-#### Interface
+* Perform a duplicate check to ensure that there are no duplicates with same timestamp, macaddress and PBID in the Master database file.  
+List out the databases you will be creating during the whole process.  
+
+
+#### Interface   
 ####Duplicates Checking
 Requirement for duplicates checking and the syntax for how its performed
 ####Merging
