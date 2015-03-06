@@ -37,7 +37,7 @@ The purpose of the Notorious Server is to
 
 [The program for the Notorious Server can be found here ](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/epranaykumar/Project1/NotoriousServer)  
 
-To achieve above, we used two threads in the notorious server namely 1. **MuleData thread** for receiveing the Sqlite database files and 2. **Merge window thread** for performing duplicate checking, merging, windowing and estimating the number of people. The implementation of these threads involves the following steps. 
+To achieve above, we used two threads in the notorious server namely 1. **MuleData thread**  for  receiveing  the Sqlite database files and 2. **Merge window thread** for performing duplicate checking, merging, windowing and estimating the number of people. The implementation of these threads involves the following steps. 
 
 #### Interface  
 The interface used for receiving the files between the R2Data mule and Notorious server was a **file transferring interface over a wifi socket**.
