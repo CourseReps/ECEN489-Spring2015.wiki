@@ -3,8 +3,8 @@
 
 
 
-Project 1:
-Passive Device Monitoring
+# Project 1:
+# Passive Device Monitoring
 
 
 
@@ -12,13 +12,13 @@ Passive Device Monitoring
 
 
 
-Team 3 Members
+### Team 3 Members
 Kevin Christopher Wilkens | The Notorious S.V.R.
 Hong Pan | PromiscuousBox
 Yajie Zeng | R2Data
 Evelyn Susanah Cifuentes | elCloudo
 
-Abstract
+## Abstract
 This project focuses on identifying active Wi-Fi devices using a network of wireless sensing nodes. The sensors will collect network traffic meta data in monitor mode, also called promiscuous mode. Monitor mode enables a Wi-Fi network interface card to capture certain aspects of Wi-Fi packets in an area, regardless of their source or intended destination. Leveraging this information, it is possible to estimate useful parameters such as current population density, data traffic trends over a period of time, or most frequent visitors.
 In this project our team was assigned the task of utilizing a device that would read packets of data and identify the Wi-Fi MAC addresses associated with these packets.  We would then store this information with respect to time in sqlite databases, and after storage we would implement an Android program that would interface with the device storing the network data, and receive new data from the storage device.  Next, we would implement a server that would interface with the android device to receive data, store it in a sqlite database, and parse the data into time frames with some population estimate calculations that can give an estimate of population density over time.  Finally, we would write a program that would display this information on Google Fusion Tables, a well organized cloud data representation engine that would allow us to present the data.  
 
@@ -29,7 +29,7 @@ In this project our team was assigned the task of utilizing a device that would 
 
 
 
-Introduction/Summary of the Idea
+## Introduction/Summary of the Idea
 To execute this project, we broke the work up into 4 parts or modules.  Each person on our team was assigned to a specific module and worked with other members of the team whose modules would interface with their own.  One person would work on the the computers employed for data collection; the Next Unit of Computing (NUC) by Intel. The NUCs were picked because they have sufficient power to perform the necessary operations, and they possess a small form-factor.  This module was classified as The Promiscuous Box, or PB.  Another person worked on the Android device used for transmitting data, which was classified as R2DATA.  A third team member worked on the Linux server being used for receiving information from R2DATA and for converting the information to presentable data for the fusion tables, which was classified as The Notorious S.V.R.  Finally, one team member would work with the team member in charge of The Notorious S.V.R. to focus on presenting the data using Google Fusion Tables in an organized and professional fashion.  This final Google Fusion Tables Module will be named El Cloudo.
 
 Design Flow for Project
@@ -41,10 +41,10 @@ Design Flow for Project
 
 
 
-PromiscuousBox
+### PromiscuousBox
 The first function of Promiscuous Box is to capture the packets and extract the MAC address information when connected to a wireless network. TP-LINK TL-WN722N network interface card is used in Ubuntu 14.04 system to accomplish the first function. The network card is configured into promiscuous mode in order to sniff all the packets in the network. Java does not have any access to the DataLink layer where the MAC address resides, however,  there are two Java libraries that wraps around LibPCAP C library and allow user to use most of the functions in LibPCAP library. The two Java wrapper libraries are JnetPCap and JPcap. For this project, JnetPcap is used. To set up JnetPcap correctly, it is required to have LibPCAP C library installed in the system. A full documentation is available on jnetpcap.com. 
 
-A typical workflow for JnetPcap is as following:
+**A typical workflow for JnetPcap is as following:**
 Setup an error buffer
  Get a list of all available interfaces and pick one (see Pcap.findAllDevs()
 Open either a live network interface, discovered in previous step, or open an offline, a capture file (see Pcap.openLive() or Pcap.openOffline())
@@ -55,16 +55,25 @@ When the dispatch loop exists due to either an interruption (see Pcap.breakLoop(
 Always the last step is to close the pcap handle (see Pcap.close()) to allow Pcap to release all its resources held
 An “Ethernet” object is set up to extract the MAC addresses in the PcapPacketHandler. The method “netPacket” is called when a packet is captured. To extract the MAC, “Ethernet.source()” and “Ethernet.destination()” can be called to get the MAC addresses. The returned MAC is formatted into Human readable format using FormatUtils.mac() method provided by JnetPcaP. To get unique MAC addresses in one second time frame, all the MAC addresses that are captured in one second are dumped into Java Hashset. Because HashSet does not allow duplicate entries, it will only keep uniques MAC addresses. The set up one second frame, Java Instant object is called twice to record the time when the first packet in the one second frame is captured, new time instant is recorded and compared to the first time instant to check if one second has been reached.
 The second task for Promiscuous Box is to get all the MAC address into a sqlite database, so that it can be transferred over the bluetooth connection. A time stamp from the captured packet is also recorded into database.  It is recommended to use sqlite-jdbc-3.7.2 if the operating system is linux based. An repetitive “insert data” call to the database is used to record all the MAC address, then the PB server (discussed by R2Data) copies the database created by the network packet capturing program in a time frame set up by the programmer.
-R2Data
+
+
+### R2Data
+
+
 R2Data will be receiving database file from PB Server.  R2Data have the “hand shaking” process with both PB Box and the notorious server. It receives the first version(full version) from PB Box, and send it to Server. When the server received the file, it will send the last entry’s ID number to R2Data, since ID number is unique to each entries. When the app is trying to load the new database file again from PB box, it will generate a new database file with updated mac address entries according to the ID number which server send back to us. And R2Data will send the updated database to the server and the new database will be merged to the last one the server received. 
 In order to implement the interfaces with PB Box. It is necessary to get the bluetooth communication between the PB box and android app. We send the database file as the string using the socket. The code for the server is integrated to the Box side and we use an app on android to communicate. The other interface it is dealing with is the WIFI communication for the app and the server. To implement this process, a server socket is created in the server and waiting for Android app to connect to it. Anf file input streams and output strings will be used to transfer the database file from the android app to the server. 
 
-The Notorious S.V.R.
+### The Notorious S.V.R.
 The Notorious SVR will be receiving .db files from R2DATA. The databases will be named with a timestamp based on when R2DATA pulled the data from the PB, and the SVR will parse the databases received from R2DATA into a single organized database. There will be two tables in each .db file received from R2DATA, one table will include only the PBID of the box that the data is pulled from, and the other table will include an ID associated with each entry into the database on the PB, the MAC address, and date/time stamp info. The final SQLite database on the SVR will have 4 columns, one with each ID read from the PB, one column with date/time stamp, one column with the MAC address, and another column with a PBID that tells which promiscuous box the ID, date/time, and MAC address came from.  
+
 In order to implement all of the tasks performed by the SVR, it is necessary to first be able to interface with R2DATA using Wi-Fi sockets in Java, and successfully send files from the phone to the server.  To do this, a simple server socket can be created on the SVR that will allow an Android client to connect to it.  Next use file input streams and output streams to copy the file received from the Android device, and add the file to a directory on the SVR.  After doing this we can pull the data from this temporary database and add it to our main database, and once this is finished and confirmed we can delete the temporary database off of the server.  
-Merge the temporary file with our main database, we implement a java class in our file receiving program called dbMerge.  This reads the information from the temporary database using SQLite commands that are implemented within a while-loop that uses logic to end the loop after reaching the end of the data in the temporary database.  
+
+
+To merge the temporary file with our main database, we implement a java class in our file receiving program called dbMerge.  This reads the information from the temporary database using SQLite commands that are implemented within a while-loop that uses logic to end the loop after reaching the end of the data in the temporary database.  
 Next, the database merging class will read new information from the main database, and check for any duplicate data.  If there are any duplicates based on time and mac address information, all of these duplicates will be removed from the database.  Then the program will take all of the new information and create an additional database that will provide some analysis of the data.  This new database will include a single table including intervals of time defined in the dbMerge class, and will also include number of mac addresses in each time period, an estimated number of people based on those mac addresses entered into a linear regression formula, the PB the data was received from, and a final column stating whether the information has been sent to the Fusion Table, elCloudo.  Finally, this analysis database will be given to elCloudo.
-elCloudo
+
+### elCloudo
+
 elCloudo is the final step of the project, where all the collected and filtered data is ready to be stored and displayed. After the data has been collected from the database and stored into the Google Fusion Tables, it can easily be displayed as a chart or graph for quick analyzation of the data.
 The idea was to design elCloudo to run through an existing database and read the content from a specified table ,row by row. That data would then be pushed, row by row, onto the Google Fusion Tables. 
 elCloudo was created in two steps. The first application was written to get OAuth2.0 working and simply wrote strings of information specified in the Java code to a row on a Fusion Table. The method created to write a string to the Fusion Table is seen in the figure below. OAuth2.0 was a very important part of getting the the application to work, because it is what allowed the application to write to the Fusion Tables. First, the OAuth2.0 credentials were obtained from the Google Developers Console so that the application could request an access token from the Google Authorization Server, extracting a token from the response and sending the token to the Fusion Tables API. The credentials, which contains the Client ID and Client Secret, were downloaded from the Google Developers Console as a JSON file and placed inside the project. 
@@ -88,5 +97,5 @@ The graph resulting from the data we collected over the span of those two days c
 
 
 Figure 6.
-Conclusion
+## Conclusion
 After the project was completed, we got a good amount of data and we were able to get a clear representation of the movement of people within the Wisenbaker building. Apart from the data, we all got a good understanding of how to create this program. This project is our first team project for this class. It is a good opportunity to get us involved and actually learn something from hands-on experience. It not only tells us how to collaborate with team members, but also give us opportunity to learn from each other. However, since it is the first project and not everyone has the same programming skill set. It was really hard for everybody keep in the same pace. But it is a good chance to learn new things. 
