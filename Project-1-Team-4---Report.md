@@ -10,11 +10,14 @@ More in-depth descriptions of each of these subsystems are given below and the w
 ## R2Data
 
 ## The Notorious S.V.R
-
+The Notorious S.V.R acts as the data collection point for all of the data collected by the PBs is responsible for processing the data so it is suitable to load into the fusion tables. The server runs using 2 threads: a connection/windowing thread and a linear regression thread. The data is transmitted from an R2Data using a WIFI socket. 
 
 The data received from R2Data was processed to generate information that is suitable to be pushed to the Fusion Tables. The processing involved two steps.
 
 1. Windowing
+
+The server connection thread will be constantly running, waiting for an android device to connect the socket. Once the device connects a database file will be read in over the socket and the two tables in the read database file are merged into a new database file that contains all of the data in one table. Windowing is then done on the new database file by finding the number of unique MAC addresses inside of a specified time window. The number of unique MAC addresses, along with the last time in each window is then pushed into a new, final database. Once the final database has been finished the connection thread will waiting for a new connection while the linear regression thread will pull the new data from the final database and push it to the fusion tables. 
+
 2. Linear Regression
 
 ### Windowing
