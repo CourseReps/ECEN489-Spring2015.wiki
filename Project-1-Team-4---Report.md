@@ -6,7 +6,13 @@ More in-depth descriptions of each of these subsystems are given below; the WIKI
 
 
 ## The Promiscuous Box
-The Promiscuous Box (PB) is the work horse for collecting all of the data. The BP is split into three separate sections; the wireless sniffer, the parser and filter, and the bluetooth connection. The wireless sniffer is the first component that generates all data. The purpose of the sniffer is to activate the promiscuous mode on the external antenna plugged into the Intel NUC and to scan the area to record all MAC addresses with a timestamp. The code for this project used by team 4 was developed by George Sullivan from Team 2. The code for his sniffer is written in c and can be found [here](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Project1/Team2/PromiscuousBox/8.wireless_mac_sniffing.c). It generates a csv file up to 100,000 entries with the data organized by timestamp in S, timestamp in uS, Source MAC, and Destination MAC.
+The Promiscuous Box (PB) is the work horse for collecting all of the data. The BP is split into three separate sections; the wireless sniffer, the parser and filter, and the bluetooth connection. 
+
+*Wireless Sniffer*
+
+The wireless sniffer is the first component that generates all data. The purpose of the sniffer is to activate the promiscuous mode on the external antenna plugged into the Intel NUC and to scan the area to record all MAC addresses with a timestamp. The code for this project used by team 4 was developed by George Sullivan from Team 2. The code for his sniffer is written in c and can be found [here](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Project1/Team2/PromiscuousBox/8.wireless_mac_sniffing.c). It generates a csv file up to 100,000 entries with the data organized by timestamp in S, timestamp in uS, Source MAC, and Destination MAC.
+
+*Parser and Filter*
 
 The majority of the processing power is used in the parser and filter. This program, written in Java, runs simultaneously with the sniffer with a buffer. The buffer makes sure that no .csv is being accessed and written into a SQLite database unless there is an additional .csv available for the sniffer to write into. The program requires an additional .jar file to work with SQLite. The preferred option for this .jar chosen to be universal across all platforms in the project was JDBC. After initializing the table, data needs to be inserted into the table. For this project, the only data needed from the wireless sniffer are the timestamp in S and the Source MAC. Due to the high flow of information and the average speed of a human, there is no need to check the accuracy of a person in an area to within a millisecond. We also only care about the actual people within the area, so their destination MAC addresses are ignored.
 
@@ -15,6 +21,8 @@ To important and read the information from the .csv files the option that team 4
     String[] values = line.split(",");
 
 Logic is applied to the resulting data and all MAC addresses are stored into a hashmap. Hashmaps will remove any duplicate entries, so this filters out all non-unique MAC addresses within one second.
+
+*Bluetooth Communication*
 
 After all .csv files are filtered into the database, the database can be used by the bluetooth communication part to send the database to the android device when it is within the area.  More information on how this connection is created and the socket architecture is explained in the next section.
 
