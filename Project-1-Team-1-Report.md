@@ -47,7 +47,10 @@ The duplicate checking was performed using the following logic.
 2. Get the first Timestamp from the table 'DATA' in the received database and compare it with last Timestamp in the Master database and make the following decisions  
 
 ####Merging  
-After removing the duplicates, add the column PBID to the table DATA in the recieved database and merge it to the Master database. The sample syntax is as follows.  
+After removing the duplicates, add the column PBID to the table DATA in the recieved database and merge it to the Master database. The sample syntax is as follows.   
+`receivedstmt.executeUpdate("ALTER TABLE DATA ADD COLUMN PBID INT");`  
+`receivedstmt.executeUpdate("UPDATE DATA SET PBID = "+String.valueOf(receivedID)+" WHERE ID >=" + String.valueOf    
+(receivedFirstID)); `
 
 ####Windowing
 The window length for windowing is chosen so that it can capture the moving people in the sensing range of the PB box. For this project, **we have used 10s as the window length**. After merging, the windowing was performed using the following logic  
