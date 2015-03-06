@@ -6,7 +6,15 @@ This project is accomplished through the use of four subsystems: a Linux WiFi sn
 In-depth description of each subsystem can be found below.  The project goals wiki page that was used for the development of the project can be found here:  [Project 1 Team 2 Wiki Page](https://github.com/CourseReps/ECEN489-Spring2015/wiki/Project-1-Team-2)
 
 ## The Promiscuous Box
+The PB performs the wireless sniffing operation and stores the information in an SQL database.  This subsystem is made up of three components:
 
+### WiFi Sniffer
+This component performs the wireless sniffing operation using the PCAP library to collect the WiFi frames as they are picked up by the wireless card.  The MAC addresses are stripped from the frame header and dumped into a CSV file.  [The code for this program can be found here.](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Project1/Team2/PromiscuousBox)  The CSV file contains timestamp information, source, and destination MAC addresses.
+
+### Database Parser
+This component reads in the CSV file and puts relevant information into an SQL database.  The MAC sniffing is broken down to a resolution of one second.  
+
+### Bluetooth Communications
 ## R2Data
 
 ## The Notorious S.V.R
