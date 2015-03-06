@@ -40,13 +40,21 @@ The purpose of the Notorious Server is to
 To achieve above, we used two threads in the notorious server namely 1. **MuleData thread** for receiveing the Sqlite database files and 2. **Merge window thread** for performing duplicate checking, merging, windowing and estimating the number of people. The implementation of these threads involves the following steps. 
 
 #### Interface  
+The interface used for receiving the files between the R2Data mule and Notorious server was a **file transferring interface over a wifi socket**.  
+#### Interface  
 The interface used for receiving the files between the R2Data mule and Notorious server was a **file transferring interface over a wifi socket**.
 ####Duplicates Checking
-Requirement for duplicates checking and the syntax for how its performed
-####Merging
+The duplicate checking was performed using the following logic.   
+1. Get the received ID from the table 'PBID' in the received database and for that received ID, calculate the last time stamp in the master database using the following syntax.  
+2. Get the first Timestamp from the table 'DATA' in the received database and compare it with last Timestamp in the Master database and make the following decisions  
+
+####Merging  
+After removing the duplicates, add the column PBID to the table DATA in the recieved database and merge it to the Master database. The sample syntax is as follows.  
+
 ####Windowing
-why its performed & how to determine window length 
-write the basic syntax
+The window length for windowing is chosen so that it can capture the moving people in the sensing range of the PB box. For this project, **we have used 10s as the window length**. After merging, the windowing was performed using the following logic  
+1. Get the Last Timestamp from the windowed database for the received PBID. [The format for the database after windowing can be found here](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Project1/SVR_Table_structure.png)  
+2. hy its performed write the basic syntax
 ####Linear Estimator
 ##EL CLOUDO
 ##CONCLUSION
