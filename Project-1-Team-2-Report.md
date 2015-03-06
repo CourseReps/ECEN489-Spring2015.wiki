@@ -23,3 +23,12 @@ This component takes the DB file, makes a copy of it, and sends it off to the R2
 
 ## El Cloudo
 
+The primary function of El Cloudo is to authenticate using oauth2.0 and connect to fusion table and take the database coming in from The Notorious S.V.R and update the database and then upload the column of TIME, NUM_PEOPLE, and PBID.
+
+###OAuth2.0
+
+OAuth 2.0 supports application that are installed on a device such as computer, cell phone, or tablet. The main purpose of using OAuth 2.0 is to authenticate without giving password and username away. The first step was to redirects a browser to Google URL and indicate which Google API is in use. Second, Google will handle user authentication. Third, authorization code would be exchanged for an access token and a refresh token. This is done by presenting client ID and client secret. Finally, application would store the refresh token and ultimately use it for future use.
+
+###Connect to db
+
+Use JDBC library to read from and write to the database. First part is connecting to the database. Second, extract one row of TIME, NUM_PEOPLE, and PBID and perform linear regression to NUM_PEOPLE using NUM_MACS and then upload these 3 data. Finally, the database would be updated.
