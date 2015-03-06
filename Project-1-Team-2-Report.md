@@ -20,9 +20,12 @@ This component takes the DB file, makes a copy of it, and sends it off to the R2
 ## R2Data
 
 Basically this module has three submodules
-Bluetooth Interface on PB.
-Android Client.
-Wi-Fi Interface.
+
+Bluetooth Interface on PB. [(Code)](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/nranudeep1990/Project1/SimplePBServer)
+
+Android Client. [(Code)](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/nranudeep1990/Project1/R2DATA2)
+
+Wi-Fi Interface. [(Code)](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/nranudeep1990/Project1/R2DATA2)
 
 ### Bluetooth Interface on PB:
 This submodule facilitates the communication between the PB Server and Android Client using Bluetooth. PB Server will initiate a simple SPP service and broadcasts its service so that the clients 
