@@ -12,10 +12,10 @@
 
 
 ### Team 3 Members
-Kevin Christopher Wilkens | The Notorious S.V.R.
-Hong Pan | PromiscuousBox
-Yajie Zeng | R2Data
-Evelyn Susanah Cifuentes | elCloudo
+Kevin Christopher Wilkens | The Notorious S.V.R.  
+Hong Pan | PromiscuousBox  
+Yajie Zeng | R2Data  
+Evelyn Susanah Cifuentes | elCloudo  
 
 ## Abstract
 This project focuses on identifying active Wi-Fi devices using a network of wireless sensing nodes. The sensors will collect network traffic meta data in monitor mode, also called promiscuous mode. Monitor mode enables a Wi-Fi network interface card to capture certain aspects of Wi-Fi packets in an area, regardless of their source or intended destination. Leveraging this information, it is possible to estimate useful parameters such as current population density, data traffic trends over a period of time, or most frequent visitors.
