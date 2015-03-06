@@ -37,7 +37,7 @@ The purpose of the Notorious Server is to
 
 [The program for the Notorious Server can be found here ](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/epranaykumar/Project1/NotoriousServer)  
 
-To achieve above, we used two threads in the notorious server namely 1. **MuleData thread**  for  receiveing  the Sqlite database files and 2. **Merge window thread** for performing duplicate checking, merging, windowing and estimating the number of people. The implementation of these threads involves the following steps. 
+To achieve above, we used two threads in the notorious server namely 1. **MuleData thread**  for  receiving  the Sqlite database files and 2. **Merge window thread** for performing duplicate checking, merging, windowing and estimating the number of people. The implementation of these threads involves the following steps. 
 
 #### Interface  
 The interface used for receiving the files between the R2Data mule and Notorious server was a **file transferring interface over a wifi socket**.
@@ -84,3 +84,12 @@ The process of sending the data to the Fusion Table has several main steps. Firs
 Once the data has been pushed to the Fusion Table, several tools can be used to visualize and analyze the data. By including the timestamps of collected data, it is possible to view population trends of users in an area depending on the time of day. The data from the SVR can be processed in intervals of time, such as ten or thirty minute intervals, to highlight the trends in population at a specific time of day. The graphing and analytical capabilities of Fusion Tables allow for a simple and streamlined ability to analyze trends in large data sets such as those collected from the Promiscuous Boxes. 
 
 ##CONCLUSION
+
+After testing our Collection over a 48 hour window, we obtained a 2 million entry database. This database was successfully transferred to the R2Data Android application and muled to the Notorious S.V.R. The Notorious S.V.R. then had to make two coefficient assumptions, which aren't available without further testing/learning. 
+
+1. The **coefficient B** indicates the Number of MacAddress associated with single person. So, the coefficient B cannot be greater than 1 which indicates that there is more than one person with the MacAddress (i.e., static IPs)  
+2. The **coefficient A** indicates the Number of people without the MacAddress.   
+
+While these two coefficients are only educated guesses at this point, we were able to to see a rough estimate of people over time. 
+
+The database obtained after estimating the number of people for each PBID is used by the EL CLOUDO to represent the data graphically. 
