@@ -19,6 +19,21 @@ This component takes the DB file, makes a copy of it, and sends it off to the R2
 
 ## R2Data
 
+Basically this module has three submodules
+Bluetooth Interface on PB.
+Android Client.
+Wi-Fi Interface.
+
+### Bluetooth Interface on PB:
+			This submodule facilitates the communication between the PB Server and Android Client using Bluetooth. PB Server will initiate a simple SPP service and broadcasts its service so that the clients can detect it through service discovery and connect to it. When it gets connected to a client, this interface module gets the Client name, then it sends back a handshake signal having server name, then the client sends back the lastPbID and lastSVRId, after these handshakes the server creates a copy of the database in the local folder with name “clientData”+localprombox.db. It then eliminates the unwanted rows based on the lastSVRId and lastPbId handshakes. So now the temporary database created particularly for the connected client is transferred on OutStream on TCP socket. Once the transfer is completed, Server closes the socket. Server can simultaneously connect to multiple clients and perform the tasks assigned to it.
+
+### Android Client:
+		Android client bridges the two different interfaces and presently it is manually operated to perform its tasks. For the Bluetooth part the mac addresses were hardcoded into the client as a drop down list and we need to select the Mac address to connect and click on load data to initiate the Bluetooth connection with server. It downloads the .db file from the server and stores it in the Downloads with PB”name”.db . Before it starts download client checks for an existing file from the server it got connected and deletes if any. This will be done without any hassles as client is programmed to perform the different tasks in Async mode so that one tasks doesn’t interfere with the other. 
+
+### Wi-Fi Interface:
+               For the Wi-Fi interface, when user enters IP and port to connect, it checks for the existing files and in a loop fashion it creates a connection to the server and transmits the first file and closes the connection and then repeats the process for the remaining existing files. After it creates a connection, the Wi-Fi interface just forwards the existing file in form of byte stream over the socket and shutdowns the outstream. Once the main server receives this file it send backs a confirmation of last successfully received Id and it will be updated as lastSVRId on android client corresponding to the PB Id.
+
+
 ## The Notorious S.V.R
 
 ## El Cloudo
