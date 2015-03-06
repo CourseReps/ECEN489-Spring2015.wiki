@@ -46,6 +46,7 @@ The duplicate checking was performed using the following logic.
 1. Get the received ID from the table 'PBID' in the received database and for that received ID, calculate the last time stamp in the master database using the following syntax.  
 2. Get the first Timestamp from the table 'DATA' in the received database and compare it with last Timestamp in the Master database and make the following decisions  
 
+
 ####Merging  
 After removing the duplicates, add the column PBID to the table DATA in the recieved database and merge it to the Master database. The sample syntax is as follows.   
 `receivedstmt.executeUpdate("ALTER TABLE DATA ADD COLUMN PBID INT");`  
@@ -56,6 +57,12 @@ After removing the duplicates, add the column PBID to the table DATA in the reci
 The window length for windowing is chosen so that it can capture the moving people in the sensing range of the PB box. For this project, **we have used 10s as the window length**. After merging, the windowing was performed using the following logic  
 1. Get the Last Timestamp from the windowed database for the received PBID. [The format for the database after windowing can be found here](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Project1/SVR_Table_structure.png)  
 2. Compare the Last Timestamp in the windowed database and in the Master database after merging and make the decisions as follows  
+`if(lastTSAfterMerge -lastTSwindowed >20 )  `  
+`long tempts = lastTSwindowed;`  
+        `while(( tempts < (lastTSAfterMerge) )) {`  
+   `ResultSet rs= mainstmt.executeQuery ("SELECT DISTINCT MAC FROM DATA WHERE PBID =" + String.valueOf(receivedID) + " AND TIME IN (" + String.valueOf(mintempts) + "," + String.valueOf(maxtempts) + ");"); `  
+`timets+=20; `   
+`}`
 
 ####Linear Estimator  
 The linear relationship between the number of people and the number of MacAddress is obtained after training the Linear Squares method with some database. The linear estimate of the relationship we used is   
