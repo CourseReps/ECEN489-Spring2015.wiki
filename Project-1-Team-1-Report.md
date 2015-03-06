@@ -61,7 +61,7 @@ The linear relationship between the number of people and the number of MacAddres
 `NumPeople = (int) (0.7 + 0.9 * NumMac) `  
    
 **Analysis of the Linear Relationship:** NumPeople = A + B * NumMac   
-1. The **coefficient B** indicates the Number of MacAddress a single person contains. So, the coefficient B cannot be greater than 1 which indicates that there is more than one person with the MacAddress (i.e., static IPs)  
+1. The **coefficient B** indicates the Number of MacAddress associated with single person. So, the coefficient B cannot be greater than 1 which indicates that there is more than one person with the MacAddress (i.e., static IPs)  
 2. The **coefficient A** indicates the Number of people without the MacAddress. 
  
 ##EL CLOUDO
