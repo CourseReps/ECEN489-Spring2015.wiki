@@ -28,6 +28,8 @@ After all .csv files are filtered into the database, the database can be used by
 
 ## R2Data
 
+
+
 ## The Notorious S.V.R
 The Notorious S.V.R acts as the data collection point for all of the data collected by the PBs is responsible for processing the data so it is suitable to load into the fusion tables. The server runs using 2 threads: a connection/windowing thread and a linear regression thread. The data is transmitted from an R2Data using a WIFI socket. 
 
