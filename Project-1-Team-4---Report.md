@@ -10,15 +10,13 @@ The Promiscuous Box (PB) is the work horse for collecting all of the data. The B
 
 The majority of the processing power is used in the parser and filter. This program, written in Java, runs simultaneously with the sniffer with a buffer. The buffer makes sure that no .csv is being accessed and written into a SQLite database unless there is an additional .csv available for the sniffer to write into. The program requires an additional .jar file to work with SQLite. The preferred option for this .jar chosen to be universal across all platforms in the project was JDBC. After initializing the table, data needs to be inserted into the table. For this project, the only data needed from the wireless sniffer are the timestamp in S and the Source MAC. Due to the high flow of information and the average speed of a human, there is no need to check the accuracy of a person in an area to within a millisecond. We also only care about the actual people within the area, so their destination MAC addresses are ignored.
 
-To important and read the information from the .csv files the option that team 4 found most efficient was to use a buffered reader and a line split command that splits using commas. Below is an example of such a line splitter.
+To important and read the information from the .csv files the option that team 4 found most efficient was to use a buffered reader and a line split command that splits using commas. Below is an example of such a line splitter. This splits the line being read into an array of strings.
+
     String[] values = line.split(",");
-This splits the line being read into an array of strings.
 
 Logic is applied to the resulting data and all MAC addresses are stored into a hashmap. Hashmaps will remove any duplicate entries, so this filters out all non-unique MAC addresses within one second.
 
 After all .csv files are filtered into the database, the database can be used by the bluetooth communication part to send the database to the android device when it is within the area.  More information on how this connection is created and the socket architecture is explained in the next section.
-
-The wireless devices in an area were putting.
 
 ## R2Data
 
