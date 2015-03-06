@@ -6,14 +6,16 @@ The name of the android application created for project 1 is called R2Data. This
 ##NOTORIOUS S.V.R
 The purpose of the Notorious Server is to 
 * Receive Sqlite database files collected by the R2Data mule and merge them into a single Master Sqlite database.  
-* Perform a duplicate check to ensure that there are no duplicates with same timestamp, macaddress and PBID in the Master database file.  
-* For each PBID, perform windowing on the Master database to determine the number of unique MacAddress over the window length  
-* For each PBID, estimate the number of people at a particular time point from the number of unique MacAddress at that time using the linear relationship estimated by the Least Squares Method.  
- 
-List out the databases you will be creating during the whole process.  
+* Perform a duplicate check to ensure that there are no duplicates with same Timestamp, MacAddress and PBID in the Master database file.  
+* Perform windowing on the Master database to determine the number of unique MacAddress over the window length, for each PBID.   
+* Estimate the number of people at a particular time point from the number of unique MacAddress at that time using the linear relationship estimated by the Least Squares Method.  
 
+[The program for the Notorious Server can be found here ](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/epranaykumar/Project1/NotoriousServer)  
 
-#### Interface   
+To achieve above, we used two threads in the notorious server namely 1. **MuleData thread** for receiveing the Sqlite database files and 2. **Merge window thread** for performing duplicate checking, merging, windowing and estimating the number of people. The implementation of these threads involves the following steps. 
+
+#### Interface  
+The interface used for receiving the files between the R2Data mule and Notorious server was a **file transferring interface over a wifi socket**.
 ####Duplicates Checking
 Requirement for duplicates checking and the syntax for how its performed
 ####Merging
