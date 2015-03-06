@@ -10,8 +10,9 @@ The purpose of the Notorious Server is to
 The purpose of the Notorious Server is to 
 * Receive Sqlite database files collected by the R2Data mule and merge them into a single Master Sqlite database.  
 * Perform a duplicate check to ensure that there are no duplicates with same Timestamp, MacAddress and PBID in the Master database file.  
-* Perform windowing for each PBID on the Master database to determine the number of unique MacAddress over the window length  
-* Estimate the number of people from the number of unique MacAddress over a window length using the linear relation estimated by the Least Squares Method 
+* For each PBID, perform windowing on the Master database to determine the number of unique MacAddress over the window length  
+* For each PBID, estimate the number of people at a particular time point from the number of unique MacAddress at that time using the linear relationship estimated by the Least Squares Method.  
+ 
 List out the databases you will be creating during the whole process.  
 
 
