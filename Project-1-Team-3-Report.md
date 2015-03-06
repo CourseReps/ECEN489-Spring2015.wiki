@@ -95,17 +95,24 @@ Figure 2.
 With some work, both applications were then combined in order to be able to pull the database’s information and send it into the Fusion Table like the string was sent in figure 1. The method that was established to insert the data into the Fusion Tables can be seen in the figure below.
 
 Figure 3.
+![image](https://fbcdn-sphotos-c-a.akamaihd.net/hphotos-ak-xaf1/v/t1.0-9/10484970_968710703140510_6520895731960434069_n.jpg?oh=deff37c667075f8d7f277985da05906d&oe=55866EF2&__gda__=1435297347_181e293fc01cd53b2d7122a06710f8c3)
 To test the code, sample database tables were created to pull information from and make sure it made it’s way into the Google Fusion Tables. There was never an actual problem until we tried using the actual data we collected, that was much bigger than a couple of rows and the application produced a “Exceeded Rate Limit” error. The was most likely due to the Quotas the Google Developers Console has in place. For the Fusion Table API, the per user limit is 2 requests/second/user. To fix this, a delay of about 4 seconds was placed within the while loop shown in figure 2 and within the insertData method shown in figure 3. This slows down the process of adding each row onto the Fusion Table, however, it makes it to where it is able to add all the information without reaching the rate limit.
 Evaluation of Data Results
 The Promiscuous box collected data for two days at the Wisenbaker building. The amount collected was about 65Mb, which is a rather large amount of data. The information was then filtered to remove duplicate MAC addresses and an estimate amount of people based on the number of MAC addresses in each row was added to the table. Beginning with about 16,000 rows, after all was completed, there remained a total of 559 rows in the database table. This provided us with a good amount of information that would keep the data accurate, but not an overwhelming amount of information that would make the complete process a slow one. An hour and a half later, when all 559 rows were successfully pushed into the Google Fusion Table named “DATA”, a good representation of the activity within the building during the span of those two days was able to be seen. Of course, not all the data was pulled from the S.V.R. database table. The S.V.R. database table was created in the format seen in figure  4 while the Fusion Tables were created to include only information we wish to analyze from the database table, and its format can be seen in figure 5. 
 
+
+![image](https://scontent-dfw.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/10994323_968710663140514_3137289040458093314_n.jpg?oh=35e02eb736ae6367f18ccfb632f2527d&oe=558EC6B4)
 Figure 4. -S.V.R. Database format
 
+
+![](https://scontent-dfw.xx.fbcdn.net/hphotos-xpa1/v/l/t1.0-9/10407378_968710666473847_1495694222856177747_n.jpg?oh=8ae964aa8926736c92b8e8027e853853&oe=5577D8A4)
 Figure 5 -Fusion Table format
 
 The graph resulting from the data we collected over the span of those two days can be seen below in the figure 6. Although there are a few random jumps in numbers of people, it is a good representation of the amount of people that were present every 5 minutes. The graph clearly shows the decrease in people during the earlier hours of the day, around 1am to 4am. You can tell where the day beings on the table by the marking of the day. Between the times of 9am and the evening, the amount of people present clearly increases and continues to change as people come and go from the Wisenbaker building.
 
 
+
+![image](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xap1/v/t1.0-9/10363673_968710676473846_7078397562488904424_n.jpg?oh=c3f9e45ec6511c92641f542b820f066d&oe=557F1BD0&__gda__=1433878028_38dea789a9134b3c59f9bb2cf9a6ecba)
 Figure 6.
 ## Conclusion
 After the project was completed, we got a good amount of data and we were able to get a clear representation of the movement of people within the Wisenbaker building. Apart from the data, we all got a good understanding of how to create this program. This project is our first team project for this class. It is a good opportunity to get us involved and actually learn something from hands-on experience. It not only tells us how to collaborate with team members, but also give us opportunity to learn from each other. However, since it is the first project and not everyone has the same programming skill set. It was really hard for everybody keep in the same pace. But it is a good chance to learn new things. 
