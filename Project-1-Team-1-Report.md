@@ -43,8 +43,13 @@ To achieve above, we used two threads in the notorious server namely 1. **MuleDa
 The interface used for receiving the files between the R2Data mule and Notorious server was a **file transferring interface over a wifi socket**.
 ####Duplicates Checking
 The duplicate checking was performed using the following logic.   
-1. Get the received ID from the table 'PBID' in the received database and for that received ID, calculate the last time stamp in the master database using the following syntax.  
+1. Get the received ID from the table 'PBID' in the received database and for that received ID, calculate the last time stamp in the master database.  
 2. Get the first Timestamp from the table 'DATA' in the received database and compare it with last Timestamp in the Master database and make the following decisions  
+`if(FirstTSreceived > lastTS)`  
+`merge  `  
+`elseif(FirstTSreceived < lastTS)  `  
+`delete entries in received database less than lastTS and `
+`for TS equal to lastTS, delete duplicate mac address ` 
 
 
 ####Merging  
