@@ -40,8 +40,6 @@ The purpose of the Notorious Server is to
 To achieve above, we used two threads in the notorious server namely 1. **MuleData thread** for receiveing the Sqlite database files and 2. **Merge window thread** for performing duplicate checking, merging, windowing and estimating the number of people. The implementation of these threads involves the following steps. 
 
 #### Interface  
-The interface used for receiving the files between the R2Data mule and Notorious server was a **file transferring interface over a wifi socket**.  
-#### Interface  
 The interface used for receiving the files between the R2Data mule and Notorious server was a **file transferring interface over a wifi socket**.
 ####Duplicates Checking
 The duplicate checking was performed using the following logic.   
@@ -62,7 +60,9 @@ The linear relationship between the number of people and the number of MacAddres
    
 **Analysis of the Linear Relationship:** NumPeople = A + B * NumMac   
 1. The **coefficient B** indicates the Number of MacAddress associated with single person. So, the coefficient B cannot be greater than 1 which indicates that there is more than one person with the MacAddress (i.e., static IPs)  
-2. The **coefficient A** indicates the Number of people without the MacAddress. 
+2. The **coefficient A** indicates the Number of people without the MacAddress.   
+
+The database obtained after estimating the number of people for each PBID is used by the EL CLOUDO to represent the data graphically. 
  
 ##EL CLOUDO
 ###Scope of Subsystem
