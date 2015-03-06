@@ -54,8 +54,15 @@ After removing the duplicates, add the column PBID to the table DATA in the reci
 ####Windowing
 The window length for windowing is chosen so that it can capture the moving people in the sensing range of the PB box. For this project, **we have used 10s as the window length**. After merging, the windowing was performed using the following logic  
 1. Get the Last Timestamp from the windowed database for the received PBID. [The format for the database after windowing can be found here](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Project1/SVR_Table_structure.png)  
-2. hy its performed write the basic syntax
-####Linear Estimator
+####Windowing
+The window length for windowing is chosen so that it can capture the moving people in the sensing range of the PB box. For this project, **we have used 10s as the window length**. After merging, the windowing was performed using the following logic  
+1. Get the Last Timestamp from the windowed database for the received PBID. [The format for the database after windowing can be found here](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Project1/SVR_Table_structure.png)  
+2. Compare the Last Timestamp in the windowed database and in the Master database after merging and make the decisions as follows  
+
+####Linear Estimator  
+The linear relationship between the number of people and the number of MacAddress is obtained after training the Linear Squares method with some database. The linear estimate of the relationship we used is   
+`NumPeople = (int) (0.7 + 0.9 * NumMac) `  
+
 ##EL CLOUDO
 ###Scope of Subsystem
 The final stage of the project utilized Google Fusion Tables to graphically represent the approximated data received from the Notorious S.V.R. (SVR). The Fusion Table is accessed using the Google Fusion Table API and the Fusion Tables API Client Library for Java. Communication with the Fusion Tables requires authentication with Google servers using the OAuth2 API Client Library for Java. This type of authentication is used when private information is to be transmitted using the API.  
