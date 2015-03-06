@@ -3,8 +3,7 @@
 
 
 
-# Project 1:
-# Passive Device Monitoring
+# Project 1:  Passive Device Monitoring
 
 
 
