@@ -60,8 +60,8 @@ The window length for windowing is chosen so that it can capture the moving peop
 The linear relationship between the number of people and the number of MacAddress is obtained after training the Linear Squares method with some database. The linear estimate of the relationship we used is   
 `NumPeople = (int) (0.7 + 0.9 * NumMac) `  
    
-**Analysis of the Linear Relationship: NumPeople = A + B * NumMac **   
-1. The coefficient B indicates the Number of MacAddress a single person contains. So, the coefficient B cannot be greater than 1 which indicates that there is more than one person with the MacAddress (i.e., static IPs)  
+**Analysis of the Linear Relationship:** NumPeople = A + B * NumMac   
+1. The **coefficient B** indicates the Number of MacAddress a single person contains. So, the coefficient B cannot be greater than 1 which indicates that there is more than one person with the MacAddress (i.e., static IPs)  
 2. The **coefficient A** indicates the Number of people without the MacAddress. 
  
 ##EL CLOUDO
