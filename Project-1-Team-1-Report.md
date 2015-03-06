@@ -54,9 +54,6 @@ After removing the duplicates, add the column PBID to the table DATA in the reci
 ####Windowing
 The window length for windowing is chosen so that it can capture the moving people in the sensing range of the PB box. For this project, **we have used 10s as the window length**. After merging, the windowing was performed using the following logic  
 1. Get the Last Timestamp from the windowed database for the received PBID. [The format for the database after windowing can be found here](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Project1/SVR_Table_structure.png)  
-####Windowing
-The window length for windowing is chosen so that it can capture the moving people in the sensing range of the PB box. For this project, **we have used 10s as the window length**. After merging, the windowing was performed using the following logic  
-1. Get the Last Timestamp from the windowed database for the received PBID. [The format for the database after windowing can be found here](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Project1/SVR_Table_structure.png)  
 2. Compare the Last Timestamp in the windowed database and in the Master database after merging and make the decisions as follows  
 
 ####Linear Estimator  
