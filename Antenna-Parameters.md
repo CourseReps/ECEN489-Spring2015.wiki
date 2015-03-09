@@ -10,7 +10,7 @@ Examples of antennas are:
 2. Aperture antennas: horn, slot  
 3. Printed antennas: patch, spiral  
 
-![antennas](https://scontent-dfw.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/11039841_10152804823119426_2915456211164287085_n.jpg?oh=a792662379b956841ed7b06ab2683220&oe=557F770B)
+![antennas](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xtp1/v/t1.0-9/11061766_10152804840674426_5058063676901558944_n.jpg?oh=9b839dae55e67b347eceb6951860c2b0&oe=55868B08&__gda__=1434407373_4914b895e9fa5de050ac59d07e5104de)
 
 ## Three types of antennas
 According to antennas' ability to direct their power, antennas are classify into three types: isotropic antenna, omnidirectional antenna and directional antenna.  
@@ -40,4 +40,3 @@ Efficiency = Power Radiated / (Power Radiated + Power dissipated in ohmic losses
 [Omni Antenna vs. Directional Antenna](http://www.cisco.com/c/en/us/support/docs/wireless-mobility/wireless-lan-wlan/82068-omni-vs-direct.html)  
 [Friis transmission equation](http://en.wikipedia.org/wiki/Friis_transmission_equation)   
 [Free-space path loss](http://en.wikipedia.org/wiki/Free-space_path_loss)
-
