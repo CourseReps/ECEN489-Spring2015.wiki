@@ -10,7 +10,7 @@ Examples of antennas are:
 2. Aperture antennas: horn, slot  
 3. Printed antennas: patch, spiral  
 
-![antennas](https://scontent-dfw.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/11041800_10152804390124426_8966842110647189207_n.jpg?oh=a79f4a9bcea57c8ca951403d03b1c254&oe=55711C56)
+![antennas](https://scontent-dfw.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/11039841_10152804823119426_2915456211164287085_n.jpg?oh=a792662379b956841ed7b06ab2683220&oe=557F770B)
 
 ## Three types of antennas
 According to antennas' ability to direct their power, antennas are classify into three types: isotropic antenna, omnidirectional antenna and directional antenna.  
