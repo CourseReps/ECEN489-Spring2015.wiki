@@ -3,7 +3,7 @@ Electrical signals are carried between points in one of two ways: Via transmissi
   
 **A transmission line** confines the signal or energy to the region inside or nearby the transmission line in order to transfer information. Coaxial cable and HDMI cable are examples of a transmission line.  
   
-**An antenna** encourages electrical signals to reach far distances from the antenna. By definition, An antenna is a reciprocal and passive device that radiates and receives the RF or microwave signal. Being a reciprocal device meaning an antenna's power pattern for receiving and transmitting are identical. An antenna can not increase the amount of energy that is deliver to it because it is a passive device.  
+**An antenna** encourages electrical signals to reach far distances from the antenna. By definition, An antenna is a reciprocal and passive device that radiates and receives the RF or microwave signal. Being a reciprocal device meaning an antenna's power pattern for receiving and transmitting are identical. An antenna can not increase the amount of energy that is delivered to it because it is a passive device.  
 
 Examples of antennas are:  
 1. Wire antennas: Dipole, Monopole, helix  
