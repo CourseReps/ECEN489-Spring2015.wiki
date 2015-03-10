@@ -13,7 +13,7 @@ Examples of antennas are:
 ![antennas](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xtp1/v/t1.0-9/11061766_10152804840674426_5058063676901558944_n.jpg?oh=9b839dae55e67b347eceb6951860c2b0&oe=55868B08&__gda__=1434407373_4914b895e9fa5de050ac59d07e5104de)
 
 ## Three types of antennas
-According to antennas' ability to direct their power, antennas are classify into three types: isotropic antenna, omnidirectional antenna and directional antenna.  
+According to antennas' ability to direct their power, antennas can be classified into three types: isotropic antenna, omnidirectional antenna and directional antenna.  
 
 **Isotropic Antenna**  
 An isotropic antenna is a hypothetical antenna radiating the same intensity of radio waves in all directions. The best way to visualize it is to think how the sound wave propagates when a firecracker goes off in the air.  
