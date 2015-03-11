@@ -10,7 +10,7 @@ An Arduino is a type of microcontroller that was developed to be used as a teach
 
 To download the IDE and all the software that you will need to start developing simply:
 
-* Go to arduino.cc/en/Main/Software
+* Go to [arduino.cc/en/Main/Software](arduino.cc/en/Main/Software)
 * Choose your OS from the box on the right
 * Wait for the download to complete and run the executable file
 
@@ -20,7 +20,8 @@ The IDE for the Arduino boards is very simple and consists only of a menu, a sma
 
 * To set the board that you are working with go to Tools > Board and select the correct board
 * To set the COM port go to Tools > Port and select the COM port your board is using
-	NOTE: The com port used by the board can be found by plugging the board in and navigating to the Device Manager on Windows
+	
+NOTE: The com port used by the board can be found by plugging the board in and navigating to the Device Manager on Windows
 
 ![Arduino IDE](https://majdsrour.files.wordpress.com/2012/08/arduino_ide.jpg)
 
@@ -78,6 +79,9 @@ For the purposes of debugging it's always nice to have some way to print out to 
 ```
 // the setup function runs once when you press reset or power the board
 void setup() {
+  // initialize serial communication at 9600 bits per second
+  Serial.begin(9600);
+  
   // initialize digital pin 13 as an output.
   pinMode(13, OUTPUT);
 }
