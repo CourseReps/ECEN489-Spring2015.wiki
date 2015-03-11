@@ -69,7 +69,7 @@ Good job! The LED on the board will now blink at 1 second intervals. If you woul
 
 NOTE: The resistor shown should have a value of 1K ohm.
 
-![](https://blog.safaribooksonline.com/wp-content/uploads/2013/07/led-resistor-circuit.jpg)
+![](http://4.bp.blogspot.com/-bSwcT88QabE/UVuMY29lHfI/AAAAAAAAAAw/wyLijXEmafk/s1600/01+Blinky_bb.png)
 
 ### Your second sketch (Serial Output):
 
