@@ -1,6 +1,8 @@
 # **Intro to Arduino**
 
-An Arduino is a type of microcontroller that was developed to be used as a teaching tool. It comes with it's own IDE (Integrated Development Environment) which is used to write sketches (mix of C/C++) for the arduino. Arduino the company was started in 2005 in Italy as a project for students at the Interaction Design Institute Ivrea in Ivrea, Italy. The fact that the boards are cheap, open-source, and run on easy to learn code make them great for learning to work with microcontrollers or DIY projects. There are many different types of Arduino boards that have slightly different specs but this tutorial will use the Arduino Uno.
+An Arduino is a type of microcontroller that was developed to be used as a teaching tool. It comes with it's own IDE (Integrated Development Environment) which is used to write sketches (mix of C/C++) for the arduino. Arduino the company was started in 2005 in Italy as a project for students at the Interaction Design Institute Ivrea in Ivrea, Italy. The fact that the boards are cheap, open-source, and run on easy to learn code make them great for learning to work with microcontrollers or DIY projects. There are many different types of Arduino boards that have slightly different specs but this tutorial will use the Arduino Uno, which is shown below.
+
+![Arduino Uno](http://cangurocode.com/cangurocode/wp-content/uploads/2014/04/ArduinoUno.png)
 
 ## Getting started with the Arduino Uno
 
@@ -67,7 +69,7 @@ Good job! The LED on the board will now blink at 1 second intervals. If you woul
 
 NOTE: The resistor shown should have a value of 1K ohm.
 
-![](http://arduino.cc/en/uploads/Tutorial/ExampleCircuit_bb.png)
+![](https://blog.safaribooksonline.com/wp-content/uploads/2013/07/led-resistor-circuit.jpg)
 
 ### Your second sketch (Serial Output):
 
