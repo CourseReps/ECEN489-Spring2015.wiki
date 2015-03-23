@@ -48,8 +48,17 @@ For the Wi-Fi interface, when user enters IP and port to connect, it checks for 
 The server receives the .db files from R2Data through a socket over a Wi-Fi connection. Each database being sent is uniquely named by a timestamp when R2Data pulled the data from the PB. The server then parses the databases received into a single organized SQLite database. 
 
 ### Process
-The 
-###Final Database Organization
+The server will be constantly running waiting for an android device client to connect to the server socket. If it connects, a database file will be transferred by using file input and output streams. The two tables in the read database file are then merged into another database that conjoins the two tables.
+
+To merge the tables, we use several SQLite commands that read and writes information into the main database. However, before writing the new data, we check whether there are duplicate data based on the timestamp and the mac address. Finally, we made a new table that will be used for analytics. The main data analysis implemented by the server before sending the database to the Fusion Table was Windowing and Linear Regression.
+
+#### Windowing
+Finds the unique MAC addresses within some period of time.
+
+#### Linear Regression
+Estimates the number of people per window based on the training set that is inputted along with the windowed data.
+
+### Final Database Organization
 The final merged database after windowing and linear regression will have the time_stamp, num_macs, num_people, the PbID and an added column that states whether the row of data was transferred to the fusion table or not.
 
 
