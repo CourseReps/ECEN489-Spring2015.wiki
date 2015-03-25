@@ -4,6 +4,7 @@
 * Rong Liu, liur180855 - RF Antenna
 * Anudeep Tungala, nranudeep1990 - Facial Recognition 
 * Randy Allen Neal, gmnealusn - Micro Controller
+
 [Report Wiki page](https://github.com/CourseReps/ECEN489-Spring2015/wiki/Project-2-Team-3-Report)
 
 ## Critical Needs
