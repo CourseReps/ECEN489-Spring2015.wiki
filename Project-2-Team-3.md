@@ -16,7 +16,7 @@
 * 
 
 **Facial Recognition**
-* 
+* The goal of the facial recognition is to capture an image and crop the face of the person it detected from the image. This system will be turned on when it receives a command from the server to capture an image. The cropped image is stored in local folder before it begins transfer to the server over ftp.
 
 **Micro Controller**    
       "Teensy Board"
@@ -39,10 +39,10 @@
 * 
 
 **Facial Recognition**
-* 
+* Update:
+         Able to detect image, crop it and store it. Instead of using JNI to run C++ code we agreed upon accessing C++ code in .exe format from Java. Able to run the .exe from Java but facing some intermittent problems.
 
 **Micro Controller**    
 - Completed ping sensor circuit and program (Complete 11 Mar 15).
 - Built pressure plate and tested in conjunction with the ping sensor (Complete 23 Mar 15).
 - Write Java program to interface the Teensy board circuit with the server (25 Mar 15).
-
