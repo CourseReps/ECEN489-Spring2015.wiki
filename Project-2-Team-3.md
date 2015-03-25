@@ -10,7 +10,7 @@
 ## Critical Needs
 
 **Server**
-* 
+* The goal for the server is performing MAC sniffing and send the command to facial recognition subsystem to take pictures of the person who is detected with his/her MAC address in certain area. 
 
 **The Notorious S.V.R**
 * 
