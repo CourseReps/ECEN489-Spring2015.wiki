@@ -1,6 +1,6 @@
-Components of Project
-## Microcontroller
+#Components of Project
+#### Microcontroller
 
-## The Notorious S.V.R.
+#### The Notorious S.V.R.
 
-## 
+#### Facial Recognition-OpenCV 
