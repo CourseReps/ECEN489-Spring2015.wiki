@@ -13,7 +13,7 @@
 * The goal for the server is performing MAC sniffing and send the command to facial recognition subsystem to take pictures of the person who is detected with his/her MAC address in certain area. 
 
 **The Notorious S.V.R**
-* 
+* The goal of RF Antenna team is to configuring the antenna to pin-point the exact location of the mac address within a given area. To do that, the gain of the antenna need to be reduced. Furthermore, cantenna will be used since the beam will be narrow.
 
 **Facial Recognition**
 * The goal of the facial recognition is to capture an image and crop the face of the person it detected from the image. This system will be turned on when it receives a command from the server to capture an image. The cropped image is stored in local folder before it begins transfer to the server over ftp.
@@ -36,7 +36,7 @@
 * 
 
 **The Notorious S.V.R**
-* 
+* Update: several test is being done by using cantenna. However, the issue is that we are having hard time to pick up specific device within the beam width. In addition, we are doing research on power divider, attenuator, and cantenna
 
 **Facial Recognition**
 * Update:
