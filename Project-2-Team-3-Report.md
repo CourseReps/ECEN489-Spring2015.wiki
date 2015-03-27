@@ -37,4 +37,4 @@ This module is initiated from the Java Client. It makes FTP connection with the 
 
 
 ## Conclusion
-This project is a more interested application based on the implementation of project 1. 
+This project is a more interested application based on the implementation of project 1. It is a mix application for hardware sensing, communication, antenna and software facial recognition. Each part is a big challenge for us, especially antenna. Antenna part is brand new concept for most of us. And our team has been working hard to getting each part working. Even though the process is tough, it is really a learning progress for all of us. This product is not a delivered product but a prototype for future development. 
