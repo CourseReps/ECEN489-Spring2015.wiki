@@ -26,13 +26,13 @@ This module works as the "transmission" for the big server and the other modules
 Facial Recognition on PC consists of mainly 3 modules.
 -	[Open-CV module ](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/nranudeep1990/Project2/main.cpp)
 -	[Java Client module](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/nranudeep1990/Project2/FaceRecClient)
--	[FTP Transfer module](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/nranudeep1990/Project2/Project2Server)
+-	[FTP Transfer module](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/nranudeep1990/Project2/Project2Server)      
 
-###  Open-CV:
-This module is implemented in C++ using the basic Open-CV functionalities. The Video cam will be initialized to capture the frames. The captured frames are converted to gray scale before being passed through face recognition module where they were classified against the Open-CV trained data. In the Face recognition part of open-cv module the Haarcascades method gives us the boxes of detected faces, the generated boxes are cropped out of the image and are stored in the desired folder with .png format. 
-### Java Client module:
-This module creates a client socket by connecting to the server socket and immediately after the connection it sends a JSON command connect to the server with its device name. Then it listens for the command from the server to take a picture. It receives a timestamp and it passes the timestamp as a command line argument to the .exe file we are calling from the Java. A delay of 15 seconds is made to facilitate the execution of open-cv and then the directory is checked for the existing files. If number of files is just one, the FTP transfer is initiated to the server and after that filename command is sent to the server with the filename.png. If the directory is not having any files or more than one file, the command filename is sent with NULL value.
-###  FTP Transfer module: 
+**Open-CV:**      
+This module is implemented in C++ using the basic Open-CV functionalities. The Video cam will be initialized to capture the frames. The captured frames are converted to gray scale before being passed through face recognition module where they were classified against the Open-CV trained data. In the Face recognition part of open-cv module the Haarcascades method gives us the boxes of detected faces, the generated boxes are cropped out of the image and are stored in the desired folder with .png format.       
+**Java Client module:**      
+This module creates a client socket by connecting to the server socket and immediately after the connection it sends a JSON command connect to the server with its device name. Then it listens for the command from the server to take a picture. It receives a timestamp and it passes the timestamp as a command line argument to the .exe file we are calling from the Java. A delay of 15 seconds is made to facilitate the execution of open-cv and then the directory is checked for the existing files. If number of files is just one, the FTP transfer is initiated to the server and after that filename command is sent to the server with the filename.png. If the directory is not having any files or more than one file, the command filename is sent with NULL value.      
+**FTP Transfer module:**        
 This module is initiated from the Java Client. It makes FTP connection with the server on specified port and authenticates with the provided username and password. It then initiates file transfer over FTP and completes the transfer with a message.
 
 
