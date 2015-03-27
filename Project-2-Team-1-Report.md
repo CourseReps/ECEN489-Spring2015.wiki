@@ -4,7 +4,11 @@ The focus of Project 2 is to utilize techniques developed in Project 1 to detect
 In order to associate a picture with a devices user, several actions must occur. A single person must enter the detection area which is surrounded by the directional antennas and ping sensors. The ping sensors will then trigger a command to the server which activates the Android devices camera. The camera snaps a picture of the person which is then processed using the OpenCV software to extract their face from the image. Finally, the antennas arranged around the detection area are used to filter out extraneous MAC addresses leaving only the present device’s MAC address. The captured MAC address is then able to be associated with that user’s picture.
 
 
-##RF Can-tenna  
+##RF Can-tenna 
+
+The goal for this component of the project was to build a directional antenna that would be able to pick up a MAC address when it was set up with three other RF Can-tennas to send signals to a certain area. Once the MAC address was detectedit would be sent to the server. Our goal for this project was not met. The RF Can-tenna group could not get a directional antenna to work with the antennas that were provided. The antenna did indeed pick up MAC addresses but picked up too many MAC addresses and was not directional. Therefore, we can pick up certain MAC addresses but we cannot guarantee that it is within a certain area. 
+
+ 
 ##Server    
 
 ###PromiscuousBox (PB)  
