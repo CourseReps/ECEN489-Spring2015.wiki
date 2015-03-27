@@ -25,5 +25,6 @@ The purpose of the facial recognition module is to segment the face of the perso
 2. Java Client module  
 The implementation of the above modules involves the following steps  
 ### Interface  
+The interface used for the communication between server and the above modules was JSON interface. [The format used for the JSON object can be found here] (https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Project2)  
 
 
