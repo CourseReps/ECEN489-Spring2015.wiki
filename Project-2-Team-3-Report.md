@@ -16,9 +16,9 @@ To ensure accuracy, the ping sensors will be positioned in a cross formation wit
 ## RF Can-tenna
 
 ## Collector
-This module works as the "transmission" for the big server and the other modules. Firstly, with Facial recognition module, after connecting to it, collector will send a command to openCV to take the picture when it is told by the server. When Facial Recognition part done with its task, it will send back to the collector a picture, named as a specific format, and as well as the time stamp. After receiving all of these, the collector will send these as a Json object to the server and waiting it to give the command back to the facial recognition module. As to the Sensor module. As to the Sensor module. 
-* With Micro Controller module. The collector receives the commands from The sensor, for our group, there are two sensors is using. One is 
-* With RF Can-tenna module. 
+This module works as the "transmission" for the big server and the other modules. Firstly, with Facial recognition module, after connecting to it, collector will send a command to openCV to take the picture when it is told by the server. When Facial Recognition part done with its task, it will send back to the collector a picture, named as a specific format, and as well as the time stamp. After receiving all of these, the collector will send these as a Json object to the server and waiting it to give the command back to the facial recognition module. 
+* With Micro Controller module. The collector receives the commands from The sensor, for our group, there are two sensors we are using in the project. One is ping sensor and the other is pressure plate. The commands will be sent to the collector in Json object and the collector will send them to the server directly. 
+* With RF Can-tenna module.
 
 
 ## Facial Recognition
