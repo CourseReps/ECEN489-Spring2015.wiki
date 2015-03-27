@@ -4,6 +4,29 @@ The goal of this project is to utilize directional antennas to read mac addresse
 This project will be build on top of Project 1 using statistics/ analytics of MACs. Four sensing stations will be set up to focus on a central area. When a MAC address is sensed in this overlapped area, a picture will be taken using a camera next to an attention-getter, namely a TV. This system will try to link a person to the mac address and possibly the image.
 
 
+##Microcontroller
+
+The purpose of using the microcontroller for this project is to create a ping sensor that will send an alert out when someone walks into the specified area. The microcontroller used for this project is the Teensy 2.0++ which uses the Arduino IDE and is compatible with most of Arduino’s libraries. Pictured below is the Parallax Ping Sensor being used and the Teensy2.0++.
+
+![](http://i.imgur.com/q7D7qdu.jpg)
+
+The ping sensor is a device that measures how far away an object is. The way it measures distance is by measuring the time it takes, in microseconds, for the echo of the sound that the ultrasonic speaker emits to return to the microphone. The time is then converted to inches or your desired distance scale by a simple conversion. For converting to inches, according to the Parallax Ping Sensor datasheet, there are 73.746 microseconds per inch.
+
+In testing, we found that the maximum distance that the ping sensor can detect was 145in or about 12ft. However, detecting a person was not stable at that distance. After experimenting with the distances, we found that an appropriate distance to detect a person in the ping’s sensing region accurately was about 85in or about 7ft. 
+The ping’s readings can easily be read from the Arduino’s Serial Monitor, however, for this project we needed to interface the information being read by the Teensy with a Java code so the alert could be sent to the server.
+
+This was able to be done by using the serial ports in order for java to read the information from the Teensy. An example of the initial code that did exactly this can be seen below. 
+
+![](http://i.imgur.com/3iIOwIL.jpg)
+
+Next, the code had to be developed in order to communicate with the server via an IP address and only send an alert when the distance read by the ping sensor was in the range that we choose. The range for the triggered alert is for the distance to be to less than or equal to 96 inches, which is exactly 8 feet. 
+
+## Server & Communication Handlers
+The linux Server is organized by utilizing three different clients (collectors) that connect to the micro controller, the android device, and the server itself. There is a master class that starts three different threads with each thread opening either a ServerSocket or a Socket. 
+
+##### Connection of Ping Sensor to Server
+The micro controller sends a JSON object whenever a ping signal is activated, which is handled by the communication collector
+
 
 ##OpenCV Face Detection - Android Device
 
@@ -53,29 +76,4 @@ Facial Recognition Send JSON
   
 
 In the end we were able to get this entire portion of the project function properly.  All project code for the OpenCV portion of the project can be found in our project 2 team 2 folder in Github. 
-
-##Microcontroller
-
-The purpose of using the microcontroller for this project is to create a ping sensor that will send an alert out when someone walks into the specified area. The microcontroller used for this project is the Teensy 2.0++ which uses the Arduino IDE and is compatible with most of Arduino’s libraries. Pictured below is the Parallax Ping Sensor being used and the Teensy2.0++.
-
-![](http://i.imgur.com/q7D7qdu.jpg)
-
-The ping sensor is a device that measures how far away an object is. The way it measures distance is by measuring the time it takes, in microseconds, for the echo of the sound that the ultrasonic speaker emits to return to the microphone. The time is then converted to inches or your desired distance scale by a simple conversion. For converting to inches, according to the Parallax Ping Sensor datasheet, there are 73.746 microseconds per inch.
-
-In testing, we found that the maximum distance that the ping sensor can detect was 145in or about 12ft. However, detecting a person was not stable at that distance. After experimenting with the distances, we found that an appropriate distance to detect a person in the ping’s sensing region accurately was about 85in or about 7ft. 
-The ping’s readings can easily be read from the Arduino’s Serial Monitor, however, for this project we needed to interface the information being read by the Teensy with a Java code so the alert could be sent to the server.
-
-This was able to be done by using the serial ports in order for java to read the information from the Teensy. An example of the initial code that did exactly this can be seen below. 
-
-![](http://i.imgur.com/3iIOwIL.jpg)
-
-Next, the code had to be developed in order to communicate with the server via an IP address and only send an alert when the distance read by the ping sensor was in the range that we choose. The range for the triggered alert is for the distance to be to less than or equal to 96 inches, which is exactly 8 feet. 
-
-## Server & Communication Handlers
-The linux Server is organized by utilizing three different clients (collectors) that connect to the micro controller, the android device, and the server itself. There is a master class that starts three different threads with each thread opening either a ServerSocket or a Socket. 
-
-##### Connection of Ping Sensor to Server
-The micro controller sends a JSON object whenever a ping signal is activated, which is handled by the communication collector
-
-
  
