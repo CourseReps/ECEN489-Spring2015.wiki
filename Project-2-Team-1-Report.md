@@ -2,7 +2,16 @@
 The goal of this project was to associate a collected MAC address with an image of its user. This was done using 4 directed Wi-Fi antennas, Facial recognition software, a ping sensor, a microcontroller to adjust antenna gain, and a server to tie everything together. Essentially, when the ping sensor detects someone is in the antenna overlap area, a message is sent to the server, which then checks if any single MAC address is detected on all 4 antennas. If there is a single MAC address detected on all 4 antennas, a signal is sent to the Facial Recognition software to take a picture. If there is not a unique MAC address detected on all 4 antennas, the gains of the antennas are adjusted to try and create said scenario. Once the signal to take a picture is sent, the Facial Recognition software captures an image, processes it, and determines if a single face is present in the image. If a single face is present, the image is sent to the server, where the MAC address and users image can now be associated. 
 
 ##RF Can-tenna  
-##Server  
+##Server    
+
+###PromiscuousBox (PB)  
+
+The Promiscuous Box part of the server subsystem handles the MAC address collecting. The current MAC addresses are collected every second and sent to the server via a JSONObject.
+
+###JSON Server  
+
+The JSON Server is a multi threaded server that process all of the JSONobject commands sent to it from the other subsystems, and makes decisions based on these commands. It requires each thread opened to provide a device name for the client on the other side. This allows the logic and organization required by the server.  It waits for a command from the ping sensor, at which point it checks the latest PB MAC addresses to see if there is a unique MAC address detected on all four PBs. If so, it sends a command to the Facial Recognition Software to capture an image. If there is not a unique MAC address detected, it sends a command to the PBs to adjust their antenna gain. Once the picture is taken, If a successful response is obtained from the Facial Recognition Software, the image and MAC address are then associated.  
+
 ##Facial Recognition 
 
 This module was designed to take pictures on the android phone based on the command from the server and do image processing. This module also sends the cropped face back to the server using FTP. The process of developing the app involved the following steps.
