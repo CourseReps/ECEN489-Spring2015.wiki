@@ -37,3 +37,4 @@ This module is initiated from the Java Client. It makes FTP connection with the 
 
 
 ## Conclusion
+This project is a more interested application based on the implementation of project 1. 
