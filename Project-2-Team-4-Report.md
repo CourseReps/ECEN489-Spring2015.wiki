@@ -39,7 +39,8 @@ The module starts with the capturing an image and then runs the classifier over 
   
 ### JavaClient   
    
-  The module connects to the server socket and sends the connected 
+The functionality of this module is to communicate with the server using JSON objects and run the faceDetect.exe file whenever the server sends 'takepicture' command and to upload the segmented face on the FTP server when there is only one face in the image.  
+The module starts with connecting to the server socket and then sends the device name to the server. 
 
 ## Conclusion:
 
