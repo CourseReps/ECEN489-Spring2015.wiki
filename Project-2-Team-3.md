@@ -41,6 +41,21 @@
 * Update:
          Able to detect image, crop it and store it. Instead of using JNI to run C++ code we agreed upon accessing C++ code in .exe format from Java. Able to run the .exe from Java but facing some intermittent problems.
 
+Update:
+- Completed Facial Recognition using on PC cam
+- Completed the boxing of the detected faces and display for view.
+- Completed Cropping of the faces from main image and storing them with the incrementing names in desired   folder.
+- Completed creating a Java Client that connects to a server and perform the agreed handshakes.
+   Flow is as follows.
+   - Send the command "connect" with device name
+   - Receive the command "takepicture" with time stamp.
+   - After Performing the Opencv stuff send back the "filename" command with filename or NULL
+- Completed in creating a temporary server that creates server socket and connects to client with necessary handshakes.
+- Created a FTP server with specified user name and password on required port.
+- Completed a client functionality that transfers a file over FTP to server.
+- Completed and tested functioning of Face  Recognition Client that communicates with the server
+- Integrating with server guys.
+
 **Micro Controller**    
 - Completed ping sensor circuit and program (Complete 11 Mar 15).
 - Built pressure plate and tested in conjunction with the ping sensor (Complete 23 Mar 15).
