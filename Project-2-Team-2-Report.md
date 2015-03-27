@@ -24,12 +24,6 @@ Next, the code had to be developed in order to communicate with the server via a
 ## Server & Communication Handlers
 The linux Server is organized by utilizing three different clients (collectors) that connect to the micro controller, the android device, and the server itself. There is a master class that starts three different threads with each thread opening either a ServerSocket or a Socket. 
 
-##### Connection of Ping Sensor to Server
-The micro controller sends a JSON object whenever a ping signal is activated, which is handled by the communication collector
-
-## Server & Communication Handlers
-The linux Server is organized by utilizing three different clients (collectors) that connect to the micro controller, the android device, and the server itself. There is a master class that starts three different threads with each thread opening either a ServerSocket or a Socket. 
-
 ##### Connection of Ping Sensor to Server Handler to Server
 The micro controller sends a JSON object whenever a ping signal is activated, the sensor communication handler then sends a JSON object to the Server which recognizes the command and sends a JSON object to the server handler that communicates to the OpenCV to take a picture.
 
