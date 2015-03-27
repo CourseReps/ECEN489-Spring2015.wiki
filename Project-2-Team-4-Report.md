@@ -19,3 +19,11 @@ The ping sensors will be placed approximately 86 inches, or a little more than 7
 The code for this subsystem is located under /Students/iandegroot and is contained in three programs. ping_sensor contains the sketch which runs on the Teensy, SerialTest is the java program that receives the data on the linux machine, and Project2JSONServer is a test server that receives the JSON messages from SerialTest.
 
 ## Facial Recognition
+
+The purpose of the facial recognition module is to segment the face of the person standing at a specified location and send the segmented face to the server module. We used the following modules to implement the above functionality.  
+1. OpenCV module  
+2. Java Client module  
+The implementation of the above modules involves the following steps  
+### Interface  
+
+
