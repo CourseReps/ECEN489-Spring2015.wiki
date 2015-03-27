@@ -20,7 +20,7 @@ The code for this subsystem is located under /Students/iandegroot and is contain
 
 ## Facial Recognition
 
-The purpose of the facial recognition module is to segment the face of the person standing at a specified location and to send the segmented face to the server module. We used the following modules to implement the above functionality.  
+The purpose of the facial recognition module is to segment the face of the person standing at a specified location and to upload the segmented face to the FTP server. We used the following modules to implement the above functionality.  
 1. OpenCV module  
 2. Java Client module  
 The implementation of the above modules involves the following steps  
@@ -39,7 +39,8 @@ The module starts with the capturing an image and then runs the classifier over 
   
 ### JavaClient   
    
-The functionality of this module is to communicate with the server using JSON objects and run the faceDetect.exe file whenever the server sends 'takepicture' command and to upload the segmented face on the FTP server when there is only one face in the image.  
+The functionality of this module is to communicate with the server using JSON objects and run the faceDetection.exe file whenever the server sends 'takepicture' command and to upload the segmented face on the FTP server when there is only one face in the image.  
+  
 The module starts with connecting to the server socket and then sends the device name to the server. 
 
 ## Conclusion:
