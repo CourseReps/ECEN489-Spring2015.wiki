@@ -23,7 +23,7 @@ The code for this subsystem is located under /Students/iandegroot and is contain
 The purpose of the facial recognition module is to segment the face of the person standing at a specified location and to upload the segmented face to the FTP server. We used the following modules to implement the above functionality.  
 1. OpenCV module  
 2. Java Client module  
-The implementation of the above modules involves the following steps  
+[The program for the above modules can be found here](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/epranaykumar/Project2). The implementation of the above modules involves the following steps  
 ### Interface  
 The interface used for the communication between server and the above modules was JSON interface. [The format used for the JSON object can be found here] (https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Project2)  
   
