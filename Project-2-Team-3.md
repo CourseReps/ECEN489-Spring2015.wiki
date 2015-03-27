@@ -12,14 +12,13 @@
 **Server**
 * The goal for the server is performing MAC sniffing and send the command to facial recognition subsystem to take pictures of the person who is detected with his/her MAC address in certain area. 
 
-**The Notorious S.V.R**
+**RF Antenna**
 * The goal of RF Antenna team is to configuring the antenna to pin-point the exact location of the mac address within a given area. To do that, the gain of the antenna need to be reduced. Furthermore, cantenna will be used since the beam will be narrow.
 
 **Facial Recognition**
 * The goal of the facial recognition is to capture an image and crop the face of the person it detected from the image. This system will be turned on when it receives a command from the server to capture an image. The cropped image is stored in local folder before it begins transfer to the server over ftp.
 
-**Micro Controller**    
-      "Teensy Board"
+**Micro Controller** "Teensy Board"
 * The goal of the micro controller in our project is to detect the target in our RF zone and send a signal to the server via a Java program which will be used to activate the cameras.
 * To physically detect the target, we will be using a sonar (ping) sensor that is directed toward the RF zone, and based on the distance to the zone, we will then be able to better isolate the target from any other people in the area.
 * Once detected, the Teensy board will send a signal to the Java program with the distance to the target, which the Java program will use to generate the activation signal.
@@ -35,8 +34,8 @@
 **Server**
 * 
 
-**The Notorious S.V.R**
-* Update: several test is being done by using cantenna. However, the issue is that we are having hard time to pick up specific device within the beam width. In addition, we are doing research on power divider, attenuator, and cantenna
+**RF Antenna**
+* Update: several test are being done by using cantenna. However, the issue is that we are having a hard time picking up a specific device within the beam width. In addition, we are doing research on a power divider, attenuator, and cantenna.
 
 **Facial Recognition**
 * Update:
@@ -45,4 +44,5 @@
 **Micro Controller**    
 - Completed ping sensor circuit and program (Complete 11 Mar 15).
 - Built pressure plate and tested in conjunction with the ping sensor (Complete 23 Mar 15).
-- Write Java program to interface the Teensy board circuit with the server (25 Mar 15).
+- Write Java program to interface the Teensy board circuit with the server (Complete 26 Mar 15).
+- Interfaced Java program with Server to detect pings from Teensy board (Complete 26 Mar 15).
