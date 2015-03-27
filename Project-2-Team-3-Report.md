@@ -13,6 +13,7 @@ To ensure accuracy, the ping sensors will be positioned in a cross formation wit
 ## RF Can-tenna
 
 ## Collector
+This module works as the "transmission" for the big server and the other modules. Firstly, with Facial recognition module, after connecting to it, collector will send a command to openCV to take the picture when it is told by the server. When Facial Recognition part done with its task, it will send back to the collector a picture, named as a specific format, and as well as the time stamp. After receiving all of these, the collector will send these as a Json object to the server and waiting it to give the command back to the facial recognition module. As to the Sensor module. 
 
 ## Facial Recognition
 Facial Recognition on PC consists of mainly 3 modules.
