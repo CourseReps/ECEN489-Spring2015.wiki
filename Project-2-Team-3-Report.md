@@ -8,7 +8,10 @@ The sensors serve to physically detect a target person in the area of interest. 
 **Java Interface**      
 The micro-controller is monitored by a Java interface program. This program takes the raw signal from Teensy and using if/else if/else statements compares them to a range of experimentally determined values (84-96 inches for the ping sensor and a value of 1000 for the plate) to determine if the target is indeed in the area of interest. After the raw data from the Teensy is compared, a flag is sent by the program via a JSON object over a socket to the collector's main program for action.      
 **Sensor Configuration**      
-To ensure accuracy, the ping sensors will be positioned in a cross formation with the ping sensors focused on the intersection. The center of the cross will be approximately 7-7.25 feet or 84-87 inches away from the ping sensors. The pressure plate will lie at the center of the cross to ensure that the area is covered if the ping sensors fail to detect.
+To ensure accuracy, the ping sensors will be positioned in a cross formation with the ping sensors focused on the intersection. The center of the cross will be approximately 7-7.25 feet or 84-87 inches away from the ping sensors. The pressure plate will lie at the center of the cross to ensure that the area is covered if the ping sensors fail to detect.As to the Sensor module. 
+* With Micro Controller module. The collector receives the commands from The sensor, for our group, there are two sensors is using. One is 
+* With RF Can-tenna module. 
+
 
 ## RF Can-tenna
 
