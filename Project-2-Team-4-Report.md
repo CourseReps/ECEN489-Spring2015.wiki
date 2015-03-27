@@ -33,4 +33,6 @@ For file transfer between the server and the above modules we used the FTP serve
 we used the Haar cascade classification method for the detection of faces in a image. [The information about this algorithm can be found here](http://docs.opencv.org/modules/objdetect/doc/cascade_classification.html)  
   
 
+### Conclusion:
 
+Although there were problems with the gain attenuator board and the cantenna picking up MAC address we were able to continue the project with the same basic functionality using ping sensors. Using the ping sensors to detect if a person is physically present we were able to notify the openCV program through the server to take a picture of the person's face and send it back to the server. The MAC address could not be accurately acquired using the cantennas because the internal antenna in the wifi card has too large of a range so the picture has yet to be associated with it's respective MAC address.
