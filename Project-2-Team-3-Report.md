@@ -17,9 +17,9 @@ This module works as the "transmission" for the big server and the other modules
 
 ## Facial Recognition
 Facial Recognition on PC consists of mainly 3 modules.
--	Open-CV module 
--	Java Client module
--	FTP Transfer module
+-	[Open-CV module ](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/nranudeep1990/Project2/main.cpp)
+-	[Java Client module](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/nranudeep1990/Project2/FaceRecClient)
+-	[FTP Transfer module](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/nranudeep1990/Project2/Project2Server)
 
 ###  Open-CV:
 This module is implemented in C++ using the basic Open-CV functionalities. The Video cam will be initialized to capture the frames. The captured frames are converted to gray scale before being passed through face recognition module where they were classified against the Open-CV trained data. In the Face recognition part of open-cv module the Haarcascades method gives us the boxes of detected faces, the generated boxes are cropped out of the image and are stored in the desired folder with .png format. 
