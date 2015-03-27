@@ -56,7 +56,9 @@ This module was successfully interfaced with the server and was able to successf
 
 ##Microcontroller  
 Project 2 utilizes four ultrasonic ping sensors surrounding the detection area to determine if a person is standing in front of the camera. If all four ping sensors detect an object, the camera used for facial recognition takes a picture of the subject for face detection processing and MAC address association. The ping sensors are each controlled by a Teensy microcontroller which interface with the server through a client Java application.   
-	The ping sensors have a usable range of approximately 12 feet (144 inches) with the most accurate range at approximately 86 inches or less. This range is where the ping sensor tends to deliver the most consistent readings. Using this range, the ping sensors are placed at a location with an angle towards the floor where the floor will be at this maximum usable range.   
+
+	The ping sensors have a usable range of approximately 12 feet (144 inches) with the most accurate range at approximately 86 inches or less. This range is where the ping sensor tends to deliver the most consistent readings. Using this range, the ping sensors are placed at a location with an angle towards the floor where the floor will be at this maximum usable range.  
+
 	The Teensy microcontroller runs a script that continuously fires the ping sensor and outputs the range reading of whatever object is in front of the sensor to the serial connection. The Java application connects to the Teensy and receives the range data over the serial connection. When the range reading falls below the 86 inch threshold, meaning a person is standing in the detection area, the Java application sends a trigger message to the server. When all four sensors send a trigger to the server, the camera takes the picture for facial recognition and MAC address association.
 
 ##Conclusion
