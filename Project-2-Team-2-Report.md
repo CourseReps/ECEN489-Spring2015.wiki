@@ -51,3 +51,5 @@ Facial Recognition Send JSON
 	“filename”:  “deviceName_123456789”  
 }  
   
+
+In the end we were able to get this entire portion of the project function properly.  All project code for the OpenCV portion of the project can be found in our project 2 team 2 folder in Github. 
