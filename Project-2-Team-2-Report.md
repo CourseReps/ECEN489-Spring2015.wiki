@@ -71,6 +71,11 @@ This was able to be done by using the serial ports in order for java to read the
 
 Next, the code had to be developed in order to communicate with the server via an IP address and only send an alert when the distance read by the ping sensor was in the range that we choose. The range for the triggered alert is for the distance to be to less than or equal to 96 inches, which is exactly 8 feet. 
 
+## Server & Communication Handlers
+The linux Server is organized by utilizing three different clients (collectors) that connect to the micro controller, the android device, and the server itself. There is a master class that starts three different threads with each thread opening either a ServerSocket or a Socket. 
+
+##### Connection of Ping Sensor to Server
+The micro controller sends a JSON object whenever a ping signal is activated, which is handled by the communication collector
 
 
  
