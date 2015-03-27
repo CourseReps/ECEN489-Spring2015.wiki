@@ -1,6 +1,6 @@
 # Project 2
 ## Team Members
-* Yajie Zeng, yjzeng8833 - Server
+* Yajie Zeng, yjzeng8833 - Collector
 * Rong Liu, liur180855 - RF Antenna
 * Anudeep Tungala, nranudeep1990 - Facial Recognition 
 * Randy Allen Neal, gmnealusn - Micro Controller
@@ -9,7 +9,7 @@
 
 ## Critical Needs
 
-**Server**
+**Collector**
 * The goal for the server is performing MAC sniffing and send the command to facial recognition subsystem to take pictures of the person who is detected with his/her MAC address in certain area. 
 
 **RF Antenna**
@@ -31,7 +31,7 @@
 
 ###Progress
 
-**Server**
+**Collector**
 * 
 
 **RF Antenna**
