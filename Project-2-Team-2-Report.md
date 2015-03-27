@@ -63,7 +63,7 @@ The purpose of using the microcontroller for this project is to create a ping se
 The ping sensor is a device that measures how far away an object is. The way it measures distance is by measuring the time it takes, in microseconds, for the echo of the sound that the ultrasonic speaker emits to return to the microphone. The time is then converted to inches or your desired distance scale by a simple conversion. For converting to inches, according to the Parallax Ping Sensor datasheet, there are 73.746 microseconds per inch.
 
 In testing, we found that the maximum distance that the ping sensor can detect was 145in or about 12ft. However, detecting a person was not stable at that distance. After experimenting with the distances, we found that an appropriate distance to detect a person in the ping’s sensing region accurately was about 85in or about 7ft. 
-The ping’s readings can easily be read from the Arduino’s Serial Monitor, however, for this project we needed to interface the information being read by the Teensy with a Java code so the alert could be sent to the server in order to trigger the video and/or the camera. 
+The ping’s readings can easily be read from the Arduino’s Serial Monitor, however, for this project we needed to interface the information being read by the Teensy with a Java code so the alert could be sent to the server.
 
 This was able to be done by using the serial ports in order for java to read the information from the Teensy. An example of the initial code that did exactly this can be seen below. 
 
