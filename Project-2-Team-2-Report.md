@@ -35,19 +35,19 @@ Then the process is complete and we are ready to continue receiving commands fro
 Facial Recognition Receive JSON  
   
 {  
-	“command”:	 “takePicture”  
+	“command”:	 “takePicture”,  
 	“timestamp”:  123456789  
 }  
   
 Facial Recognition Send JSON    
   
 {  
-	“command”:	 “connect”  
+	“command”:	 “connect”,  
 	“deviceName”:  “deviceName”  
 }  
   
 {    
-	“command”:	 “filename”  
+	“command”:	 “filename”,  
 	“filename”:  “deviceName_123456789”  
 }  
   
