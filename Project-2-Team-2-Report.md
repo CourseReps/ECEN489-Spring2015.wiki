@@ -25,8 +25,7 @@ Next, the code had to be developed in order to communicate with the server via a
 The Linux Server is organized by utilizing three different clients (collectors) that connect to the micro controller, the android device, and the server itself. There is a master class that starts three different threads with each thread opening either a ServerSocket or a Socket. 
 
 ##### Handshaking between interfaces
-The choice for the handshaking was JSON Objects. The specific library API used was org.json.simple.
-To parse the JSON Object a function tokenizes the object into a hashmap of strings.
+JSON objects was utilized as the interface handshaking for this project. The specific library API used was org.json.simple. Lastly, to parse the JSON Object a function tokenizes the object into a hashmap of strings.
 
 ##### Connection of Ping Sensor to Server Handler to Server
 The micro controller sends a JSON object whenever a ping signal is activated, the sensor communication handler then sends a JSON object to the Server which recognizes the command and sends a JSON object to the server handler that communicates to the OpenCV to take a picture.
