@@ -26,5 +26,11 @@ The purpose of the facial recognition module is to segment the face of the perso
 The implementation of the above modules involves the following steps  
 ### Interface  
 The interface used for the communication between server and the above modules was JSON interface. [The format used for the JSON object can be found here] (https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Project2)  
+  
+For file transfer between the server and the above modules we used the FTP server.  
+  
+### FaceDetection  
+we used the Haar cascade classification method for the detection of faces in a image. [The information about this algorithm can be found here](http://docs.opencv.org/modules/objdetect/doc/cascade_classification.html)  
+  
 
 
