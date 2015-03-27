@@ -41,7 +41,7 @@ The module starts with the capturing an image and then runs the classifier over 
    
 The functionality of this module is to communicate with the server using JSON objects and run the faceDetection.exe file whenever the server sends 'takepicture' command and to upload the segmented face on the FTP server when there is only one face in the image.  
   
-The module starts with connecting to the server socket and then sends the device name to the server and the module waits for the "takepicture" command from the server. After receiving "takepicture" command, the module first clears the directory where the .exe file writes the segmented faces and then runs the FaceDetection.exe file and waits until the .exe writes the .jpg files to that specific directory.
+The module starts with connecting to the server socket and then sends the device name to the server and the module waits for the "takepicture" command from the server. After receiving "takepicture" command, the module first clears the directory where the .exe file writes the segmented faces and then runs the FaceDetection.exe file and waits until the .exe writes the .jpg files to that specific directory. Then uploads the .jpg file to the FTP server with the filename as timestamp.jpg.
 
 ## Conclusion:
 
