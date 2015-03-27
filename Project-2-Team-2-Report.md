@@ -32,21 +32,22 @@ This portion of the application was designed to implement commands and responses
 4. Capture an image of a single person and send the filename of the image to the server as confirmation and as a pointer to the image in an FTP server.   
 Then the process is complete and we are ready to continue receiving commands from the server.  The format for the JSON communications is as follows:
 
-Facial Recognition Receive JSON
-{
-“command”: “takePicture”
-“timestamp”: 123456789
-}
-Facial Recognition Send JSON
-{
-“command”: “connect”
-“deviceName”: “deviceName”
-}
-{
-“command”: “filename”
-“filename”: “deviceName_123456789”
-}
-
-
-
-
+Facial Recognition Receive JSON  
+  
+{  
+	“command”:	 “takePicture”  
+	“timestamp”:  123456789  
+}  
+  
+Facial Recognition Send JSON    
+  
+{  
+	“command”:	 “connect”  
+	“deviceName”:  “deviceName”  
+}  
+  
+{    
+	“command”:	 “filename”  
+	“filename”:  “deviceName_123456789”  
+}  
+  
