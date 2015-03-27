@@ -1,6 +1,6 @@
 # Project 2 Overview
 
-The goal of this project was to assign a MAC address to a person to a particular person, who's picture is then taken. This is accomplished using four sub-systems: A RF antenna, a linux server, a microcontroller with a distance sensor, and a facial recognition program.
+The goal of this project was to assign a MAC address to a person to a particular person, who's picture is then taken. This is accomplished using four subsystems: A RF antenna, a linux server, a microcontroller with a distance sensor, and a facial recognition program.
 
 The antenna or, more accurately, cantenna, is used to direct the range of the WIFI card to a very specific location. There are four different cantennas directed to the specific location. Each of these cantennas has a ping sensor mounted to it that is controlled by a microcontroller. The ping sensors will also be directed at the same location as the cantennas. All of the data from the four WIFI cards/cantennas and ping sensors will be sent to the server. When all of the WIFI cards are currently receiving the same MAC address and all four ping sensors indicate that a person is standing in a specific location the server will alert the facial recognition software which will turn on, locate the face of the person who's MAC address has been identified, take a picture of the person, and match that person's picture with their MAC address.
 
@@ -15,5 +15,7 @@ The microcontroller used was a Teensy 2.0++. This microcontroller was originally
 The microcontroller was then used to operate a ping sensor which uses ultrasonic burst to calculate the distance between any object that is in front of it, making it an excellent distance sensor. These sensors will be mounted on or near each cantenna and will all be directed at a specific point to determine if a person is standing in that spot. The microcontroller communicates with a java program on the linux machine using a UART connection. This program reads in the ping readings and determines if a person is within the specified area. If someone is detected within the area, a JSON object is used to notify the server that a person has been detected.
 
 The ping sensors will be placed approximately 86 inches, or a little more than 7 ft, away from the target location. Although the sensors are able to detect some objects up to 12 ft away a person is only accurately detected when they are about 7 ft away. This was determined to be the maximum distance at which a person can be accurately detected.
+
+The code for this subsystem is located under /Students/iandegroot and is contained in three programs. ping_sensor contains the sketch which runs on the Teensy, SerialTest is the java program that receives the data on the linux machine, and Project2JSONServer is a test server that receives the JSON messages from SerialTest.
 
 ## Facial Recognition
