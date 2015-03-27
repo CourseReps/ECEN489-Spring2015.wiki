@@ -20,7 +20,7 @@ The code for this subsystem is located under /Students/iandegroot and is contain
 
 ## Facial Recognition
 
-The purpose of the facial recognition module is to segment the face of the person standing at a specified location and send the segmented face to the server module. We used the following modules to implement the above functionality.  
+The purpose of the facial recognition module is to segment the face of the person standing at a specified location and to send the segmented face to the server module. We used the following modules to implement the above functionality.  
 1. OpenCV module  
 2. Java Client module  
 The implementation of the above modules involves the following steps  
@@ -30,7 +30,9 @@ The interface used for the communication between server and the above modules wa
 For file transfer between the server and the above modules we used the FTP server.  
   
 ### FaceDetection  
-we used the Haar cascade classification method for the detection of faces in a image. [The information about this algorithm can be found here](http://docs.opencv.org/modules/objdetect/doc/cascade_classification.html)  
+we used the Haar cascade classification method for the detection of faces in an image. [The information about this algorithm can be found here](http://docs.opencv.org/modules/objdetect/doc/cascade_classification.html)  
+
+The module was written in C++ using openCV libraries. The classifier has to be trained over hundred images for the detection of faces. The openCV provides the trained parameters for the classifier in the XML files which can be found at ../OpenCV2.4.9/opencv/sources/data/haarcascades/haarcascade_frontalface_alt2.xml"  
   
 
 ### Conclusion:
