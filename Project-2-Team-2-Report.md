@@ -85,4 +85,18 @@ Facial Recognition Send JSON
   
 
 In the end we were able to get this entire portion of the project function properly.  All project code for the OpenCV portion of the project can be found in our project 2 team 2 folder in Github. 
- 
+
+## RF Antenna  
+
+The goal of this portion of the project is to focus the antenna to read MAC addresses in a specific direction as opposed to reading MAC addresses from a radius around the network card.  This will be used in conjunction with antennas from other teams to create an overlap area so that we can see MAC addresses in a given area.   
+
+
+In order to make the antenna directional an antenna design called a "Cantenna," was used, which is a variation of a circular waveguide. The Cantenna is plugged into the external receiver that was purchased to be used for the NUCs from project 1.  This documentation can be found there.    
+
+
+![](http://pictures.aircrack-ng.org/tuto/cantenna/pic2.jpg)
+**The Cantenna**   
+
+
+
+Attenuators were intended to be used to focus the Cantennas into a very specific range.  Upon testing, we discovered that the antennas produced had internal radiation or included an internal antenna, which allowed them to continue radiating without the use of an external antenna.  This means that we cannot guarantee that the results are obtained from the Cantenna or the receiver that we are connected to.
