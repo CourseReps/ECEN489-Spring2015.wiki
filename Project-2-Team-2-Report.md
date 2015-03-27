@@ -5,6 +5,8 @@ This project will be build on top of Project 1 using statistics/ analytics of MA
 
 
 
-##OpenCV Face Detection
+##OpenCV Face Detection  
 
+
+![image](http://mymobilerobots.com/myblog/wp-content/uploads/2013/02/tutorial-opencv-2-4-3-face-tracking-detection-video-capture-console-using-vs-2010-c.png)
 For Team 2, the OpenCV portion of the project involved using an android device to process commands from the server, utilize the camera on the device to recognize a person’s face and then take a picture of that person.  After taking the person’s picture, the android device will send the picture back to the server for it to be processed and matched with a mac address corresponding to that person.  
