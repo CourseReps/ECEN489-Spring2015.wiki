@@ -37,7 +37,10 @@ The module was written in C++ using openCV libraries. The classifier has to be t
   
 The module starts with the capturing an image and then runs the classifier over the image to segment the faces. The segmented faces are saved in the .jpg files. The module captures the images until at least one face is detected.  
   
+### JavaClient   
+   
+  The module connects to the server socket and sends the connected 
 
-### Conclusion:
+## Conclusion:
 
 Although there were problems with the gain attenuator board and the cantenna picking up MAC address we were able to continue the project with the same basic functionality using ping sensors. Using the ping sensors to detect if a person is physically present we were able to notify the openCV program through the server to take a picture of the person's face and send it back to the server. The MAC address could not be accurately acquired using the cantennas because the internal antenna in the wifi card has too large of a range so the picture has yet to be associated with it's respective MAC address.
