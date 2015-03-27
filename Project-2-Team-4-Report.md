@@ -34,6 +34,9 @@ we used the Haar cascade classification method for the detection of faces in an 
 
 The module was written in C++ using openCV libraries. The classifier has to be trained over hundred images for the detection of faces. The openCV provides the trained parameters for the classifier in the XML files which can be found at  
 ../OpenCV2.4.9/opencv/sources/data/haarcascades/haarcascade_frontalface_alt2.xml"  
+The module starts with the capturing an image and then runs the classifier over the image to segment the faces. The segmented faces are saved in the .jpg files. The module captures the images until at least one face is detected.  
+  
+   
   
   
 
