@@ -22,16 +22,19 @@ This was able to be done by using the serial ports in order for java to read the
 Next, the code had to be developed in order to communicate with the server via an IP address and only send an alert when the distance read by the ping sensor was in the range that we choose. The range for the triggered alert is for the distance to be to less than or equal to 96 inches, which is exactly 8 feet. 
 
 ## Server & Communication Handlers
-The Linux Server is organized by utilizing three different clients (collectors) that connect to the micro controller, the android device, and the server itself. There is a master class that starts three different threads with each thread opening either a ServerSocket or a Socket. 
+The Linux Server is organized by utilizing three different clients (collectors) that connect to the micro controller, the android device, and the server itself. This program is multi-threaded, so there is a master class that starts three different threads with each thread opening a Socket. 
 
 ##### Handshaking between interfaces
 JSON objects was utilized as the interface handshaking for this project. The specific library API used was org.json.simple. Lastly, to parse the JSON Object a function tokenizes the object into a hashmap of strings.
 
 ##### Connection of Ping Sensor to Server Handler to Server
-The micro controller sends a JSON object whenever a ping signal is activated, the sensor communication handler then sends a JSON object to the Server which recognizes the command and sends a JSON object to the server handler that communicates to the OpenCV to take a picture.
+The micro controller sends a JSON object whenever a ping signal is activated. The sensor communication handler then sends a JSON object to the Server which recognizes the command and sends a JSON object to the server handler which communicates to the OpenCV to take a picture.
 
 ##### Connection of OpenCV to Server Handler to Server
 The OpenCV application sends a filename to the communication server handler through a FTP connection and the server again receives and stores the image.
+
+##### The Main Server
+The main server, apart from being the decision making control system, will store the information retrieved from the OpenCV application into a sqlite database. The database will contain the collector that handled the information, the timestamp, MAC address, filename and RSSI.
 
 
 
