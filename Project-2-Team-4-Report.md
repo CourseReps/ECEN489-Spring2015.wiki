@@ -15,17 +15,19 @@ The server collects information from all of the sensing boxes and stores that in
 
 ## Microcontroller
 
+The microcontroller used was a Teensy 2.0++ being programmed using the Arduino IDE.
+
 ### Initial Plans
 
-The microcontroller used was a Teensy 2.0++. This microcontroller was originally going to be used to dynamically modify the gain of the cantennas using a ADL5330 Evaluation Board. The gain would be modified based on inputs from the server. The server and the microcontroller were going to communicate using a UART connection. As needed the microcontroller would have the ability to increase or reduce the range of the WIFI card through the cantenna. This plan was never fully accomplished, however, and was given up on when it was realized the ADL5330 board would not accomplish our goals.
+This microcontroller was originally going to be used to dynamically modify the gain of the cantennas using a ADL5330 Evaluation Board. The gain would be modified based on inputs from the server. The server and the microcontroller were going to communicate using a UART connection. As needed the microcontroller would have the ability to increase or reduce the range of the WIFI card through the cantenna. This plan was never fully accomplished, however, and was given up on when it was realized the ADL5330 board would not accomplish our goals.
 
 ### Operation
 
-The microcontroller was then used to operate a ping sensor which uses ultrasonic burst to calculate the distance between any object that is in front of it, making it an excellent distance sensor. These sensors will be mounted  near each cantenna and will all be directed at a specific point to determine if a person is standing in that spot. The microcontroller communicates with a java program on the linux machine using a UART connection. This program reads in the ping readings and determines if a person is within the specified area. If someone is detected within the area, a JSON object is used to notify the server that a person has been detected.
+The microcontroller is now used to operate a ping distance sensor. These sensors will be mounted near each cantenna and will all be directed at a specific point to determine if a person is standing in that spot. The microcontroller communicates with a java program on the linux machine using a UART connection. If someone is detected within the specified area, a JSON object is used to notify the server that a person has been detected.
 
 ### Distance Specs
 
-The ping sensors will be placed approximately 86 inches, or a little more than 7 ft, away from the target location and will be set to detect a person standing from 70 to 86 inches away. Although the sensors are able to detect some objects up to 12 ft away a person is only accurately detected when they are about 7 ft away. This was determined to be the maximum distance at which a person can be accurately detected.
+The ping sensors will be placed approximately 86 inches, or a little more than 7 ft, away from the target location and will be set to detect a person standing from 70 to 86 inches away. Although the sensors are able to detect some objects up to 12 ft away a person is only accurately detected when they are about 7 ft away.
 
 ### Code
 
