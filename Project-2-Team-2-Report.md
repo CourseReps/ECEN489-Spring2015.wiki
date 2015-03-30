@@ -103,4 +103,7 @@ In order to make the antenna directional an antenna design called a "Cantenna," 
 
 Attenuators were intended to be used to focus the Cantennas into a very specific range.  Upon testing, we discovered that the antennas produced had internal radiation or included an internal antenna, which allowed them to continue radiating without the use of an external antenna.  This means that we cannot guarantee that the results are obtained from the Cantenna or the receiver that we are connected to.   
 
+#Conclusion
+
+This project was an excellent learning experience for all. We came across a few complications that were out of our reach with the antennas and with the limitied time we were alotted. Although technically we had the same amount of time, spring break happened to be right in the middle of our time which gave us a little less time to make sure our projects worked as expected. In the end, it helped us learn how to get together and work as hard as possible to accomplish our goals. The idea for the project was a good idea and it could have worked better, under different circumstances. Each indidvidual piece works great, the biggest problem came with the interfacing.
 
