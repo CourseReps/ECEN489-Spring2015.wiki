@@ -104,6 +104,3 @@ In order to make the antenna directional an antenna design called a "Cantenna," 
 Attenuators were intended to be used to focus the Cantennas into a very specific range.  Upon testing, we discovered that the antennas produced had internal radiation or included an internal antenna, which allowed them to continue radiating without the use of an external antenna.  This means that we cannot guarantee that the results are obtained from the Cantenna or the receiver that we are connected to.   
 
 
-#Conclusion   
-
-This project was an excellent learning experience for all. 
