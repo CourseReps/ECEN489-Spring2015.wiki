@@ -6,7 +6,7 @@ In order to associate a picture with a devices user, several actions must occur.
 
 ##RF Can-tenna 
 
-The goal for this component of the project was to build a directional antenna that would be able to pick up a MAC address when it was set up with three other RF Can-tennas to send signals to a certain area. Once the MAC address was detectedit would be sent to the server. Our goal for this project was not met. The RF Can-tenna group could not get a directional antenna to work with the antennas that were provided. The antenna did indeed pick up MAC addresses but picked up too many MAC addresses and was not directional. Therefore, we can pick up certain MAC addresses but we cannot guarantee that it is within a certain area. 
+The goal for this component of the project was to build a directional antenna that would be able to pick up a MAC address when it was set up with three other RF Can-tennas to send signals to a certain area. Once the MAC address was detected it would be sent to the server. Our goal for this project was finally met. The RF Can-tenna group could not get a directional antenna to work with the antennas that were provided. The antenna did indeed pick up MAC addresses but picked up too many MAC addresses so it is difficult to read the one MAC address that we want. Therefore, we can pick up certain MAC addresses but to check that it is in a certain area we will make sure that all the Can-tennas are pointed in a certain direction and all four Can-tennas picked up the MAC address.
 
  
 ##Server    
