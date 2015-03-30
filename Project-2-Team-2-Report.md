@@ -34,7 +34,7 @@ The micro controller sends a JSON object whenever a ping signal is activated. Th
 The OpenCV application sends a filename to the communication server handler through a FTP connection and the server again receives and stores the image.
 
 ##### The Main Server
-The main server, apart from being the decision making control system, will store the information retrieved from the OpenCV application into a sqlite database. The database will contain the collector that handled the information, the timestamp, MAC address, filename and RSSI.
+The main server, apart from being the decision making control system, will store the information retrieved from the OpenCV application into a sqlite database. The database will contain the PB that handled the information, the timestamp, MAC address, filename and RSSI.
 
 
 
