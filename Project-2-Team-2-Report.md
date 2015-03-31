@@ -19,7 +19,7 @@ This was able to be done by using the serial ports in order for java to read the
 
 ![](http://i.imgur.com/3iIOwIL.jpg)
 
-Next, the code had to be developed in order to communicate with the server via an IP address and only send an alert when the distance read by the ping sensor was in the range that we choose. The range for the triggered alert is for the distance to be to less than or equal to 96 inches, which is exactly 8 feet. 
+Next, the code had to be developed in order to communicate with the server via an IP address and only send an alert when the distance read by the ping sensor was in the range that we choose. The range for the triggered alert is for the distance to be to less than or equal to 96 inches. What the final Java code does is that it reads the ping in when the sensor detects someone in its line of vision, less than 96 inches away from it. Then, it sends a JSON object to the collector on the Nuc which communicates the Ping command to the server. The server then sends an OpenCV command out for the picture to be taken. 
 
 ## Server & Communication Handlers
 The Linux Server is organized by utilizing three different clients (collectors) that connect to the micro controller, an android device, and the main server. This is a multi-threaded program that is initiated by a master class.
