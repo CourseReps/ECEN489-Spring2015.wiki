@@ -5,7 +5,15 @@ This project will be build on top of Project 1 using statistics/ analytics of MA
 
 
 ##Microcontroller
+The purpose of using the microcontroller for this project is to create a ping sensor that will send an alert out when someone walks into the area. The microcontroller used for this project is the Teensy 2.0++ which uses the Arduino IDE and is compatible with most of Arduino’s libraries. Pictured below is the Parallax Ping Sensor being used and the Teensy2.0++.
 
+![](http://i.imgur.com/q7D7qdu.jpg)
+
+The ping sensor is a device that measures how far away an object is. The way it measures distance is by measuring the time it takes, in microseconds, for the echo of the sound that the ultrasonic speaker emits to return to the microphone. The time is then converted to inches or your desired distance scale by a simple conversion. For converting to inches, according to the Parallax Ping Sensor datasheet, there are 73.746 microseconds per inch.
+
+In testing, we found that the maximum distance that the ping sensor can detect was 145in. However, detecting a person was not stable at that distance. We found that an appropriate distance to accurately detect a person in the ping’s sensing region was about 80in. The ping’s readings can be read from the Arduino’s Serial Monitor, however, for this project we needed to interface the information being read by the Teensy with a Java program so the alert could be sent to the server. We used the Arduino’s serial ports for java to read the information from the Teensy. 
+
+After successfully being able to read the distance information in the Java program, the code was developed in order to communicate with a server via an IP address and only send an alert when the distance read by the ping sensor was in range. For the project, we set up the ping sensors in an ‘X’ shape all pointing toward a center at about 80 inches from the sensors. The range for the triggered alert is for the distance of the person walking in to be to less than or equal to 96 inches. This way, the sensors are sure to only be triggered when someone walks into the center. What the final Java code does is that it reads the ping in when the sensor detects someone in its line of vision and sends a JSON object to the collector on the Nuc which communicates the Ping command to the server. The server then sends an OpenCV command out for the picture to be taken.
 
 ## Server & Communication Handlers
 The Linux Server is organized by utilizing three different clients (collectors) that connect to the micro controller, an android device, and the main server. This is a multi-threaded program that is initiated by a master class.
