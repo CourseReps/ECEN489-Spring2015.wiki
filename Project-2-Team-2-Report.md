@@ -98,5 +98,4 @@ In order to make the antenna directional an antenna design called a "Cantenna," 
 Attenuators were intended to be used to focus the Cantennas into a very specific range.  Upon testing, we discovered that the antennas produced had internal radiation or included an internal antenna, which allowed them to continue radiating without the use of an external antenna.  This means that we cannot guarantee that the results are obtained from the Cantenna or the receiver that we are connected to.   
 
 #Conclusion
-Quick Notes, Learned:
--Communicating to Java from Arduino using Serial Ports
+This project was a complete learning experience since it dealt with having to interface software and hardware components, unlike the previous project which focused on the exchange of data and the only external component being used was the Android phones as data mules. One of the things learned along the development of this project was the ability to communicate through serial ports between the Teensy (which to some extent is the same as the Arduino) and a Java program. The ability to be able to do this opens up many doors to different ideas and projects.
