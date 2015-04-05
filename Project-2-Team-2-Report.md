@@ -41,7 +41,7 @@ The main server, apart from being the decision making control system, will store
 
 
 For Team 2, the OpenCV portion of the project involved using an android device to process commands from the server, utilize the camera on the device to recognize a person’s face and then take a picture of that person.  After taking the person’s picture, the android device will send the picture back to the server for it to be processed and matched with a mac address corresponding to that person.   
-	There are a number of steps involved with implementing this process, including creating an Android app that utilizes OpenCV to recognize faces, implementing a system that triggers that app to capture an image after recognizing a face, followed by implementing the communications process between the server and the android device.  The final steps are integrating these three main steps into a working section of the final overall project.  
+	
 ####Recognize Faces in OpenCV   
 In order to begin using OpenCV facial recognition software on the android device, you must first download the proper OpenCV Android SDK, and create a dependency in your android project that points to the SDK.  After doing that, the OpenCV website includes plenty of helpful documentation and instructions with how to implement their software.  
 
