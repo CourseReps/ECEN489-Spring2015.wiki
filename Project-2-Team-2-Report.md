@@ -1,8 +1,7 @@
 ##Introduction
 The goal of this project is to utilize directional antennas to read mac addresses within a more focused, controlled location than the network cards from project 1, and to match the captured address to a person’s face.  This can give a more accurate estimate of an area’s population, and track the number of times a single person walks through the area within a chosen time period by matching their device’s mac address to their face.  
 
-This project will build on Project 1.  Four sensing stations will be set up to focus on a central area. When a MAC is sensed in this overlapped area, a picture will be taken using a camera next to an attention-getter such as a TV. This system will try to link a person’s image to their mac address.
-
+This project builds on Project 1. Four sensing stations are set up to focus on a central area. When a MAC is sensed in this overlapped area, a picture is taken using a camera next to an attention-getter. This system links a person’s image to their mac address.
 
 ## RF Antenna  
 The RF component of the project is responsible for gathering all mac addresses within a very limited area with the use of a directional antenna. The antenna chosen is a cantenna that has its signal reduced with the use of attenuators until it matches the same distance of the ping sensor. 
@@ -23,16 +22,16 @@ In testing, we found that the maximum distance that the ping sensor can detect w
 After successfully being able to read the distance information in the Java program, the code was developed in order to communicate with a server via an IP address and only send an alert when the distance read by the ping sensor was in range. For the project, we set up the ping sensors in an ‘X’ shape all pointing toward a center at about 80 inches from the sensors. The range for the triggered alert is for the distance of the person walking in to be to less than or equal to 96 inches. This way, the sensors are sure to only be triggered when someone walks into the center. What the final Java code does is that it reads the ping in when the sensor detects someone in its line of vision and sends a JSON object to the collector on the NUC which communicates the Ping command to the server. The server then sends an OpenCV command out for the picture to be taken.
 
 ## Server & Communication Handlers
-The server side of this project is a multi-threaded server-client program that acts as a transmission medium between the micro controller, an android device, NUC and the Main Server. 
+The server side of this project is a multi-threaded server-client program that acts as a transmission medium between the Micro-controller, an Android Device, NUC and the Main Server. 
 
 ##### The NUC (Promiscuous Box)
-The PB collects MAC addresses and RSSI information and sends them to the Main Server to be stored in a database.
+The PB collects MAC addresses and RSSI and sends them to the Main Server to be stored in a database.
 
 ##### Handshaking between interfaces
 JSON objects are utilized as the interface's handshaking token for this project. The library API used is  org.json.simple and to parse the JSON Object, a user created function tokenizes the object into a hashmap of strings.
 
 ##### Communication Protocol 
-The sensor communication handler waits for a JSON object to be sent from the micro-controller through a socket. When it receives the command: Ping, it immediately sends a JSON object to the Main Server which processes the command and checks the latest MAC address entry from all 4 PBs. If there is a unique MAC address shared by all 4 PBs, the Main Server sends back a JSON object called takePicture to the server communication handler. This directs the server handler to communicate to the android device to take a picture. The OpenCV app on the device then sends a JSON object called command: fileName to the server handler which sends the command to the Main Server in order to inform it that an image is ready to be transferred by FTP. 
+The sensor communication handler waits for a JSON object to be sent from the micro-controller through a socket. When it receives the command: Ping, it immediately sends a JSON object to the Main Server which processes the command and checks the latest MAC address entry from all 4 PBs. If there is a unique MAC address shared by all 4 PBs, the Main Server sends back a JSON object called takePicture to the server communication handler. This directs the CV handler to communicate to the android device to take a picture. The OpenCV app on the device then sends a JSON object called command: fileName to the server handler which sends the command to the Main Server in order to inform it that an image is ready to be transferred by FTP. 
 
 The Main Server receives the image and stores it into a sqlite database with additional information such as the time in milliseconds when the image was taken, the associated MAC address, filename of the image, and RSSI.
 
@@ -53,4 +52,4 @@ After taking the person’s picture the android device will send the picture bac
 In the end we were able to get this entire portion of the project to function as intended.  All project code for the OpenCV portion of the project can be found in our project 2 team 2 folder in Github. 
 
 #Conclusion
-This project was a complete learning experience since it dealt with having to interface software and hardware components, unlike the previous project which focused on the exchange of data and the only external hardware component being used was the Android phone data mules. Previously, we learned how to communicate between Client and Server applications using sockets. This time we gained an understanding of another form of communication. Along the development of this project, we learned about the ability to communicate through serial ports between the Teensy (which to some extent is the same as the Arduino) and a Java program. The capability to do this along with socket communication opens up many doors to different ideas and projects.  
+This project provides valuable learning in the fields of hardware and software integration, face detection, and directional antennas. Despite temporary complications on the antenna side, the overall project deliverables open many doors to different ideas and projects
