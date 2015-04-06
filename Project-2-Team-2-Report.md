@@ -35,46 +35,15 @@ The Main Server receives the image and stores it into a sqlite database with add
 ![image](http://mymobilerobots.com/myblog/wp-content/uploads/2013/02/tutorial-opencv-2-4-3-face-tracking-detection-video-capture-console-using-vs-2010-c.png)  
 
 
-For Team 2, the OpenCV portion of the project involved using an android device to process commands from the server, utilize the camera on the device to recognize a person’s face and then take a picture of that person.  After taking the person’s picture, the android device will send the picture back to the server for it to be processed and matched with a mac address corresponding to that person.   
+For Team 2, the OpenCV portion of the project involved using an android device to process commands from the server, utilize the camera on the device to recognize a person’s face and then take a picture of that person.     
 	
-####Recognize Faces in OpenCV   
-The android application uses an OpenCV camera view provided by the OpenCV Android SDK, and looks at various features of the images captured within the camera view.  The OpenCV website includes plenty of helpful documentation and instructions with how to implement their software in a number of programming applications.  Then application then compares these features to OpenCV facial recognition raw data (in our case we used the haarcascade_frontalface_default.xml).  If the comparison between the image and the raw data library indicate that there is a person's face in the image, the camera view will show a bright green box around the person’s face indicating that it is, in fact, a human face.
-####Android/Server Communications  
+####Recognizing Faces in OpenCV   
+The android application uses an OpenCV camera view provided by the OpenCV Android SDK, and looks at various features of the images captured within the camera view.  The OpenCV website includes plenty of helpful documentation and instructions with how to implement their software in a number of programming applications.  The application then compares these features to OpenCV facial recognition raw data (in our case we used the haarcascade_frontalface_default.xml library file).  If the comparison between the image and the raw data library indicate that there is a person's face in the image, the camera view will show a bright green box around the person’s face indicating that it is, in fact, a human face.   
+ 
 
-This portion of the application was designed to implement commands and responses between the android and the server.  This process was implemented in the following order:   
+After taking the person’s picture the android device will send the picture back to the server, using the method described in the server section, for it to be processed and matched with a mac address corresponding to that person.  Then the process is complete and we are ready to continue receiving commands from the server.  
 
-**Android/Server Communications Workflow**
-
-1. Start application and connect to the server through sockets. 
-
-2. Send a command telling the server that the android is ready to receive commands along with the android device id.
-
-3. Receive a command from the server that triggers the picture of a person’s face to be captured.
-
-4. Capture an image of a single person and send the filename of the image to the server as confirmation and as a pointer to the image in an FTP server.   
-Then the process is complete and we are ready to continue receiving commands from the server.  The format for the JSON communications is as follows:
-
-Facial Recognition Receive JSON  
-  
-{  
-	“command”:	 “takePicture”,  
-	“timestamp”:  123456789  
-}  
-  
-Facial Recognition Send JSON    
-  
-{  
-	“command”:	 “connect”,  
-	“deviceName”:  “deviceName”  
-}  
-  
-{    
-	“command”:	 “filename”,  
-	“filename”:  “deviceName_123456789”  
-}  
-  
-
-In the end we were able to get this entire portion of the project function properly.  All project code for the OpenCV portion of the project can be found in our project 2 team 2 folder in Github. 
+In the end we were able to get this entire portion of the project to function as intended.  All project code for the OpenCV portion of the project can be found in our project 2 team 2 folder in Github. 
 
 ## RF Antenna  
 
