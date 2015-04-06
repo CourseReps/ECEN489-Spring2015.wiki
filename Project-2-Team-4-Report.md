@@ -42,7 +42,7 @@ The code for this subsystem is located under [/Students/iandegroot](https://gith
 
 * Teensy Sketch - ping_sensor 
 * Local Java Program - SerialTest 
-* Test Server - Project2JSONServer
+* Test Collector - Project2JSONServer
 
 ## Face Detection
 
