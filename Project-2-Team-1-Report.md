@@ -57,6 +57,8 @@ Project 2 utilizes four ultrasonic ping sensors surrounding the detection area t
 
 The ping sensors have a usable range of approximately 12 feet (144 inches) with the most accurate range at approximately 86 inches or less. This range is where the ping sensor tends to deliver the most consistent readings. Using this range, the four ping sensors are each placed at a location on the perimeter of the detection area with an angle towards the floor where the floor will be at this maximum usable range. Each sensor is located at approximately 90 degree intervals around the detection area's perimeter.
 
+
+
 The Teensy microcontroller runs a script that continuously fires the ping sensor and outputs the range reading of whatever object is in front of the sensor to its serial port. The Java application connects to the Teensy and receives the range data, in inches, over the USB serial connection. When the range reading falls below the 86 inch threshold, meaning a person is standing in the detection area, the Java application sends a trigger message embedded in a JSON object to the promiscuous box over a wireless socket connection. The promiscuous box then forwards the trigger to the main server indicating that a ping sensor has detected a person within the threshold area. When all four ping sensors send a trigger to the main server, the server sends a command to android device using the OpenCV library. The android device's camera takes a picture of the subject in the detection area for facial recognition and MAC address association.
 
 ##Conclusion
