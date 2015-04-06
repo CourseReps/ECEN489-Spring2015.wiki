@@ -6,7 +6,12 @@ In order to associate a picture with a devices user, several actions must occur.
 
 ##RF Can-tenna 
 
-The goal for this component of the project was to build a directional antenna that would be able to pick up a MAC address when it was set up with three other RF Can-tennas to send signals to a certain area. Once the MAC address was detected it would be sent to the server. Our goal for this project was finally met. The RF Can-tenna group could not get a directional antenna to work with the antennas that were provided. The antenna did indeed pick up MAC addresses but picked up too many MAC addresses so it is difficult to read the one MAC address that we want. Therefore, we can pick up certain MAC addresses but to check that it is in a certain area we will make sure that all the Can-tennas are pointed in a certain direction and all four Can-tennas picked up the MAC address.
+The goal for this component of the project was to build a directional antenna that is able to gather up MAC addresses within a certain area. The Cantenna that would have its signal reduced by adding attenuators until the signal reached a similar distance of the ping sensor.
+
+During testing, it was identified that the wireless receivers continued to radiate a signal after having the antenna removed from it. Due to this issue, a confirmation of the MAC addresses being detected directly in front of the Cantenna was not guaranteed. Another issue that was encountered was that mobile devices do not continuously send packets to be discovered. The user of the mobile device has to manually open up an application that will send information through WIFI.
+
+Due to the issues explained above, a decision was made to not use any attenuators on the Cantennas and to record the Received Signal Strength Indicator (RSSI) of the captured packets. The RSSI is used to determine the distance between the Cantenna and the mobile device. When the packets are picked up by each Cantenna the RSSI is checked on each WIFI monitor to determine if the four RSSIs are about the same. If the RSSIs recorded are of similar values then it can be inferred that the mobile device was in the center of the certain area chosen.
+
 
  
 ##Server    
