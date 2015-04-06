@@ -16,16 +16,13 @@ In testing, we found that the maximum distance that the ping sensor can detect w
 After successfully being able to read the distance information in the Java program, the code was developed in order to communicate with a server via an IP address and only send an alert when the distance read by the ping sensor was in range. For the project, we set up the ping sensors in an ‘X’ shape all pointing toward a center at about 80 inches from the sensors. The range for the triggered alert is for the distance of the person walking in to be to less than or equal to 96 inches. This way, the sensors are sure to only be triggered when someone walks into the center. What the final Java code does is that it reads the ping in when the sensor detects someone in its line of vision and sends a JSON object to the collector on the NUC which communicates the Ping command to the server. The server then sends an OpenCV command out for the picture to be taken.
 
 ## Server & Communication Handlers
-The Linux Server is organized by utilizing three different clients (collectors) that connect to the micro controller, an android device, and the main server. This is a multi-threaded program that is initiated by a master class.
+The server side of this project is a multi-threaded server-client program that acts as a transmission medium between the micro controller, an android device, NUC and the main server. 
 
 ##### Handshaking between interfaces
-JSON objects is utilized as the interface handshaking for this project. The specific library API used is  org.json.simple. Lastly, to parse the JSON Object, a function tokenizes the object into a hashmap of strings.
+JSON objects are utilized as the interface's handshaking token for this project. The library API used is  org.json.simple and to parse the JSON Object, a user created function tokenizes the object into a hashmap of strings.
 
-##### Connection of Ping Sensor to Server Handler to Server
-The micro controller sends a JSON object whenever a ping signal is activated. The sensor communication handler then sends a JSON object to the Server which recognizes the command and sends a JSON object to the server handler which communicates to the OpenCV to take a picture.
-
-##### Connection of OpenCV to Server Handler to Server
-The OpenCV application sends a filename to the communication server handler through a FTP connection and the server again receives and stores the image.
+##### Communication Process
+The sensor communication handler waits for a JSON object to be sent from the micro-controller. When it receives the PING command it immediately sends a JSON object to the Main server which reads the command and sends back a TakePicture command to the server handler. This directs the server handler to communicate to the android device to take a picture. The OpenCV app on the device then sends a JSON object called command: FileName to the communication server handler that informs the Main Server where the image is stored.
 
 ##### The Main Server
 The main server, apart from being the decision making control system, will store the information retrieved from the OpenCV application into a sqlite database. The database will contain the PB that handled the information, the timestamp, MAC address, filename and RSSI.
