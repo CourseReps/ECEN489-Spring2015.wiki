@@ -21,14 +21,14 @@ The server side of this project is a multi-threaded server-client program that a
 ##### Handshaking between interfaces
 JSON objects are utilized as the interface's handshaking token for this project. The library API used is  org.json.simple and to parse the JSON Object a user created function tokenizes the object into a hashmap of strings.
 
-##### The Main Server
-The main server, apart from being the decision making control system, will store the information retrieved from the OpenCV application into a sqlite database. The database will contain the PB that handled the information, the timestamp, MAC address, filename and RSSI.
-
 ##### The NUC (Promiscuous Box)
-The PB collects MAC addresses and RSSI information and sends them to the Main Server to be stored in the database.
+The PB collects MAC addresses and RSSI information and sends them to the Main Server to be stored in a database.
 
-##### Communication Process
-The sensor communication handler waits for a JSON object to be sent from the micro-controller. When it receives the command: Ping, it immediately sends a JSON object to the Main server which processes the command and sends back a TakePicture command to the server handler. This directs the server handler to communicate to the android device to take a picture. The OpenCV app on the device then sends a JSON object called command: FileName to the communication server handler that informs the Main Server that an image is ready to be transferred by FTP. 
+##### The Main Server
+The main server is the decision making control system. It will store the information retrieved from the OpenCV application into a sqlite database. The database will contain the PB that handled the information, the timestamp, MAC address, filename and RSSI.
+
+##### Communication Protocol Workflow
+The sensor communication handler waits for a JSON object to be sent from the micro-controller. When it receives the command: Ping, it immediately sends a JSON object to the Main server which processes the command and sends back a takePicture command to the server communication handler. This directs the server handler to communicate to the android device to take a picture. The OpenCV app on the device then sends a JSON object called command: fileName to the server handler that informs the Main Server that an image is ready to be transferred by FTP. 
 
 
 
