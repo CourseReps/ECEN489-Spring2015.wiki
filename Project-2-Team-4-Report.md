@@ -1,8 +1,8 @@
 # Project 2 Overview
 
-The goal of this project was to assign a MAC address to a particular person who's picture and MAC address are stored as a pair in a database. This is accomplished using four subsystems: A RF antenna, a linux server, a microcontroller with a distance sensor, and a facial recognition program.
+The goal of this project was to assign a MAC address to a particular person who's picture and MAC address are stored as a pair in a database. This is accomplished using four subsystems: A RF antenna, a linux server, a microcontroller with a distance sensor, and a face detection program.
 
-The antennas used to collect the MAC addresses are cantennas. The cantennas are used to direct the range of the WIFI card to a very specific location. There are four different cantennas directed to the specific location. Each of these cantennas has a ping sensor mounted to it that is controlled by a microcontroller. The ping sensors will also be directed at the same location as the cantennas. All of the data from the four WIFI cards/cantennas and ping sensors will be sent to the server. When all of the WIFI cards are currently receiving the same MAC address and all four ping sensors indicate that a person is standing in a specific location the server will alert the facial recognition software which will turn on, locate the face of the person who's MAC address has been identified, take a picture of the person, and match and store that person's picture with their MAC address.
+The antennas used to collect the MAC addresses are cantennas. The cantennas are used to direct the range of the WIFI card to a very specific location. There are four different cantennas directed to the specific location. Each of these cantennas has a ping sensor mounted to it that is controlled by a microcontroller. The ping sensors will also be directed at the same location as the cantennas. All of the data from the four WIFI cards/cantennas and ping sensors will be sent to the server. When all of the WIFI cards are currently receiving the same MAC address and all four ping sensors indicate that a person is standing in a specific location the server will alert the face detection software which will turn on, locate the face of the person who's MAC address has been identified, take a picture of the person, and match and store that person's picture with their MAC address.
 
 ## RF Antenna
 
@@ -35,24 +35,20 @@ The ping sensors will be placed approximately 86 inches, or a little more than 7
 
 The code for this subsystem is located under /Students/iandegroot and is contained in three programs. ping_sensor contains the sketch which runs on the Teensy, SerialTest is the java program that receives the data on the linux machine, and Project2JSONServer is a test server that receives the JSON messages from SerialTest.
 
-## Facial Recognition
+## Face Detection
 
-The purpose of the facial recognition module is to segment the face of the person standing at a specified location and to upload the segmented face to the FTP server. We used the following modules to implement the above functionality.  
+The purpose of the face detection module is to segment the face of the person standing at a specified location and to upload the segmented face to the FTP server. The following modules are used for the implementation of above functionality.  
 1. OpenCV module  
 2. Java Client module  
 [The program for the above modules can be found here](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/epranaykumar/Project2). The implementation of the above modules involves the following steps  
 ### Interface  
-The interface used for the communication between server and the above modules was JSON interface. [The format used for the JSON object can be found here] (https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Project2)  
-  
-For file transfer between the server and the above modules we used the FTP server.  
+JSON interface is used for the communication between server and the face detection modules. [The format used for the JSON object can be found here.] (https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Project2). And FTP server is used for the file transfer between the server and the face detection modules.  
   
 ### FaceDetection  
-we used the Haar cascade classification method for the detection of faces in an image. [The information about this algorithm can be found here](http://docs.opencv.org/modules/objdetect/doc/cascade_classification.html)  
-
-The module was written in C++ using openCV libraries. The classifier has to be trained over hundred images for the detection of faces. The openCV provides the trained parameters for the classifier in the XML files which can be found at  
+Haar cascade classification method is used for the detection of faces in an image. [The information about this algorithm can be found here](http://docs.opencv.org/modules/objdetect/doc/cascade_classification.html). This classifier is trained on over hundred images for the detection of faces. The OpenCV library provides the trained parameters for this classifier in the XML files which can be found at  
 ../OpenCV2.4.9/opencv/sources/data/haarcascades/haarcascade_frontalface_alt2.xml"  
   
-The module starts with the capturing an image and then runs the classifier over the image to segment the faces. The segmented faces are saved in the .jpg files. The module captures the images until at least one face is detected.  
+The module was written in C++ using OpenCV libraries.The module starts with the capturing an image and then runs the classifier over the image to segment the faces. The segmented faces are saved in the .jpg files. The module captures the images until at least one face is detected.  
   
 ### JavaClient   
    
