@@ -32,33 +32,20 @@ This is the main activity of this Android project. An OvenCV Camera View listene
 
 **ii) Communication with the Server**
 
- The communication between the server and OpenCV involves several JSON handshake messages back and forth in sequence. Each message has a `command` key that indicates the purpose of the message. The second key of each command conveys the information to Server/Android Client.
-Following is the set of commands that pass between the Server and the Android device.  
+ The communication between the server and OpenCV involves several JSON handshake messages back and forth in sequence. Each message has a `command` key that indicates the purpose of the message. The second key of each command conveys the information to Server/Android Client. The format of the JSON messages can be found in [Readme file](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Project2)
+
+Following describes the communication flow between the Server and the Android device.  
 
 * The Android device sends a JSON connect message to the server once it is ready to take commands.
-      `{
-      “command”: “connect”
-      “deviceName”: <deviceName>
-       }`
-
-* The Server sends a `Take Picture` command indicating the android device to start image acquisition and processing.
-      `{
-      “command”: “takePicture”
-      “timestamp”: <timestamp (in milliseconds)>
-       }`
-
+* The Server sends a `Take Picture` command indicating the android device to start image acquisition and processing.      
 * The Android device sends the file-name as reply message once it has completed the processing on the image.
-
-      `{
-      “command”: “filename”
-      “filename”: <deviceName_timestamp>
-       }`
-
 * The Android device then sends the cropped image to the Server using a FTP connection. 
 
 **iii) FTP Server/Client setup**
 
-An FTP server program was written in Java that hosts a FTP server at the specified IP/Port, and also binds a directory of the local drive to be shared with its users. Similarly, an FTP client was written in java that connects and transfers the generated cropped images (faces) to the local drive of the Server. This client is written as a separate AsyncTask and integrated with the Facial detection Activity. 
+An FTP server program was written in Java that hosts a FTP server at the specified IP/Port, and also binds a directory of the local drive to be shared with its users. Similarly, an FTP client was written in java that connects and transfers the generated cropped images (faces) to the local drive of the Server. 
+
+Both FTP client and the communication mechanisms were implemented as a separate AsyncTask and integrated with the Facial detection Activity. The program for this module can be found [here](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Project2/Team1/FaceDetection/app/src/main/java/com/nagaraj/facedetection/DetectActivity.java) 
 
 ##Microcontroller  
 Project 2 utilizes four ultrasonic ping sensors surrounding the detection area to determine if a person is standing in front of the camera. If all four ping sensors detect an object, the camera used for facial recognition takes a picture of the subject for face detection processing and MAC address association. The ping sensors are each controlled by a Teensy microcontroller which interface with the server through a client Java application.   
