@@ -19,44 +19,53 @@ The Promiscuous Box part of the server subsystem handles the MAC address collect
 
 The JSON Server is a multi threaded server that process all of the JSONobject commands sent to it from the other subsystems, and makes decisions based on these commands. It requires each thread opened to provide a device name for the client on the other side. This allows the logic and organization required by the server.  It waits for a command from the ping sensor, at which point it checks the latest PB MAC addresses to see if there is a unique MAC address detected on all four PBs. If so, it sends a command to the Facial Recognition Software to capture an image. If there is not a unique MAC address detected, it sends a command to the PBs to adjust their antenna gain. Once the picture is taken, If a successful response is obtained from the Facial Recognition Software, the image and MAC address are then associated.  
 
-##Facial Recognition 
+## Facial Recognition
 
-This module was designed to take pictures on the android phone based on the command from the server and do image processing. This module also sends the cropped face back to the server using FTP. The process of developing the app involved the following steps.
+This module is designed on Android platform. The main functionality of this module is to take pictures in the background and process them to detect faces and also send the cropped face images to Server using FTP.  The process of developing this module involved the following steps.
 
-###Face Detection Activity
-An activity was created that has the OpenCV Camera View listener implemented with it. This activity has the following overridden methods that help in capturing and processing the faces.
-* `onCameraViewStarted()` method is automatically called when the camera is started. This method could be used to initialize the OpenCV dependencies.
-* `onCameraFrame()` method is called whenever a new frame is generated. This method was used to do image processing on the newly created frame and detect faces. The face detection was done using the Haar-cascade classifier.
- 
-###Communication with the Server
- The communication between the server and OpenCV involves the following handshake messages in sequence.
+1.	Creating Face Detection activity
+2.	Incorporating handshaking mechanisms/ communication with the server
+3.	FTP Server/Client setup
 
-* The Android device sends a JSON connect message to the server once it is ready to take commands from the Server.
+### Face Detection Activity
 
-     `{
-     “command”: “connect”
-     “deviceName”: “deviceName”
-     }`
+This is the main activity of this Android project. This activity was created with an OvenCV Camera View listener implemented on it, so that it handles OpenCV commands. This activity has two important overridden methods that can be used to implement image processing. 
 
-* The Server sends a `Take Picture` command to the android device to start its processing
+* `onCameraViewStarted()` method is automatically called when the camera is started. This method is utilized to initialize the OpenCV dependencies.
+* `onCameraFrame()` method is called whenever a new frame is generated. This method is used to call the image processing method on the newly created frame and detect faces. The face detection was done using the Haar-Cascade classifier.
 
-     `{
-     “command”: “takePicture”
-     “timestamp”: 123456789
-      }`
+### Communication with the Server
+
+ The communication between the server and OpenCV involves several JSON handshake messages back and forth in sequence. Each message has a `command` key that indicates the purpose of the message. The second key of each command conveys the information to Server/Android Client.
+Following is the set of commands that pass between the Server and the Android device.  
+
+* The Android device sends a JSON connect message to the server once it is ready to take commands.
+      `{
+      “command”: “connect”
+      “deviceName”: “deviceName”
+       }`
+
+* The Server sends a `Take Picture` command indicating the android device to start image acquisition and processing.
+      `{
+      “command”: “takePicture”
+      “timestamp”: 123456789
+       }`
+
 * The Android device sends a reply message once it has completed the processing on the image.
 
-     `{
-     “command”: “filename”
-     “filename”: “deviceName_123456789”
-     }`
+      `{
+      “command”: “filename”
+      “filename”: “deviceName_123456789”
+       }`
 
-* The Android device then sends the image to the Server using a FTP connection. 
+* The Android device then sends the cropped image to the Server using a FTP connection. 
 
-###FTP Transfer
-An FTP client was written in java that connects and transfers the generated cropped images (faces) to the local drive of the Server. This client was written as a separate AsynTask and integrated with the Facial detection Activity. 
+### FTP Server/Client
 
-This module was successfully interfaced with the server and was able to successfully communicate with the server and transfer the generated face images to server over FTP. 
+An FTP server program was written in Java that hosts a FTP server at the specified IP and port, and also binds a directory of the local drive to be shared with its users. This program also creates credential for the users who connect to it. 
+Similarly, an FTP client was written in java that connects and transfers the generated cropped images (faces) to the local drive of the Server. This client was written as a separate AsyncTask and integrated with the Facial detection Activity. 
+
+This module was successfully interfaced with the server and is able to successfully communicate with the server and transfer the generated face images to server over FTP.
 
 ##Microcontroller  
 Project 2 utilizes four ultrasonic ping sensors surrounding the detection area to determine if a person is standing in front of the camera. If all four ping sensors detect an object, the camera used for facial recognition takes a picture of the subject for face detection processing and MAC address association. The ping sensors are each controlled by a Teensy microcontroller which interface with the server through a client Java application.   
