@@ -23,18 +23,18 @@ The JSON Server is a multi threaded server that process all of the JSONobject co
 
 This module is designed on Android platform. The main functionality of this module is to take pictures in the background and process them to detect faces and also send the cropped face images to Server using FTP.  The process of developing this module involved the following steps.
 
-1.	Creating Face Detection activity
-2.	Incorporating handshaking mechanisms/ communication with the server
-3.	FTP Server/Client setup
+I.	Creating Face Detection activity
+II.	Incorporating handshaking mechanisms/ communication with the server
+III.	FTP Server/Client setup
 
-### Face Detection Activity
+### I. Face Detection Activity
 
 This is the main activity of this Android project. This activity was created with an OvenCV Camera View listener implemented on it, so that it handles OpenCV commands. This activity has two important overridden methods that can be used to implement image processing. 
 
 * `onCameraViewStarted()` method is automatically called when the camera is started. This method is utilized to initialize the OpenCV dependencies.
 * `onCameraFrame()` method is called whenever a new frame is generated. This method is used to call the image processing method on the newly created frame and detect faces. The face detection was done using the Haar-Cascade classifier.
 
-### Communication with the Server
+### II. Communication with the Server
 
  The communication between the server and OpenCV involves several JSON handshake messages back and forth in sequence. Each message has a `command` key that indicates the purpose of the message. The second key of each command conveys the information to Server/Android Client.
 Following is the set of commands that pass between the Server and the Android device.  
@@ -42,27 +42,28 @@ Following is the set of commands that pass between the Server and the Android de
 * The Android device sends a JSON connect message to the server once it is ready to take commands.
       `{
       “command”: “connect”
-      “deviceName”: “deviceName”
+      “deviceName”: <deviceName>
        }`
 
 * The Server sends a `Take Picture` command indicating the android device to start image acquisition and processing.
       `{
       “command”: “takePicture”
-      “timestamp”: 123456789
+      “timestamp”: <time-stamp in milliseconds>
        }`
 
 * The Android device sends a reply message once it has completed the processing on the image.
 
       `{
       “command”: “filename”
-      “filename”: “deviceName_123456789”
+      “filename”: <deviceName_timestamp>
        }`
 
 * The Android device then sends the cropped image to the Server using a FTP connection. 
 
-### FTP Server/Client
+### III. FTP Server/Client
 
 An FTP server program was written in Java that hosts a FTP server at the specified IP and port, and also binds a directory of the local drive to be shared with its users. This program also creates credential for the users who connect to it. 
+
 Similarly, an FTP client was written in java that connects and transfers the generated cropped images (faces) to the local drive of the Server. This client was written as a separate AsyncTask and integrated with the Facial detection Activity. 
 
 This module was successfully interfaced with the server and is able to successfully communicate with the server and transfer the generated face images to server over FTP.
