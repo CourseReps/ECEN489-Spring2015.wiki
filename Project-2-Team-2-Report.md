@@ -18,11 +18,11 @@ After successfully being able to read the distance information in the Java progr
 ## Server & Communication Handlers
 The server side of this project is a multi-threaded server-client program that acts as a transmission medium between the micro controller, an android device, NUC and the Main Server. 
 
-##### Handshaking between interfaces
-JSON objects are utilized as the interface's handshaking token for this project. The library API used is  org.json.simple and to parse the JSON Object, a user created function tokenizes the object into a hashmap of strings.
-
 ##### The NUC (Promiscuous Box)
 The PB collects MAC addresses and RSSI information and sends them to the Main Server to be stored in a database.
+
+##### Handshaking between interfaces
+JSON objects are utilized as the interface's handshaking token for this project. The library API used is  org.json.simple and to parse the JSON Object, a user created function tokenizes the object into a hashmap of strings.
 
 ##### Communication Protocol 
 The sensor communication handler waits for a JSON object to be sent from the micro-controller through a socket. When it receives the command: Ping, it immediately sends a JSON object to the Main Server which processes the command and checks the latest MAC address entry from all 4 PBs. If there is a unique MAC address shared by all 4 PBs, the Main Server sends back a JSON object called takePicture to the server communication handler. This directs the server handler to communicate to the android device to take a picture. The OpenCV app on the device then sends a JSON object called command: fileName to the server handler which sends the command to the Main Server in order to inform it that an image is ready to be transferred by FTP. 
