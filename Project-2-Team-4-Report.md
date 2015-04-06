@@ -24,7 +24,7 @@ The microcontroller used is a Teensy 2.0++ being programmed using the Arduino ID
 
 ### Initial Plans
 
-This microcontroller was originally going to be used to dynamically modify the gain of the cantennas using a ADL5330 Evaluation Board. The gain would be modified based on inputs from the server. The server and the microcontroller were going to communicate using a UART connection. As needed the microcontroller would have the ability to increase or reduce the range of the WIFI card through the cantenna. This plan was never fully accomplished, however, and was given up on when it was realized the ADL5330 board would not accomplish our goals.
+This microcontroller was originally going to be used to dynamically modify the gain of the cantennas using a ADL5330 Evaluation Board. The server and the microcontroller were going to communicate using a UART connection and as needed the microcontroller would have the ability to increase or reduce the range of the WIFI card through the cantenna. This plan was never fully accomplished, however, and was given up on when it was realized the ADL5330 board would not accomplish our goals.
 
 ### Operation
 
@@ -34,7 +34,7 @@ The microcontroller is now used to operate a ping distance sensor. These sensors
 
 ### Distance Specs
 
-The ping sensors will be placed approximately 86 inches, or a little more than 7 ft, away from the target location and will be set to detect a person standing in the range of 70 to 86 inches away. Although the sensors are able to detect some objects up to 12 ft away a person is only accurately detected when they are about 7 ft away.
+The ping sensors will be placed approximately 86 inches, or a little more than 7 ft, away from the target location and will be set to detect a person standing in the range of 70 to 86 inches away because this was found to be the largest distance that still had accurate readings.
 
 ### Code
 
@@ -63,4 +63,4 @@ The module starts with connecting to the server socket and then sends the device
 
 ## Conclusion:
 
-Although there were problems with the gain attenuator board and the cantenna picking up MAC address we were able to continue the project with the same basic functionality using ping sensors. Using the ping sensors to detect if a person is physically present we were able to notify the openCV program through the server to take a picture of the person's face and send it back to the server. The MAC address could not be accurately acquired using the cantennas because the internal antenna in the wifi card has too large of a range so the picture has yet to be associated with it's respective MAC address.
+Although there were problems with the gain attenuator board and the cantenna picking up MAC address we were able to continue the project with the same basic functionality using ping sensors. When the ping sensors detected that a person was present the openCV program was notified through the server to take a picture of the person's face and send it back to the server. The MAC address could not be accurately acquired using the cantennas because the internal antenna in the wifi card has too large of a range so the picture is associated with every MAC address gathered with the same time signature.
