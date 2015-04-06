@@ -16,25 +16,18 @@ In testing, we found that the maximum distance that the ping sensor can detect w
 After successfully being able to read the distance information in the Java program, the code was developed in order to communicate with a server via an IP address and only send an alert when the distance read by the ping sensor was in range. For the project, we set up the ping sensors in an ‘X’ shape all pointing toward a center at about 80 inches from the sensors. The range for the triggered alert is for the distance of the person walking in to be to less than or equal to 96 inches. This way, the sensors are sure to only be triggered when someone walks into the center. What the final Java code does is that it reads the ping in when the sensor detects someone in its line of vision and sends a JSON object to the collector on the NUC which communicates the Ping command to the server. The server then sends an OpenCV command out for the picture to be taken.
 
 ## Server & Communication Handlers
-The server side of this project is a multi-threaded server-client program that acts as a transmission medium between the micro controller, an android device, NUC and the main server. 
+The server side of this project is a multi-threaded server-client program that acts as a transmission medium between the micro controller, an android device, NUC and the Main Server. 
 
 ##### Handshaking between interfaces
-JSON objects are utilized as the interface's handshaking token for this project. The library API used is  org.json.simple and to parse the JSON Object a user created function tokenizes the object into a hashmap of strings.
+JSON objects are utilized as the interface's handshaking token for this project. The library API used is  org.json.simple and to parse the JSON Object, a user created function tokenizes the object into a hashmap of strings.
 
 ##### The NUC (Promiscuous Box)
 The PB collects MAC addresses and RSSI information and sends them to the Main Server to be stored in a database.
 
-##### The Main Server
-The main server is the decision making control system. It will store the information retrieved from the OpenCV application into a sqlite database. The database will contain the PB that handled the information, the timestamp, MAC address, filename and RSSI.
+##### Communication Protocol 
+The sensor communication handler waits for a JSON object to be sent from the micro-controller through a socket. When it receives the command: Ping, it immediately sends a JSON object to the Main Server which processes the command and checks the latest MAC address entry from all 4 PBs. If there is a unique MAC address shared by all 4 PBs, the Main Server sends back a JSON object called takePicture to the server communication handler. This directs the server handler to communicate to the android device to take a picture. The OpenCV app on the device then sends a JSON object called command: fileName to the server handler which sends the command to the Main Server in order to inform it that an image is ready to be transferred by FTP. 
 
-##### Communication Protocol Workflow
-The sensor communication handler waits for a JSON object to be sent from the micro-controller. When it receives the command: Ping, it immediately sends a JSON object to the Main server which processes the command and sends back a takePicture command to the server communication handler. This directs the server handler to communicate to the android device to take a picture. The OpenCV app on the device then sends a JSON object called command: fileName to the server handler that informs the Main Server that an image is ready to be transferred by FTP. 
-
-
-
-
-
-
+The Main Server receives the image and stores into a sqlite database that contains a timestamp when the image was taken, the associated MAC address, filename of the image, RSSI.
 
 ##OpenCV Face Detection - Android Device
 
