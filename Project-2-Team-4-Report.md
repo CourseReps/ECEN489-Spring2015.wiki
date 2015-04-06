@@ -38,7 +38,11 @@ The ping sensors will be placed approximately 86 inches, or a little more than 7
 
 ### Code
 
-The code for this subsystem is located under /Students/iandegroot and is contained in three programs. ping_sensor contains the sketch which runs on the Teensy, SerialTest is the java program that receives the data on the linux machine, and Project2JSONServer is a test server that receives the JSON messages from SerialTest.
+The code for this subsystem is located under [/Students/iandegroot](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/iandegroot) and is contained in three programs:
+
+* Teensy Sketch - ping_sensor 
+* Local Java Program - SerialTest 
+* Test Server - Project2JSONServer
 
 ## Face Detection
 
