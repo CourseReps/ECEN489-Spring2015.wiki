@@ -19,9 +19,12 @@ The goal for the RF antenna team is to build a directional antenna using cantenn
 
 ## Collector
 This module works as the "transmission" for the big server and the other modules. 
-* With Facial recognition module, after connecting to it, collector will send a command to openCV to take the picture when it is told by the server. When Facial Recognition part done with its task, it will send back to the collector a picture, named as a specific format, and as well as the time stamp. After receiving all of these, the collector will send these as a Json object to the server and waiting it to give the command back to the facial recognition module. 
+* With Facial recognition module, after connecting to it, collector will send a command to openCV to take the picture when it is told by the server. When Facial Recognition part done with its task, it will send back to the collector a picture, named as a specific format, and as well as the time stamp. After receiving all of these, the collector will send these as a Json object to the server and waiting it to give the command back to the facial recognition module. ## Server-Collector
+This is a multi-threaded server-client program that controls the micro controller, an android device, NUC and the Main Server for further reaction. 
+* With Facial recognition module, after connecting to it, collector will send a command "TakePicture" to openCV when it is told by the server. When Facial Recognition part done with its task, it will send back to the collector a picture, named as a specific format, and as well as the time stamp. After receiving all of these, the collector will send these as a Json object to the server and waiting it to give the command back to the facial recognition module. 
 * With Micro Controller module. The collector receives the commands from The sensor, for our group, there are two sensors we are using in the project. One is ping sensor and the other is pressure plate. The commands will be sent to the collector in Json object and the collector will send them to the server directly. 
 * With RF Can-tenna module.
+
 
 
 ## Facial Recognition
