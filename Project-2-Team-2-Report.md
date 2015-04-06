@@ -85,17 +85,11 @@ In the end we were able to get this entire portion of the project function prope
 
 ## RF Antenna  
 
-The goal of this portion of the project is to focus the antenna to read MAC addresses in a specific direction as opposed to reading MAC addresses from a radius around the network card.  This will be used in conjunction with antennas from other teams to create an overlap area so that we can see MAC addresses in a given area.   
+The RF component of the project was responsible for gathering all mac addresses within a very limited area with the use of a directional antenna. The antenna chosen was a cantenna that would have its signal reduced with the use of attenuators until it matched the same distance of the ping sensor. 
 
+It was found during testing that the wireless receivers purchased and used during the first project continued to radiate a signal after having its antenna removed. Confirmation that the mac addresses being picked up by the software was no longer guaranteed to be from directly in front of the cantenna. Issues arose during testing as well when it was discovered that mobile devices were not guaranteed to be continuously sending packets that can be easily discovered. An internet based app needed to be accessed to send packet information with reliable results. This reduced the chances of finding a device despite being within a given region. 
 
-In order to make the antenna directional an antenna design called a "Cantenna," was used, which is a variation of a circular waveguide. The Cantenna is plugged into the external receiver that was purchased to be used for the NUCs from project 1.  This documentation can be found there.    
-
-
-![](http://pictures.aircrack-ng.org/tuto/cantenna/pic2.jpg)
-**The Cantenna**   
-
-
-Attenuators were intended to be used to focus the Cantennas into a very specific range.  Upon testing, we discovered that the antennas produced had internal radiation or included an internal antenna, which allowed them to continue radiating without the use of an external antenna.  This means that we cannot guarantee that the results are obtained from the Cantenna or the receiver that we are connected to.   
+The decision was made to not put any attenuators on the cantennas and to record the base RSSI values measured in the software when a packet was sent. The relation between RSSI strength and given distance was used to determine a range of RSSI values to find a device within a given area.
 
 #Conclusion
 This project was a complete learning experience since it dealt with having to interface software and hardware components, unlike the previous project which focused on the exchange of data and the only external hardware component being used was the Android phone data mules. Previously, we learned how to communicate between Client and Server applications using sockets. This time we gained an understanding of another form of communication. Along the development of this project, we learned about the ability to communicate through serial ports between the Teensy (which to some extent is the same as the Arduino) and a Java program. The capability to do this along with socket communication opens up many doors to different ideas and projects.  
