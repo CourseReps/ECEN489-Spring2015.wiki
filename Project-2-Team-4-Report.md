@@ -5,7 +5,10 @@ The goal of this project was to assign a MAC address to a particular person who'
 The antennas used to collect the MAC addresses are cantennas. The cantennas are used to direct the range of the WIFI card to a very specific location. There are four different cantennas directed to the specific location. Each of these cantennas has a ping sensor mounted to it that is controlled by a microcontroller. The ping sensors will also be directed at the same location as the cantennas. All of the data from the four WIFI cards/cantennas and ping sensors will be sent to the server. When all of the WIFI cards are currently receiving the same MAC address and all four ping sensors indicate that a person is standing in a specific location the server will alert the face detection software which will turn on, locate the face of the person who's MAC address has been identified, take a picture of the person, and match and store that person's picture with their MAC address.
 
 ## RF Antenna
+A directional antenna (Cantenna) is chosen in order to capture the MAC addresses that are only in the area of interest. "TP-LINK TL-WN722N" wifi card requires very little signal strength to receive packets correctly; therefore, attenuators or power dividers must be used to limit the gain of the antenna, so that the footprint of the cantenna does not cover too much area in the radial direction of the cantenna.
 
+When performing the experiment to determine the attenuation required to build the power divider, it was found that the "TP-LINK TL-WN722N" wifi card has very poor isolation to stop RF signal from "leaking" into the chipset. It means that even without any antenna attached to the wifi card, it
+  
 ## Sensing Box/Server
 The sensing box communicates with all of the subsystems and serves as a messenger between the sensors (antenna, ping sensor/microcontroller) and the server.
 
