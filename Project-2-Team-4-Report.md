@@ -48,13 +48,13 @@ JSON interface is used for the communication between server and the face detecti
 Haar cascade classification method is used for the detection of faces in an image. [The information about this algorithm can be found here](http://docs.opencv.org/modules/objdetect/doc/cascade_classification.html). This classifier is trained on over hundred images for the detection of faces. The OpenCV library provides the trained parameters for this classifier in the XML files which can be found at  
 ../OpenCV2.4.9/opencv/sources/data/haarcascades/haarcascade_frontalface_alt2.xml"  
   
-The module was written in C++ using OpenCV libraries.The module starts with the capturing an image and then runs the classifier over the image to segment the faces. The segmented faces are saved in the .jpg files. The module captures the images until at least one face is detected.  
+The OpenCV module was written in C++ using OpenCV libraries. The module starts with capturing of an image and then runs the classifier over the image to segment the faces. The module captures the images until at least one face is detected. The segmented faces are saved in .jpg format.  
   
 ### JavaClient   
    
 The functionality of this module is to communicate with the server using JSON objects and run the faceDetection.exe file whenever the server sends 'takepicture' command and to upload the segmented face on the FTP server when there is only one face in the image.  
   
-The module starts with connecting to the server socket and then sends the device name to the server and the module waits for the "takepicture" command from the server. After receiving "takepicture" command, the module first clears the directory where the .exe file writes the segmented faces and then runs the FaceDetection.exe file and waits until the .exe writes the .jpg files to that specific directory. Then uploads the .jpg file to the FTP server with the filename as timestamp.jpg.
+The module starts with connecting to the server socket and then sends the device name to the server and the module waits for the "takepicture" command from the server. After receiving "takepicture" command, the module first clears the directory where the faceDetection.exe file writes the segmented faces and then runs the FaceDetection.exe file and waits until the faceDetection.exe file writes the .jpg files to that specific directory.It then uploads the .jpg file to the FTP server with the filename as timestamp.jpg.
 
 ## Conclusion:
 
