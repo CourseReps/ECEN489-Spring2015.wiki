@@ -13,7 +13,7 @@ As far as wireless sniffing is concerned, the sensing boxes detect source mac ad
 
 The server collects information from all of the sensing boxes and stores that information in a database.  Additionally, when a mac address is detected on all four sensing boxes and the ping sensors have been activated, a request is made to the facial recognition subsystem.  If an image is returned, that filename is stored in the database. 
 
-## Microcontroller
+## Microcontroller/Distance Sensor
 
 The microcontroller used is a Teensy 2.0++ being programmed using the Arduino IDE.
 
