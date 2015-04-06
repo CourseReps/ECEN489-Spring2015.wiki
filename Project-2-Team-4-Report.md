@@ -25,6 +25,8 @@ This microcontroller was originally going to be used to dynamically modify the g
 
 The microcontroller is now used to operate a ping distance sensor. These sensors will be mounted near each cantenna and will all be directed at a specific point to determine if a person is standing in that spot. The microcontroller communicates with a java program on a local machine using a UART connection. If someone is detected within the specified area, a 'Ping' JSON object is sent from the local machine to a collector box, which in turn alerts the server that a person has been detected.
 
+![Fig. 1. Distance Sensor Data Flow](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/iandegroot/project2_distance_sensor_flow.jpg)
+
 ### Distance Specs
 
 The ping sensors will be placed approximately 86 inches, or a little more than 7 ft, away from the target location and will be set to detect a person standing in the range of 70 to 86 inches away. Although the sensors are able to detect some objects up to 12 ft away a person is only accurately detected when they are about 7 ft away.
