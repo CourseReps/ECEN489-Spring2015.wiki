@@ -51,4 +51,4 @@ After taking the person’s picture the android device will send the picture bac
 In the end we were able to get this entire portion of the project to function as intended.  All project code for the OpenCV portion of the project can be found in our project 2 team 2 folder in Github. 
 
 #Conclusion
-This project provides valuable learning in the fields of hardware and software integration, face detection, and directional antennas. Despite temporary complications on the antenna side, the overall project deliverables open many doors to different ideas and projects
+This project provides valuable learning in the fields of hardware and software integration, face detection, and directional antennas. Despite temporary complications on the antenna side, the overall project deliverables open many doors to different ideas and projects.
