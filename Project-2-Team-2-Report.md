@@ -27,7 +27,7 @@ The PB collects MAC addresses and RSSI information and sends them to the Main Se
 ##### Communication Protocol 
 The sensor communication handler waits for a JSON object to be sent from the micro-controller through a socket. When it receives the command: Ping, it immediately sends a JSON object to the Main Server which processes the command and checks the latest MAC address entry from all 4 PBs. If there is a unique MAC address shared by all 4 PBs, the Main Server sends back a JSON object called takePicture to the server communication handler. This directs the server handler to communicate to the android device to take a picture. The OpenCV app on the device then sends a JSON object called command: fileName to the server handler which sends the command to the Main Server in order to inform it that an image is ready to be transferred by FTP. 
 
-The Main Server receives the image and stores into a sqlite database that contains a timestamp when the image was taken, the associated MAC address, filename of the image, RSSI.
+The Main Server receives the image and stores it into a sqlite database with additional information such as the time in milliseconds when the image was taken, the associated MAC address, filename of the image, and RSSI.
 
 ##OpenCV Face Detection - Android Device
 
