@@ -31,22 +31,20 @@ The PB collects MAC addresses and RSSI and sends them to the Main Server to be s
 JSON objects are utilized as the interface's handshaking token for this project. The library API used is  org.json.simple and to parse the JSON Object, a user created function tokenizes the object into a hashmap of strings.
 
 ##### Communication Protocol 
-The sensor communication handler waits for a JSON object to be sent from the micro-controller through a socket. When it receives the command: Ping, it immediately sends a JSON object to the Main Server which processes the command and checks the latest MAC address entry from all 4 PBs. If there is a unique MAC address shared by all 4 PBs, the Main Server sends back a JSON object called takePicture to the server communication handler. This directs the CV handler to communicate to the android device to take a picture. The OpenCV app on the device then sends a JSON object called command: fileName to the server handler which sends the command to the Main Server in order to inform it that an image is ready to be transferred by FTP. 
+The sensor communication handler waits for a JSON object to be sent from the micro-controller through a socket. When it receives the command: Ping, it immediately sends a JSON object to the Main Server which processes the command and checks the latest MAC address entry from all 4 PBs. If there is a unique MAC address shared by all 4 PBs, the Main Server sends back a JSON object called takePicture to the server communication handler. This directs the CV handler to communicate to the android device to take a picture. The OpenCV app on the device then sends a JSON object called command: fileName to the server handler which sends the command to the Main Server in order to inform it that the image taken is going to be transferred through a FTP connection. 
 
-The Main Server receives the image and stores it into a sqlite database with additional information such as the time in milliseconds when the image was taken, the associated MAC address, filename of the image, and RSSI.
+The Main Server receives the image from the FTP socket and stores it into a sqlite database with additional information such as the time in milliseconds when the image was taken, the associated MAC address, filename of the image, and RSSI.
 
 ##OpenCV Face Detection - Android Device
 
-
 ![image](http://mymobilerobots.com/myblog/wp-content/uploads/2013/02/tutorial-opencv-2-4-3-face-tracking-detection-video-capture-console-using-vs-2010-c.png)  
-
 
 For Team 2, the OpenCV portion of the project involved using an android device to process commands from the server, utilize the camera on the device to recognize a person’s face and then take a picture of that person.     
 	
 ####Recognizing Faces in OpenCV   
 The android application uses an OpenCV camera view provided by the OpenCV Android SDK, and looks at various features of the images captured within the camera view.  The OpenCV website includes plenty of helpful documentation and instructions with how to implement their software in a number of programming applications.  The application then compares these features to OpenCV facial recognition raw data (in our case we used the haarcascade_frontalface_default.xml library file).  If the comparison between the image and the raw data library indicate that there is a person's face in the image, the camera view will show a bright green box around the person’s face indicating that it is, in fact, a human face.   
- 
 
+ 
 After taking the person’s picture the android device will send the picture back to the server, using the method described in the server section, for it to be processed and matched with a mac address corresponding to that person.  Then the process is complete and we are ready to continue receiving commands from the server.  
 
 In the end we were able to get this entire portion of the project to function as intended.  All project code for the OpenCV portion of the project can be found in our project 2 team 2 folder in Github. 
