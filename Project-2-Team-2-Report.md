@@ -3,6 +3,12 @@ The goal of this project is to utilize directional antennas to read mac addresse
 
 This project will be build on top of Project 1 using statistics/ analytics of MACs. Four sensing stations will be set up to focus on a central area. When a MAC address is sensed in this overlapped area, a picture will be taken using a camera next to an attention-getter, namely a TV. This system will try to link a person to the mac address and possibly the image.
 
+## RF Antenna  
+The RF component of the project was responsible for gathering all mac addresses within a very limited area with the use of a directional antenna. The antenna chosen was a cantenna that would have its signal reduced with the use of attenuators until it matched the same distance of the ping sensor. 
+
+It was found during testing that the wireless receivers purchased and used during the first project continued to radiate a signal after having its antenna removed. Confirmation that the mac addresses being picked up by the software was no longer guaranteed to be from directly in front of the cantenna. Issues arose during testing as well when it was discovered that mobile devices were not guaranteed to be continuously sending packets that can be easily discovered. An internet based app needed to be accessed to send packet information with reliable results. This reduced the chances of finding a device despite being within a given region. 
+
+The decision was made to not put any attenuators on the cantennas and to record the base RSSI values measured in the software when a packet was sent. The relation between RSSI strength and given distance was used to determine a range of RSSI values to find a device within a given area.
 
 ##Microcontroller
 The purpose of using the microcontroller for this project is to create a ping sensor that will send an alert out when someone walks into the area. The microcontroller used for this project is the Teensy 2.0++ which uses the Arduino IDE and is compatible with most of Arduino’s libraries. Pictured below is the Parallax Ping Sensor being used and the Teensy2.0++.
@@ -44,14 +50,6 @@ The android application uses an OpenCV camera view provided by the OpenCV Androi
 After taking the person’s picture the android device will send the picture back to the server, using the method described in the server section, for it to be processed and matched with a mac address corresponding to that person.  Then the process is complete and we are ready to continue receiving commands from the server.  
 
 In the end we were able to get this entire portion of the project to function as intended.  All project code for the OpenCV portion of the project can be found in our project 2 team 2 folder in Github. 
-
-## RF Antenna  
-
-The RF component of the project was responsible for gathering all mac addresses within a very limited area with the use of a directional antenna. The antenna chosen was a cantenna that would have its signal reduced with the use of attenuators until it matched the same distance of the ping sensor. 
-
-It was found during testing that the wireless receivers purchased and used during the first project continued to radiate a signal after having its antenna removed. Confirmation that the mac addresses being picked up by the software was no longer guaranteed to be from directly in front of the cantenna. Issues arose during testing as well when it was discovered that mobile devices were not guaranteed to be continuously sending packets that can be easily discovered. An internet based app needed to be accessed to send packet information with reliable results. This reduced the chances of finding a device despite being within a given region. 
-
-The decision was made to not put any attenuators on the cantennas and to record the base RSSI values measured in the software when a packet was sent. The relation between RSSI strength and given distance was used to determine a range of RSSI values to find a device within a given area.
 
 #Conclusion
 This project was a complete learning experience since it dealt with having to interface software and hardware components, unlike the previous project which focused on the exchange of data and the only external hardware component being used was the Android phone data mules. Previously, we learned how to communicate between Client and Server applications using sockets. This time we gained an understanding of another form of communication. Along the development of this project, we learned about the ability to communicate through serial ports between the Teensy (which to some extent is the same as the Arduino) and a Java program. The capability to do this along with socket communication opens up many doors to different ideas and projects.  
