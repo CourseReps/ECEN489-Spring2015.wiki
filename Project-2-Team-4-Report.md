@@ -15,7 +15,7 @@ The server collects information from all of the sensing boxes and stores that in
 
 ## Microcontroller
 
-The microcontroller used was a Teensy 2.0++ being programmed using the Arduino IDE.
+The microcontroller used is a Teensy 2.0++ being programmed using the Arduino IDE.
 
 ### Initial Plans
 
@@ -23,11 +23,11 @@ This microcontroller was originally going to be used to dynamically modify the g
 
 ### Operation
 
-The microcontroller is now used to operate a ping distance sensor. These sensors will be mounted near each cantenna and will all be directed at a specific point to determine if a person is standing in that spot. The microcontroller communicates with a java program on the linux machine using a UART connection. If someone is detected within the specified area, a JSON object is used to notify the server that a person has been detected.
+The microcontroller is now used to operate a ping distance sensor. These sensors will be mounted near each cantenna and will all be directed at a specific point to determine if a person is standing in that spot. The microcontroller communicates with a java program on a local machine using a UART connection. If someone is detected within the specified area, a 'Ping' JSON object is sent from the local machine to a collector box, which in turn alerts the server that a person has been detected.
 
 ### Distance Specs
 
-The ping sensors will be placed approximately 86 inches, or a little more than 7 ft, away from the target location and will be set to detect a person standing from 70 to 86 inches away. Although the sensors are able to detect some objects up to 12 ft away a person is only accurately detected when they are about 7 ft away.
+The ping sensors will be placed approximately 86 inches, or a little more than 7 ft, away from the target location and will be set to detect a person standing in the range of 70 to 86 inches away. Although the sensors are able to detect some objects up to 12 ft away a person is only accurately detected when they are about 7 ft away.
 
 ### Code
 
