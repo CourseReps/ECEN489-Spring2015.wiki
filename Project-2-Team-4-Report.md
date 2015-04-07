@@ -12,11 +12,7 @@ When performing the experiment to determine the attenuation required to build th
 Received Signal Strength Indicator (RSSI) of the captured packet is used to determine the distance between the device and the antennas. RSSI values recevied by all four wifi cards reveal if a device is in the center of the area of interest because all four RSSI values are the closest to each other only when the device is the center.
 
 ## Sensing Box/Server
-The sensing box communicates with all of the subsystems and serves as a messenger between the sensors (antenna, ping sensor/microcontroller) and the server.
 
-As far as wireless sniffing is concerned, the sensing boxes detect source mac address and RSSI information.
-
-The server collects information from all of the sensing boxes and stores that information in a database.  Additionally, when a mac address is detected on all four sensing boxes and the ping sensors have been activated, a request is made to the facial recognition subsystem.  If an image is returned, that filename is stored in the database. 
 
 ## Microcontroller/Distance Sensor
 
