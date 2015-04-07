@@ -11,8 +11,31 @@ When performing the experiment to determine the attenuation required to build th
 
 Received Signal Strength Indicator (RSSI) of the captured packet is used to determine the distance between the device and the antennas. RSSI values recevied by all four wifi cards reveal if a device is in the center of the area of interest because all four RSSI values are the closest to each other only when the device is the center.
 
-## Sensing Box/Server
+## Server
+The server manages the entire system.  The sensing boxes connect to the server and supply it with all relevant information (MAC addresses, ping sensor feedback, and OpenCV communication).  All communication occurs over Java sockets, and the communications messages all take the form of JSON objects, except in the case of the OpenCV images, which are sent directly to the server through an FTP link (see OpenCV section for more details).  
 
+Two-way communication is required for the OpenCV subsystem.  The server sends "take_picture" commands to the sensing boxes, which then pass that command along to the OpenCV devices.  When a picture is taken successfully, the OpenCV devices pass a confirmation message back, along with the filename of the picture sent via FTP.  This message is passed through the sensing boxes and to the server, which stores this information.
+
+The server decides when to invoke the OpenCV system using two criteria:
+- X number of ping sensors go off within an allotted amount of time (currently 3/4 in a space of 0.5 seconds)
+- The same MAC address is detected on all four sensing boxes (currently disabled due to reliability problems with regard to sniffing MAC addresses of cell phones)
+
+All sniffing data is stored on the server side in SQL databases.  The database has 6 columns:
+- ID (Key, autoincrement)
+- Sensing box ID for sniffed address
+- MAC address sniffed
+- Timestamp of sniffing
+- Signal strength (in dB)
+- Associated OpenCV filename (null if not applicable)
+
+If sensing boxes are placed appropriately, this information provides the ability to roughly track the motion of a MAC address in a 2-D space using timestamps and RSSI information. (untested)
+
+## Sensing Box
+The sensing box is the communications hub of each sensor system.  It performs wireless MAC sniffing while also passing messages between the server and its associated sensors.  Each sensing box has a single ping sensor and OpenCV-enabled camera assigned to it.  Additionally, it connects to a server that stores sniffed MAC addresses and manages the OpenCV component of the system.
+
+To reduce complexity, the OpenCV component of the project does not pass images through the Sensing Box through the JSON messaging system.  Additional details can be found in the OpenCV section of the presentation.
+
+As far as MAC address collection goes, the sensing box stores all MAC addresses in a Java HashMap, where the detected MAC is the key and the signal strength at the antenna (in dB) is keyed value.  This ensures that each MAC address is stored only once per sensing cycle (1 second in this project), and that each address has an associated signal strength.
 
 ## Microcontroller/Distance Sensor
 
