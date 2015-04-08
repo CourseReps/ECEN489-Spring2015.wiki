@@ -65,7 +65,7 @@ The code for this subsystem is located under [/Students/iandegroot](https://gith
 
 ## Face Detection
 
-The purpose of the face detection module is to segment the face of the person standing at a specified location and to upload the segmented face to the FTP server. The following modules are used for the implementation of above functionality.  
+The face detection module segments the face of the person standing in the overlapped area of four sensing stations and uploads the segmented face to the FTP server. The following modules are used for the implementation of above functionality.  
 1. OpenCV module  
 2. Java Client module  
 [The program for the above modules can be found here](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/epranaykumar/Project2). The implementation of the above modules involves the following steps  
