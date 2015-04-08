@@ -5,6 +5,20 @@ This project builds on Project 1. Four sensing stations are set up to focus on a
 
 ![](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/jacano23/Design.jpg)
 
+## Server & Communication Handlers
+The server side of this project is a multi-threaded server-client program that acts as a transmission medium between the Micro-controller, an Android Device, NUC and the Main Server. 
+
+##### The NUC (Promiscuous Box)
+The PB collects MAC addresses and RSSI and sends them to the Main Server to be stored in a database.
+
+##### Handshaking between interfaces
+JSON objects are utilized as the interface's handshaking token for this project. The library API used is  org.json.simple and to parse the JSON Object, a user created function tokenizes the object into a hashmap of strings.
+
+##### Communication Protocol 
+The sensor communication handler waits for a JSON object to be sent from the micro-controller through a socket. When it receives the command: Ping, it immediately sends a JSON object to the Main Server which processes the command and checks the latest MAC address entry from all 4 PBs. If there is a unique MAC address shared by all 4 PBs, the Main Server sends back a JSON object called takePicture to the server communication handler. This directs the CV handler to communicate to the android device to take a picture. The OpenCV app on the device then sends a JSON object called command: fileName to the server handler which sends the command to the Main Server in order to inform it that the image taken is going to be transferred through a FTP connection. 
+
+The Main Server receives the image from the FTP socket and stores it into a sqlite database with additional information such as the time in milliseconds when the image was taken, the associated MAC address, filename of the image, and RSSI.
+
 ## RF Antenna  
 The RF component of the project is responsible for gathering all mac addresses within a very limited area with the use of a directional antenna. The antenna chosen is a cantenna that has its signal reduced with the use of attenuators until it matches the same distance of the ping sensor. 
 
@@ -22,21 +36,6 @@ The ping sensor is a device that measures how far away an object is. The way it 
 We found that the maximum distance that the ping sensor can detect is 145in, however, in order for the person to be accurately detected, 80in would be preferred as ping’s sensing region. The ping’s readings can be read from the Arduino’s Serial Monitor, however, for this project we needed to interface the information being read by the Teensy with a Java program so the alert could be sent to the server. We used the Arduino’s serial ports for java to read the information from the Teensy. The RxTx library was used in order to make the serial communication possible between Arduino and Java.
 
 After being able to read the distance in the Java program, the code was developed in order to communicate with a server via an IP address and only send an alert when the distance read by the ping sensor was in range. For the project, we set up the ping sensors in an ‘X’ shape pointing toward a center at about 80 inches from the sensors. The range for the triggered alert is for the distance of the person walking in to be to less than or equal to 96 inches. This way, the sensors are sure to only be triggered when someone walks into the center. What the final Java code does is that it reads the ping in when the sensor detects someone in its line of vision and sends a JSON object to the collector on the NUC which communicates the Ping command to the server. The server then sends an OpenCV command out for the picture to be taken.
-
-
-## Server & Communication Handlers
-The server side of this project is a multi-threaded server-client program that acts as a transmission medium between the Micro-controller, an Android Device, NUC and the Main Server. 
-
-##### The NUC (Promiscuous Box)
-The PB collects MAC addresses and RSSI and sends them to the Main Server to be stored in a database.
-
-##### Handshaking between interfaces
-JSON objects are utilized as the interface's handshaking token for this project. The library API used is  org.json.simple and to parse the JSON Object, a user created function tokenizes the object into a hashmap of strings.
-
-##### Communication Protocol 
-The sensor communication handler waits for a JSON object to be sent from the micro-controller through a socket. When it receives the command: Ping, it immediately sends a JSON object to the Main Server which processes the command and checks the latest MAC address entry from all 4 PBs. If there is a unique MAC address shared by all 4 PBs, the Main Server sends back a JSON object called takePicture to the server communication handler. This directs the CV handler to communicate to the android device to take a picture. The OpenCV app on the device then sends a JSON object called command: fileName to the server handler which sends the command to the Main Server in order to inform it that the image taken is going to be transferred through a FTP connection. 
-
-The Main Server receives the image from the FTP socket and stores it into a sqlite database with additional information such as the time in milliseconds when the image was taken, the associated MAC address, filename of the image, and RSSI.
 
 ##OpenCV Face Detection - Android Device
 
