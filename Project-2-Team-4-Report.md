@@ -66,7 +66,8 @@ The code for this subsystem is located under [/Students/iandegroot](https://gith
 ## Face Detection
 
 The face detection system communicates with the main server and segments the face of the person standing in the overlapped area of four sensing stations and uploads it to the FTP server, upon receiving the take picture requests from the main server. The implementation of the above functionality involves the following steps  
-1. Communication with the Server  
+  
+1.Communication with the Server  
 JSON interface is used for the communication between the main server and the face detection modules. [The format of the JSON object can be found here.] (https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Project2). And FTP server is used for the file transfer between the server and the face detection modules.  
   
 2. Segmentation of Faces  
