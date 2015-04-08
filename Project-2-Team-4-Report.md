@@ -65,25 +65,22 @@ The code for this subsystem is located under [/Students/iandegroot](https://gith
 
 ## Face Detection
 
-The face detection system communicates with the main server and waits for the take picture command from the server and upon receiving the command, it segments the face of the person standing in the overlapped area of four sensing stations and uploads it to the FTP server. The implementation of the above functionality involves the following steps  
-### Defining the Interface  
+The face detection system communicates with the main server and segments the face of the person standing in the overlapped area of four sensing stations and uploads it to the FTP server, upon receiving the take picture requests from the main server. The implementation of the above functionality involves the following steps  
+1. Defining the Interface  
 JSON interface is used for the communication between server and the face detection modules. [The format of the JSON object can be found here.] (https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Project2). And FTP server is used for the file transfer between the server and the face detection modules.  
   
-### Obtaining Trained Parameters for the Haar Classifier   
+2. Obtaining Trained Parameters for the Haar Classifier   
 Haar cascade classification method is used for the detection of faces in an image. [The information about this algorithm can be found here](http://docs.opencv.org/modules/objdetect/doc/cascade_classification.html). This classifier is trained on over hundred images for the detection of faces. The OpenCV library provides the trained parameters for this classifier in the XML files which can be found at  
 ../OpenCV2.4.9/opencv/sources/data/haarcascades/haarcascade_frontalface_alt2.xml"   
   
 The face Detection system consists of 2 modules  
 1. OpenCV module  
-                 This module captures an image and runs the Haar classfier over the image to segment the faces and then saves the segmented faces in .jpg format. The module captures the images until at least one face is detected. This was module was written in C++ using OpenCV libraries.
+                 This module captures an image and runs the Haar classfier over the image to segment the faces and then saves the segmented faces in .jpg format. The module captures the images until at least one face is detected. The module was written in C++ using OpenCV libraries. 
+  
 2. Java Client module  
-[The program for the above modules can be found here](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/epranaykumar/Project2).  
-  
-### JavaClient   
-   
-The functionality of this module is to communicate with the server using JSON objects and run the faceDetection.exe file whenever the server sends 'takepicture' command and to upload the segmented face on the FTP server when there is only one face in the image.  
-  
-The module starts with connecting to the server socket and then sends the device name to the server and the module waits for the "takepicture" command from the server. After receiving "takepicture" command, the module first clears the directory where the faceDetection.exe file writes the segmented faces and then runs the FaceDetection.exe file and waits until the faceDetection.exe file writes the .jpg files to that specific directory.It then uploads the .jpg file to the FTP server with the filename as timestamp.jpg.
+                 This module connects to the server socket and sends the device name to the server and then  waits for the "takepicture" command from the server. Upon receiving it, the module first clears the directory where the faceDetection.exe file writes the segmented faces and then runs the faceDetection.exe file and waits until the faceDetection.exe file writes the .jpg files to that specific directory. It then uploads the .jpg file to the FTP server with the filename as timestamp.jpg. The module uploads the .jpg file when there is only one face in the image i.e., when there is only one file in that directory. The module communicates with the server using JSON objects over the socket connection. 
+ 
+[The programs for the above modules can be found here](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/epranaykumar/Project2).  
 
 ## Conclusion:
 
