@@ -66,19 +66,19 @@ The code for this subsystem is located under [/Students/iandegroot](https://gith
 ## Face Detection
 
 The face detection system communicates with the main server and segments the face of the person standing in the overlapped area of four sensing stations and uploads it to the FTP server, upon receiving the take picture requests from the main server. The implementation of the above functionality involves the following steps  
-1. Defining the Interface  
-JSON interface is used for the communication between server and the face detection modules. [The format of the JSON object can be found here.] (https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Project2). And FTP server is used for the file transfer between the server and the face detection modules.  
+1. Communication with the Server  
+JSON interface is used for the communication between the main server and the face detection modules. [The format of the JSON object can be found here.] (https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Project2). And FTP server is used for the file transfer between the server and the face detection modules.  
   
-2. Obtaining Trained Parameters for the Haar Classifier   
+2. Segmentation of Faces  
 Haar cascade classification method is used for the detection of faces in an image. [The information about this algorithm can be found here](http://docs.opencv.org/modules/objdetect/doc/cascade_classification.html). This classifier is trained on over hundred images for the detection of faces. The OpenCV library provides the trained parameters for this classifier in the XML files which can be found at  
 ../OpenCV2.4.9/opencv/sources/data/haarcascades/haarcascade_frontalface_alt2.xml"   
   
 The face Detection system consists of 2 modules  
 1. OpenCV module  
-                 This module captures an image and runs the Haar classfier over the image to segment the faces and then saves the segmented faces in .jpg format. The module captures the images until at least one face is detected. The module was written in C++ using OpenCV libraries. 
+                 This module is used for segmentation of faces and is initiated from the Java Client module.The module captures an image and runs the trained Haar classifier over the image to segment the faces and then saves the segmented faces in .jpg format. The module captures the images until at least one face is detected. The module was written in C++ using OpenCV libraries. 
   
 2. Java Client module  
-                 This module connects to the server socket and sends the device name to the server and then  waits for the "takepicture" command from the server. Upon receiving it, the module first clears the directory where the faceDetection.exe file writes the segmented faces and then runs the faceDetection.exe file and waits until the faceDetection.exe file writes the .jpg files to that specific directory. It then uploads the .jpg file to the FTP server with the filename as timestamp.jpg. The module uploads the .jpg file when there is only one face in the image i.e., when there is only one file in that directory. The module communicates with the server using JSON objects over the socket connection. 
+                 This module is used for communication with the main server.The module connects to the server socket and sends the device name to the server and then  waits for the "takepicture" command from the server. Upon receiving it, the module first clears the directory where the faceDetection.exe file writes the segmented faces and then runs the faceDetection.exe file and waits until the faceDetection.exe file writes the .jpg files to that specific directory. It then uploads the .jpg file to the FTP server with the filename as timestamp.jpg. The module uploads the .jpg file when there is only one face in the image i.e., when there is only one file in that directory. 
  
 [The programs for the above modules can be found here](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/epranaykumar/Project2).  
 
