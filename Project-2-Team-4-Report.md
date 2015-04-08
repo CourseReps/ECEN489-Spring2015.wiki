@@ -77,7 +77,7 @@ Haar cascade classification method is used for the detection of faces in an imag
 The face Detection system consists of 2 modules  
   
 1. OpenCV module  
-                 This module is used for segmentation of faces and is initiated from the Java Client module.The module captures an image and runs the trained Haar classifier over the image to segment the faces and then saves the segmented faces in .jpg format. The module captures the images until at least one face is detected. The module was written in C++ using OpenCV libraries. 
+                 This module is used for segmentation of faces and is initiated from the Java Client module.The module initiates the camera pointing towards the overlapped area of sensing stations and captures an image and runs the trained Haar classifier over the image to segment the faces. The module captures the images until at least one face is detected and saves the segmented face in .jpg format. The module was written in C++ using OpenCV libraries. 
   
 2. Java Client module  
                  This module is used for communication with the main server.The module connects to the server socket and sends the device name to the server and then  waits for the "takepicture" command from the server. Upon receiving it, the module first clears the directory where the faceDetection.exe file writes the segmented faces and then runs the faceDetection.exe file and waits until the faceDetection.exe file writes the .jpg files to that specific directory. It then uploads the .jpg file to the FTP server with the filename as timestamp.jpg. The module uploads the .jpg file when there is only one face in the image i.e., when there is only one file in that directory. 
