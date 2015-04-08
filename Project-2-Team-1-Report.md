@@ -16,13 +16,13 @@ Due to the issues explained above, a decision was made to not use any attenuator
  
 ##Server    
 
-###PromiscuousBox (PB)  
+###Sensing Box  
 
-The Promiscuous Box part of the server subsystem handles the MAC address collecting. The current MAC addresses are collected every second and sent to the server via a JSONObject.
+The Sensing Box part of the server subsystem, implemented on a NUC, acts as a hub for the other modules. Each Sensing box connects to a ping sensor, the RF Cantenna, and a camera (in our case an android phone). The Ping sensor communicates with the server through the sensing box. The RF Cantenna is used to detect MAC addresses which are sent to the server every second. The take picture command from the server is first passed to the sensing box, and then to the camera. Once the picture is taken, the picture is directly sent to the server via FTP, bypassing the sensing box, while communication between the sensing box and server is done via JSON.
 
 ###JSON Server  
 
-The JSON Server is a multi threaded server that process all of the JSONobject commands sent to it from the other subsystems, and makes decisions based on these commands. It requires each thread opened to provide a device name for the client on the other side. This allows the logic and organization required by the server.  It waits for a command from the ping sensor, at which point it checks the latest PB MAC addresses to see if there is a unique MAC address detected on all four PBs. If so, it sends a command to the Facial Recognition Software to capture an image. If there is not a unique MAC address detected, it sends a command to the PBs to adjust their antenna gain. Once the picture is taken, If a successful response is obtained from the Facial Recognition Software, the image and MAC address are then associated.  
+The JSON Server is a multi threaded server that process all of the JSONobject commands sent to it from the other subsystems, and makes decisions based on these commands. It requires each thread opened to provide a device name for the client on the other side. This allows the logic and organization required by the server.  It waits for a command from a a sensing box, indicating that its ping sensor is activated, at which point it checks the latest MAC addresses to see if there is a MAC address detected on all four PBs. If so, it sends a command, through the sensing box, to the Facial Recognition Software to capture an image. Once the picture is taken, If a successful response is obtained from the Facial Recognition Software, the image and MAC address are then associated in an SQLite Database.  
 
 ## Facial Recognition
 
