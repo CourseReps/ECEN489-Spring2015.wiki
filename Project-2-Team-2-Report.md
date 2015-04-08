@@ -3,6 +3,8 @@ The goal of this project is to utilize directional antennas to read mac addresse
 
 This project builds on Project 1. Four sensing stations are set up to focus on a central area. When a MAC is sensed in this overlapped area, a picture is taken using a camera next to an attention-getter. This system links a person’s image to their mac address.
 
+![](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/jacano23/Design.jpg)
+
 ## RF Antenna  
 The RF component of the project is responsible for gathering all mac addresses within a very limited area with the use of a directional antenna. The antenna chosen is a cantenna that has its signal reduced with the use of attenuators until it matches the same distance of the ping sensor. 
 
