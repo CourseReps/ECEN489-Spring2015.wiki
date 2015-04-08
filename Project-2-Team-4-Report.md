@@ -75,6 +75,7 @@ Haar cascade classification method is used for the detection of faces in an imag
 ../OpenCV2.4.9/opencv/sources/data/haarcascades/haarcascade_frontalface_alt2.xml"   
   
 The face Detection system consists of 2 modules  
+  
 1. OpenCV module  
                  This module is used for segmentation of faces and is initiated from the Java Client module.The module captures an image and runs the trained Haar classifier over the image to segment the faces and then saves the segmented faces in .jpg format. The module captures the images until at least one face is detected. The module was written in C++ using OpenCV libraries. 
   
