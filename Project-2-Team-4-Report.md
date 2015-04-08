@@ -65,18 +65,19 @@ The code for this subsystem is located under [/Students/iandegroot](https://gith
 
 ## Face Detection
 
-The face detection module segments the face of the person standing in the overlapped area of four sensing stations and uploads the segmented face to the FTP server. The following modules are used for the implementation of above functionality.  
-1. OpenCV module  
-2. Java Client module  
-[The program for the above modules can be found here](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/epranaykumar/Project2). The implementation of the above modules involves the following steps  
-### Interface  
-JSON interface is used for the communication between server and the face detection modules. [The format used for the JSON object can be found here.] (https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Project2). And FTP server is used for the file transfer between the server and the face detection modules.  
+The face detection system communicates with the main server and waits for the take picture command from the server and upon receiving the command, it segments the face of the person standing in the overlapped area of four sensing stations and uploads it to the FTP server. The implementation of the above functionality involves the following steps  
+### Defining the Interface  
+JSON interface is used for the communication between server and the face detection modules. [The format of the JSON object can be found here.] (https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Project2). And FTP server is used for the file transfer between the server and the face detection modules.  
   
-### FaceDetection  
+### Obtaining Trained Parameters for the Haar Classifier   
 Haar cascade classification method is used for the detection of faces in an image. [The information about this algorithm can be found here](http://docs.opencv.org/modules/objdetect/doc/cascade_classification.html). This classifier is trained on over hundred images for the detection of faces. The OpenCV library provides the trained parameters for this classifier in the XML files which can be found at  
-../OpenCV2.4.9/opencv/sources/data/haarcascades/haarcascade_frontalface_alt2.xml"  
+../OpenCV2.4.9/opencv/sources/data/haarcascades/haarcascade_frontalface_alt2.xml"   
   
-The OpenCV module was written in C++ using OpenCV libraries. The module starts with capturing of an image and then runs the classifier over the image to segment the faces. The module captures the images until at least one face is detected. The segmented faces are saved in .jpg format.  
+The face Detection system consists of 2 modules  
+1. OpenCV module  
+                 This module captures an image and runs the Haar classfier over the image to segment the faces and then saves the segmented faces in .jpg format. The module captures the images until at least one face is detected. This was module was written in C++ using OpenCV libraries.
+2. Java Client module  
+[The program for the above modules can be found here](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/epranaykumar/Project2).  
   
 ### JavaClient   
    
