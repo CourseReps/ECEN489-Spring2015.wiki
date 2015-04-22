@@ -57,3 +57,5 @@ SSLCertificateFile /path/to/{$hostname}.cer
 SSLCertificateKeyFile /path/to/{$hostname}.key
 SSLCertificateChainFile /path/to/{$hostname}-incommon.cer
 ```
+
+## [importing an existing x509 certificate and private key in Java keystore to use in ssl](http://stackoverflow.com/questions/906402/importing-an-existing-x509-certificate-and-private-key-in-java-keystore-to-use-i)
