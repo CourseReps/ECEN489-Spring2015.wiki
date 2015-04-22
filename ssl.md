@@ -16,13 +16,13 @@ This service provides unlimited SSL certificates to domains owned by the univers
 
 * Generate a Certificate Service Request (CSR)
 ```
-> openssl req -newkey rsa:2048 -keyout mykey.key -out mycert.csr
+> openssl req -newkey rsa:2048 -keyout {$hostname}.key -out {$hostname}.csr
 Country Name: US
 State or Province (full name) Name: Texas
 Locality Name (city): College Station
 Organization Name: Texas A&M University
-Organizational Unit Name: [$department]
-Common Name: [$hostname].tamu.edu
+Organizational Unit Name: {$department}
+Common Name: {$hostname}.tamu.edu
 Email Address []:
 A challenge password []:
 An optional company name []:
@@ -30,6 +30,30 @@ An optional company name []:
 * Submit Request to [Certificate Service](https://cert.tamu.edu/request/)
 * Obtain Approvals: InCommon will send email with link
 * Get Certificate
-  * Download site certificate ```X509 Base64 Certificate only``` as ```mycert.cer```
-  * Download intermediate chain certificates ```X509 Base64 intermediates only``` as ```[$hostname]-incommon.cer```
-  * Place key, site certificate, and intermediate chain certificate in secure location on server with proper owner and permissions.
+  * Download site certificate ```X509 Base64 Certificate only``` as ```{$hostname}.cer```
+  * Download intermediate chain certificate ```X509 Base64 intermediates only``` as ```{$hostname}-incommon.cer```
+
+## Verify Certificate
+
+Before proceeding, it may be useful to check key, certificate and verirify certificate chains.
+```
+openssl rsa -in {$hostname}.key -check
+openssl x509 -in {$hostname}.cer -text -noout
+openssl verify -verbose -CAfile {$hostname}-incommon.cer {$hostname}.cer
+```
+It may also be useful to make sure that MD5 hashes match. 
+```
+openssl rsa -noout -modulus -in {$hostname}.key | openssl md5
+openssl x509 -noout -modulus -in {$hostname}.cer | openssl md5
+```
+
+## Apache HTTPD Configuration
+
+Place key, site certificate, and intermediate chain certificate in secure location on server with proper owner and permissions.
+After placing key, site certificate, and intermediate chain certificate on server; edit appropriate apache SSL configuration (```/etc/apache2```).
+```
+SSLEngine on
+SSLCertificateFile /path/to/{$hostname}.cer
+SSLCertificateKeyFile /path/to/{$hostname}.key
+SSLCertificateChainFile /path/to/{$hostname}-incommon.cer
+```
