@@ -58,4 +58,14 @@ SSLCertificateKeyFile /path/to/{$hostname}.key
 SSLCertificateChainFile /path/to/{$hostname}-incommon.cer
 ```
 
-## [importing an existing x509 certificate and private key in Java keystore to use in ssl](http://stackoverflow.com/questions/906402/importing-an-existing-x509-certificate-and-private-key-in-java-keystore-to-use-i)
+## Generating SSL Certificate
+First step: generate CSR and submitted it to CA, at the same time, a private key will also be generated.
+[CSR generation instruction given by TAMU](https://cert.tamu.edu/docs/csr/)
+This process is not standard for tomcat7. This is because tomcat7 use keystore. Keytool does not provide such basic functionality like importing private key to keystore
+[CSR generation for tomcat7](https://support.comodo.com/index.php?/Default/Knowledgebase/Article/View/90/19/csr-generation-java-based-web-servers-tomcat-using-keytool) provide instruction on tomcat. The CSR file will be generated with the keystore file.
+However, generating the private key and CSR privately can also work. The workaround is in the following link
+[importing an existing x509 certificate and private key in Java keystore to use in ssl](http://stackoverflow.com/questions/906402/importing-an-existing-x509-certificate-and-private-key-in-java-keystore-to-use-i). By converting x509 Cert and Key to a pkcs12 file and then converting the pkcs12 file to a java keystore.
+
+Second step: After submitting the CSR, CA will approve and sent out email with link or a direct zip file which the user can download. After downloading the certificates describe above, the certificates will need to be added to the keystore file by following this [process](https://support.comodo.com/index.php?/Default/Knowledgebase/Article/View/638/0/certificate-installation-java-based-web-servers-tomcat-using-keytool).
+
+Third step: After adding the keystore file is finalize, it will be used by tomcat. If using apache2, the certificates can be used directly.
