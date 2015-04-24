@@ -1,5 +1,20 @@
 A business plan is a formal statement of business goals, reasons they are attainable, and plans for reaching them. It may also contain background information about the organization or team attempting to reach those goals. The process of building and optimizing the business plan, from my point of view, is a great way to reconsider about your project. At some time, people think about a startup by incentive from a daily conversation, but a startup is way beyond a good idea. You need to think about how this gonna bring you profit and how I can approach this. Business Plan walk you through almost all of the practical problems you need to think about. And to build a great business, LivePlan, as a top business plan builder, can help a lot. 
 
+A good business plan should have:
+1. The history of this industry, how this industry changes during the period of time.
+2. The trend of the invention and creative, and the trend for investment. 
+3. The horizontal comparison in the industry, figuring out the investing logic
+
+A good business should be:
+1. Clear goal
+2. huge market
+3. enough customers 
+4. focus
+5. solve the problem, not create a need
+6. creative thinking 
+7. Team
+8. maximum profit
+
 
 # LivePlan
 
