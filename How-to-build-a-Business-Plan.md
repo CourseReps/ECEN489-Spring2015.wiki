@@ -72,3 +72,5 @@ It has the features of:
 Almost everything related to money. 
 
 You can access QuickBooks through [here](http://quickbooks.intuit.com/)
+
+![](http://www.taistozatti.com/wp-content/uploads/2013/01/smiley.png)
