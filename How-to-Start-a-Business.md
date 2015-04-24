@@ -42,24 +42,24 @@ Also make sure to get as much in writing as possible. Need everyone to agree on 
 
 Investments
 ---
-Angel - 
-Venture Capital - 
-Accelerators - 
-Bootstrapping - 
-Crowdfunding (online) - 
-Crowdfunding (Texas) - 
+**Angel** - 
+**Venture Capital **- 
+**Accelerators **- 
+**Bootstrapping **- 
+**Crowdfunding (online) **- 
+**Crowdfunding (Texas) **- 
 
 Company Versions
 ---
-LLC - A Limited Liability Company (LLC) is formed by 1 or more individuals or entities through a special written agreement. The agreement details the organization of the LLC, including provisions for management, assignability of interests, and distribution of profits and losses. LLCs are permitted to engage in any lawful, for-profit business or activity other than banking or insurance. Filing with the Washington Secretary of State is required.
+**LLC **- A Limited Liability Company (LLC) is formed by 1 or more individuals or entities through a special written agreement. The agreement details the organization of the LLC, including provisions for management, assignability of interests, and distribution of profits and losses. LLCs are permitted to engage in any lawful, for-profit business or activity other than banking or insurance. Filing with the Washington Secretary of State is required.
 
-Sole Proprietor - An individual or married couple in business alone. Sole proprietorships are the most common form of business structure. This type of business is simple to form and operate, and may enjoy greater flexibility of management, fewer legal controls, and fewer taxes. However, the business owner is personally liable for all debts incurred by the business.
+**Sole Proprietor **- An individual or married couple in business alone. Sole proprietorships are the most common form of business structure. This type of business is simple to form and operate, and may enjoy greater flexibility of management, fewer legal controls, and fewer taxes. However, the business owner is personally liable for all debts incurred by the business.
 
-Partnership - 2 or more persons (usually not a married couple) who agree to contribute money, labor, or skill to a business. Each partner shares the profits, losses, and management of the business, and each partner is personally and equally liable for debts of the partnership. Formal terms of the partnership are usually contained in a written partnership agreement.
+**Partnership **- 2 or more persons (usually not a married couple) who agree to contribute money, labor, or skill to a business. Each partner shares the profits, losses, and management of the business, and each partner is personally and equally liable for debts of the partnership. Formal terms of the partnership are usually contained in a written partnership agreement.
 
-Corporation - A Corporation is a more complex business structure. A corporation has certain rights, privileges, and liabilities beyond those of an individual. Doing business as a corporation may yield tax or financial benefits, but these can be offset by other considerations, such as increased licensing fees or decreased personal control. Corporations may be formed for profit or nonprofit purposes. Filing with the Washington Secretary of State is required.
+**Corporation **- A Corporation is a more complex business structure. A corporation has certain rights, privileges, and liabilities beyond those of an individual. Doing business as a corporation may yield tax or financial benefits, but these can be offset by other considerations, such as increased licensing fees or decreased personal control. Corporations may be formed for profit or nonprofit purposes. Filing with the Washington Secretary of State is required.
 
-Non Profit (501-c3) - A nonprofit organization that is exempt from federal income tax if its activities have the following purposes: charitable, religious, educational, scientific, literary, testing for public safety, fostering amateur sports competition, or preventing cruelty to children or animals.
+**Non Profit (501-c3) **- A nonprofit organization that is exempt from federal income tax if its activities have the following purposes: charitable, religious, educational, scientific, literary, testing for public safety, fostering amateur sports competition, or preventing cruelty to children or animals.
 
 
 Glossary
