@@ -48,11 +48,11 @@ Investments
 
 **Accelerators/Incubators** - At this point, I'm putting these together because they are sometimes accidentally interchanged. However, incubators generally help more with starting stages when it's closer to an idea. Accelerators help with growth. An accelerator  is typically limited to a 3-4 month period, basically intended to jump start your business and then kick you out of the nest. Examples of incubators and accelerators: [Startup Aggieland (A&M)](http://startupaggieland.com/), [Seed Sumo (Bryan/College Station)](http://www.seedsumo.com/#home), [Capital Factory (Austin)](http://capitalfactory.com/), [Y Combinator (California)](https://www.ycombinator.com/)
 
-**Bootstrapping** - 
+**Bootstrapping** - The starting of a self-sustaining process that is supposed to proceed without external input. In terms of a startup, all money earned goes straight back into the business. This process is very difficult to pull off if the startup requires high capital to start.
 
-**Crowdfunding (online)** - 
+**Crowdfunding (online)** - The practice of funding a project or venture by raising monetary contributions from a large number of people, typically via the internet.Best practice is to do it in early stages after an MVP has been created for demonstration.
 
-**Crowdfunding (Texas)** - 
+**Crowdfunding (Texas)** - Due to new laws, Texas allows a new version of crowdfunding where people are classified as investors without the need of having the necessary investment licenses. This adds additional protection to the original process of asking for money from family. Texas is one of the first states to try this. More information will be added soon.
 
 Company Versions
 ---
