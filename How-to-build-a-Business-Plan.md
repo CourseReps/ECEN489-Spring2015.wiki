@@ -21,6 +21,7 @@ A good business plan contains:
 * Appendix 
 
 Importan concept:
+
 **Gross Margin**
 Gross margin is net sales less the cost of goods sold. The gross margin reveals the amount that an entity earns from the sale of its products and services, before the deduction of any selling and administrative expenses. For example, a company that sells electronic downloads through a website may have an extremely high gross margin, since it does not sell any physical goods to which a cost might be assigned. Conversely, the sale of a physical product, such as an automobile, will result in a much lower gross margin.
 
