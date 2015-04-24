@@ -42,11 +42,11 @@ Also make sure to get as much in writing as possible. Need everyone to agree on 
 
 Investments
 ---
-**Angel** - 
+**Angel** - An angel investor is an affluent individual who provides capital for a business start-up, usually in exchange for convertible debt or ownership equity. A small but increasing number of angel investors organize themselves into angel groups or angel networks to share research and pool their investment capital, as well as to provide advice to their portfolio companies. For example, the [Aggie Angel Network](http://aggieangelnetwork.com/)
 
-**Venture Capital** - 
+**Venture Capital** - Financial capital provided to early-stage, high-potential, growth startup companies. The venture capital fund earns money by owning equity in the companies it invests in, which usually have a novel technology or business model in high technology industries, such as biotechnology and IT. The typical venture capital investment occurs after the seed funding round as the first round of institutional capital to fund growth
 
-**Accelerators** - 
+**Accelerators/Incubators** - At this point, I'm putting these together because they are sometimes accidentally interchanged. However, incubators generally help more with starting stages when it's closer to an idea. Accelerators help with growth. An accelerator  is typically limited to a 3-4 month period, basically intended to jump start your business and then kick you out of the nest. Examples of incubators and accelerators: [Startup Aggieland (A&M)](http://startupaggieland.com/), [Seed Sumo (Bryan/College Station)](http://www.seedsumo.com/#home), [Capital Factory (Austin)](http://capitalfactory.com/), [Y Combinator (California)](https://www.ycombinator.com/)
 
 **Bootstrapping** - 
 
