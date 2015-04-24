@@ -55,3 +55,20 @@ Net profit margin is the percentage of revenue left after all expenses have been
 The calculation is:
 (Net profits / Net sales) x 100 = Net profit margin
 
+
+You can access LivePlan through [here](http://www.liveplan.com/)
+
+# QuickBooks
+QuickBooks is an accounting software package developed and marketed by Intuit. Quickbooks products are geared mainly toward small and medium-sized businesses and offer on-premise accounting applications as well as cloud based versions that accept business payments, manage and pay bills, and payroll functions.
+
+It has the features of:
+* Stay in sync with the bank
+* Track your expenses
+* send professional invoice
+* Know your business stands, See your Profit & Loss, Balance Sheet, and dozens of other reports.
+* Pay your employees(extra pay service)
+* Tax Forms
+
+Almost everything related to money. 
+
+You can access QuickBooks through [here](http://quickbooks.intuit.com/)
