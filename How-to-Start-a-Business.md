@@ -12,7 +12,7 @@ Starting a Business steps - Lean Canvas
 This is taking into consideration that you already have an initial idea of what you are wanting to work on. This business approach uses the lean canvas model and a model revolving around the idea of “fail fast, fail hard”. In a startup, most cases involve having little capital or little time to react with it. With this concept, for a startup to improve its chances of success it needs to prove there is a need for it quickly, otherwise resources are being wasted.
 
 **Why is lean canvas helpful?**
-The Lean Canvas provides some protection of resources and time. A common investment practice is roughly $50,000 of 10%. This allows investors to get involved without heavy spending. This means a company has already been valued at **$500,000**. It’s challenging to get a larger investment in the beginning than that without a very promising MVP or signed customers proving sales or value already exceeds $500,000.
+The Lean Canvas provides some protection of resources and time. A common investment practice is roughly $50,000 of 10%. This allows investors to get involved without heavy spending. This means a company has already been valued at $500,000. It’s challenging to get a larger investment in the beginning than that without a very promising MVP or signed customers proving sales or value already exceeds $500,000.
 
 **1. The Lean Canvas**
 Fill out a lean canvas business model [here](https://leanstack.com/LeanCanvas.pdf)
