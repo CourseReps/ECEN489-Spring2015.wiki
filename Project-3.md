@@ -3,7 +3,13 @@
 ## Physical Devices and Virtualization
 
 Team Members:
-* Kevin Wilkens
+* Kevin Wilkens  
+
+### Function  
+
+This division is responsible for initial setup of the physical and virtual server containing the back-end for our product.  This involves setting up a reliable security firewall that can be easily implemented and will allow users access to app information, and will allow any other division who is responsible for software implemented on the server to have access to their respective software through a secure channel.  
+
+After initial setup, the responsibilities of this division shifts to maintaining the security and integrity of the server, while assisting the any other division needing assistance with work they are responsible for on the physical or virtual servers.
 
 ## Networking and Server-Client Architecture
 
