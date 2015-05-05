@@ -17,7 +17,33 @@ Team Members:
 * Joshua Cano
 * Rong Liu
 * Pranay Eedara
-* Anudeep Tungala
+* Anudeep Tungala  
+
+### Android Client CheckIn Using Digit Recognition  
+  
+To do Digit Recognition on android using Opencv, the first step is to get the training data for training the classifier and the k-Nearest Neighbor(KNN) classifier is used for this project. Then for testing the classifier, extract digits from raw image and pass it through the classifier to recognise the number. 
+  
+#### For Obtaining Training Data   
+1. Preprocess the Image   
+(a) Get Binary Image using Adaptive threshold  
+(b) Apply morphology closing followed by opening to remove the noise and thicken the width of numbers
+  
+2. Get binary image of digits   
+(c) Find Contours of the Connected objects  
+(d) Find the Bounding box of contours  
+(d) Filter the Bounding Boxes. So that they point only to digits  
+  
+3. Resize the digits to (50,50) and convert it into floating point and reshape it to (1,1) Matrix
+
+#### Storing Training Data
+  
+1. COnvert the MAT objects type to 8UC1 and store the MAT objects in BMP file
+2. Store those bmp files in the drawable folder of resources
+3. Read the training bmp files using decodefactory    
+  
+#### Issues with OpenCV on Android
+1. No FileStorage class to write and read XMl files form Mat Objects  
+2. Edit the ASynchronousJavaHelper.class file in Opencv library to run the application on Android 5 versions
 
 ## Data Integrity and Information Management
 
