@@ -61,6 +61,42 @@ Team Members:
 
 Team Members:
 * Randy Neal
+#### Overview
+The account management and administration division is responsible for maintaining the user accounts. To accomplish this, 
+a program has been developed to facilitate the seamless addition or deletion of users and locations. This is much more user 
+friendly and straight forward than using SQLite commands from the Ubuntu terminal and is also not dependent on the Firefox plugin.
+#### System Admin Program
+The program is written in Java and is built upon Jswing and SQLite. The concept was to build a simple program that is easy to use, 
+while implementing the basic functions of MYSQL and the SQLite plugin in Firefox. The PhysicAmigo System Admin Program consists of 
+a main window that has a connect and exit button, a list of tables on the left, and the data of the selected table. Once the program 
+is run, the only functions that are enabled are the connect and exit buttons. 
+#####Connection
+The connection is established via the connect button. The administrator clicks the buttona, which brings up a credentials window and 
+utilizes a set user name and password to login. If the either item is entered incorrectly, the administrator will be notified via a 
+Joption dialog and will be required to re-enter the credentials. Once the connection is established, the logic of program communicates 
+to other classes to close the credentials window. The tables list will be shown once the credentials is closed.
+#####Tables List
+The tables list shows the two tables in the database that are open to editing. The system administrator is only concerned with adding or 
+removing users or locations. As such, these are the only tables that will appear. If the need arises, more tables can be implemented and 
+shown in the list. The modular design of the application allows the easy modification and addition of more information. Once the table is 
+selected in the list, either with the arrows/enter keys or with the mouse, the table data is then displayed automatically in the center 
+window.
+#####Table Data
+Table data is not editable directly in the data panel. To modify the table, the administrator must select the appropriate table which will
+then enable the add/delete user or location buttons. Once the table is modified, the data is refreshed automatically, allowing any additions
+or deletions are immediately visible.
+#####Add/Delete User
+The add/delete user buttons only become available once the users table is selected. Once clicked, the add user button brings up a new window 
+that has some text fields for user ID, user name, session ID, and password. The session ID and password are hashed using the standard hashing 
+code implemented in the other parts of the project. If a mistake is made the administrator can delete all the data in the fields using the 
+clear data button. If the info is correct, the administrator simply clicks the enter button and the user is added. To delete a user, the delete 
+user button is clicked and the same functionality is implemented, however the system administrator just needs to note the number in the table 
+that corresponds to that user and enters it into the field. Once enter button is clicked, the user is deleted both from the users table and from 
+any corresponding entries in the friends table.
+#####Add/Delete Location
+Similar to users buttons, he add/delete location buttons only become available once the locations table is selected. The only data needed to add 
+locations is the name of the location, the latitude, and longitude. Again, once the enter button is clicked, the table is updated. To delete a 
+location, the same process is used; enter the int of the row and click the enter button to delete the location.
 
 ## Special Projects
 
