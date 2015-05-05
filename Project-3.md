@@ -23,7 +23,7 @@ Team Members:
   
 To do Digit Recognition on android using Opencv, the first step is to get the training data for training the classifier and the k-Nearest Neighbor(KNN) classifier is used for this project. Then for testing the classifier, extract digits from raw image and pass it through the classifier to recognise the number. 
   
-#### For Obtaining Training Data   
+#### Obtaining Training Data   
 1. Preprocess the Image   
 (a) Get Binary Image using Adaptive threshold  
 (b) Apply morphology closing followed by opening to remove the noise and thicken the width of numbers
