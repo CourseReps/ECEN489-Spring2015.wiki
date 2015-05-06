@@ -53,7 +53,7 @@ The basic duties in Network Administration for this project are to provide a com
 
 JAX-WS web services serve the purpose of secured HTTP communication between server and client. The main advantage of web services is, they can facilitate inter platform communication, i.e. a server (can be of Java, C, Python etc.,) can communicate with a client of any programming platform and vice versa. 
 
-Since we have a java server on Linux box, we hosted the required web service using Apache Tomcat 7, a java based web-hosting engine. The published web service will be in a XML format, called as Web Service Description Language (WSDL) can be accessed here. The clients (can be a Java, Android etc.,) get their implementation files by parsing this published WSDL into their own platform. 
+Since we have a java server on Linux box, we hosted the required web service using Apache Tomcat 7, a java based web-hosting engine. The published web service will be in a XML format, called as Web Service Description Language (WSDL) can be accessed [here](https://elcloudo.tamu.edu:8443/SLSComm/commhandler?wsdl). The clients (can be a Java, Android etc.,) get their implementation files by parsing this published WSDL into their own platform. 
 
 #### Apache Tomcat 7
 
