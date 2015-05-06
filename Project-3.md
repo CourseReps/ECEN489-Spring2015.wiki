@@ -14,10 +14,10 @@ After initial setup, the responsibilities of this division shifts to maintaining
 ## Networking and Server-Client Architecture
 
 Team Members:
-* Joshua Cano
-* Rong Liu
-* Pranay Eedara
-* Anudeep Tungala  
+* Joshua Cano (Android App Structure and Integration)
+* Rong Liu (SSL Certificates)
+* Pranay Eedara (Android Opencv Integration)
+* Anudeep Tungala (Network Administrator and Service Host)
 
 ### Android Client CheckIn Using Digit Recognition  
   
