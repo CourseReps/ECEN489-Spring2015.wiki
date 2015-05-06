@@ -41,13 +41,13 @@ Digit Recognition on android using OpenCV libraries involves training and testin
         `// apply Morphology close`
         `Mor_Close_im = new Mat();`
         `Imgproc.morphologyEx(adpthr_image, Mor_Close_im, Imgproc.MORPH_CLOSE, kernel);`
- (c) Find Contours of digits and filter the contours so that they point only to digits. Centroid of contours is used for filtering.
+2. Find Contours of digits and filter the contours so that they point only to digits. Centroid of contours is used for filtering.
         For example: To find Contours  
 
         ` List<MatOfPoint> contours = new ArrayList<MatOfPoint>();`
         ` Mat hierarchy = new Mat();`
         ` Imgproc.findContours(dilate_im, contours, hierarchy, Imgproc.RETR_EXTERNAL, Imgproc.CHAIN_APPROX_SIMPLE);`  
-(d)  Approximate contours to polygons and get bounding rectangle for each digit.
+3.  Approximate contours to polygons and get bounding rectangle for each digit.
         For example: To find Contours  
 
         `  MatOfPoint2f approxCurve = new MatOfPoint2f(); //Convert contours(i) from MatOfPoint to MatOfPoint2f;  MatOfPoint2f contour2f = new MatOfPoint2f( mContours.get(i).toArray() );`
