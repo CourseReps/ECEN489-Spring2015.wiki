@@ -45,7 +45,11 @@ To do Digit Recognition on android using Opencv, the first step is to get the tr
 #### Issues with OpenCV on Android
 1. No FileStorage class to write and read XMl files form Mat Objects  
 2. Edit the ASynchronousJavaHelper.class file in Opencv library to run the application on Android 5 versions
+
 ## Network Administration and Service Hosting.
+The basic duties in Network Administration for this project are to provide a common Network API for server – client communication. The basic requirement is to provide secured HTTPS connection over TCP between server and client. 
+
+
 
 ## Data Integrity and Information Management
 
