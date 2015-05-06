@@ -16,7 +16,7 @@ After initial setup, the responsibilities of this division shifts to maintaining
 Team Members:
 * Joshua Cano (Android App Structure and Integration)
 * Rong Liu (SSL Certificates)
-* Pranay Eedara (Android Opencv Integration)
+* Pranay Eedara (Android Opencv Integration and server-client using Java Sockets)
 * Anudeep Tungala (Network Administration and Service Hosting)
 
 ### Android Client CheckIn Using Digit Recognition  
