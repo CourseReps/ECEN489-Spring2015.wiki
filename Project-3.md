@@ -35,6 +35,7 @@ To do Digit Recognition on android using Opencv, the first step is to get the tr
   
 3. Resize the digits to (50,50) and convert it into floating point and reshape it to (1,1) Matrix
 
+
 #### Storing Training Data
   
 1. COnvert the MAT objects type to 8UC1 and store the MAT objects in BMP file
@@ -44,6 +45,7 @@ To do Digit Recognition on android using Opencv, the first step is to get the tr
 #### Issues with OpenCV on Android
 1. No FileStorage class to write and read XMl files form Mat Objects  
 2. Edit the ASynchronousJavaHelper.class file in Opencv library to run the application on Android 5 versions
+## Network Administration and Service Hosting.
 
 ## Data Integrity and Information Management
 
