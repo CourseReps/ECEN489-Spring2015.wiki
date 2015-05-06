@@ -34,13 +34,13 @@ Digit Recognition on android using OpenCV libraries involves training and testin
     (b) Remove noise and thicken the width of digits by performing the morphological closing followed by opening  
         For example: To Perform Morphology close
 
-                       ` //get kernel`
-                        `org.opencv.core.Size kernelsize =new org.opencv.core.Size(7,7); // 7,7 is optimum (if less thin digits) (if more than 7, more dots)`
-                        `Mat kernel = Imgproc.getStructuringElement(Imgproc.MORPH_ELLIPSE, kernelsize);// these values doesn't depend on color`
+` //get kernel`
+`org.opencv.core.Size kernelsize =new org.opencv.core.Size(7,7); // 7,7 is optimum (if less thin digits) (if more than 7, more dots)`
+`Mat kernel = Imgproc.getStructuringElement(Imgproc.MORPH_ELLIPSE, kernelsize);// these values doesn't depend on color`
 
-                        `// apply Morphology close`
-                        `Mor_Close_im = new Mat();`
-                        `Imgproc.morphologyEx(adpthr_image, Mor_Close_im, Imgproc.MORPH_CLOSE, kernel);`
+`// apply Morphology close`
+`Mor_Close_im = new Mat();`
+`Imgproc.morphologyEx(adpthr_image, Mor_Close_im, Imgproc.MORPH_CLOSE, kernel);`
 
 ####Obtaining Training Data   
 1. Preprocess the Image   
