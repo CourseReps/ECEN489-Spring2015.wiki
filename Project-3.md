@@ -67,15 +67,20 @@ Digit Recognition on android using OpenCV libraries involves training and testin
         `  tmp.convertTo(response,CvType.CV_32FC1); // Convert  to float`  
         `  CvKNearest knn = new CvKNearest();knn.train(trainData, response);`
 
-#### Storing Training Data
-  
-1. COnvert the MAT objects type to 8UC1 and store the MAT objects in BMP file
-2. Store those bmp files in the drawable folder of resources
-3. Read the training bmp files using decodefactory    
+#### Storing and Accessing Training Data
+  1. For Storing training data in bitmap file, first Convert 32FC1 trainData matrix type to 8UC1 and store it in BMP file using Utils.matToBitmap. For example, to store training samples  
+
+        `  Bitmap bmpOut1 = Bitmap.createBitmap(trainData.cols(), trainData.rows(), Bitmap.Config.ARGB_8888);`
+        ` trainData.convertTo(trainData,CvType.CV_8UC1);  Utils.matToBitmap(trainData, bmpOut1);`
+        `  File file = new File(path);    file.mkdirs();  File file = new File(path, "train.jpg");  OutputStream fout = null;`
+        `  try {  fout = new FileOutputStream(file);  BufferedOutputStream bos = new BufferedOutputStream(fout);  bmpOut1.compress(Bitmap.CompressFormat.JPEG, 100, bos); bos.flush();  bos.close();  bmpOut1.recycle();  } `
+        ` catch (FileNotFoundException e) { e.printStackTrace(); } catch (IOException e) {e.printStackTrace();}`
+                          
+2. For Accessing training data in BMP file,   
   
 #### Issues with OpenCV on Android
-1. No FileStorage class to write and read XMl files form Mat Objects  
-2. Edit the ASynchronousJavaHelper.class file in Opencv library to run the application on Android 5 versions
+1. No FileStorage class to write and read XML files from Mat Objects  
+2. Edit the ASynchronousJavaHelper.class file in OpenCV library to run the application on Android 5 versions
 
 ### Network Administration and Service Hosting
 The basic duties in Network Administration for this project are to provide a common Network API for server – client communication. The basic requirement is to provide secured HTTPS connection over TCP between server and client. 
