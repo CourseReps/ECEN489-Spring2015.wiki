@@ -17,7 +17,7 @@ Team Members:
 * Joshua Cano (Android App Structure and Integration)
 * Rong Liu (SSL Certificates)
 * Pranay Eedara (Android Opencv Integration)
-* Anudeep Tungala (Network Administrator and Service Host)
+* Anudeep Tungala (Network Administration and Service Hosting)
 
 ### Android Client CheckIn Using Digit Recognition  
   
