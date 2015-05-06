@@ -21,12 +21,28 @@ Team Members:
 
 ### Android Client CheckIn Using Digit Recognition  
   
-For CheckIn of the android client using ImageProcessing, digit recognition is preferred over image processing techniques as this can distinguish several CheckIn Locations. 
+For CheckIn of the android client using ImageProcessing, digit recognition is preferred over other image processing techniques as this can distinguish several CheckIn Locations. 
   
-Digit Recognition on android using OpenCV libraries involves training and testing of the selected classifier. In this project, the k-Nearest Neighbor(KNN) classifier is used. In training phase, the training data (i.e., Samples and their responses) for training the classifier is created and stored in a bitmap file and in testing phase, digits are extracted from the raw image and fed to the trained-KNN classifier in the appropriate format to get the recognised number. 
+Digit Recognition on android using OpenCV libraries involves training and testing of the selected classifier. In this project, the k-Nearest Neighbor(KNN) classifier is used. In training phase, the training data (i.e., Samples and their responses) for training the classifier is created and stored in a bitmap file and in testing phase, digits are extracted from the raw image and fed to the trained-KNN classifier in the appropriate format to get the recognised number. The implementation involves following steps  
+    
+#### Getting Binary Image of digits from Raw Data  
+1. Image Preprocessing  
+    (a) Get Binary Image of input image using either adaptive threshold or Simple Threshold or Inrange functions  
+        For example:   
+`Imgproc.adaptiveThreshold(inputimage, thresholded_image, maxValue, Imgproc.ADAPTIVE_THRESH_MEAN_C, Imgproc.THRESH_BINARY_INV, blockSize, meanOffset);`  
   
-  
-#### Obtaining Training Data   
+    (b) Remove noise and thicken the width of digits by performing the morphological closing followed by opening  
+        For example: To Perform Morphology close
+
+                       ` //get kernel`
+                        `org.opencv.core.Size kernelsize =new org.opencv.core.Size(7,7); // 7,7 is optimum (if less thin digits) (if more than 7, more dots)`
+                        `Mat kernel = Imgproc.getStructuringElement(Imgproc.MORPH_ELLIPSE, kernelsize);// these values doesn't depend on color`
+
+                        `// apply Morphology close`
+                        `Mor_Close_im = new Mat();`
+                        `Imgproc.morphologyEx(adpthr_image, Mor_Close_im, Imgproc.MORPH_CLOSE, kernel);`
+
+####Obtaining Training Data   
 1. Preprocess the Image   
 (a) Get Binary Image using Adaptive threshold  
 (b) Apply morphology closing followed by opening to remove the noise and thicken the width of numbers
