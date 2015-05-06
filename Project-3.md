@@ -120,6 +120,25 @@ Team Members:
 * Trevor Dennis
 * Nagaraj Janakiraman
 
+####Overview:
+The primary goal of the Security and Authentication team is to make sure that the connection between our Android Clients and Server is authenticated. The authentication is designed to have two steps. The first step is the authentication between Google and our Clients and the second step is the authentication between Clients and the Server. 
+
+####Step1: Google – Client Authentication:
+In the first step of the authentication process, the client is designed to use Google+ credentials to login to his/her Google account using OAuth 2.0 protocol. The GoogleApiClient libraries were used to setup this process. Once the connection between Client and Google is authenticated by Google, `onConnected()` method is reached where the second step of a authentication starts.
+
+####Step2: Client – Server Authentication:
+Once the user logs-in through Google+ sign-in procedure, the app gets access to his personal information. The username is extracted from this information on Google+ and a hashed password of the user is sent to the server as JSON wrapped messages over HTTPS. The Server is designed to compare the hashed password and username across the database and authenticates the connection by sending back a “Session-ID” to the client. Every time the client wants to send a request to the server, the Session-ID is also sent along with it. The server validates the Session-ID before processing the requests from Client. This makes the client – server connection authenticated to certain extent. Once the user logs out of the google+ account on the client, a logout message is sent to the server with a valid Session-ID. If the Session-ID is valid, the server then resets the Session-ID on the database and recreates a new one when login command is sent again.
+
+####Integration of Google+ sign-in features and Extracting Friends
+The first step in this process is to create a project in the Google Developer Console and generate OAuth 2.0 Client credentials. This process requires a `SHA1` key and a package name. Once the project is created, the app is ready to use Google APIs and send queries to Google. This app uses GoogleApiClient libraries to implement Google+ features. There are three important callback interfaces that were implemented in this application.
+
+* `ConnectionCallbacks`: This callback implements `onConnected()`method that is called when google authenticates the user. All the user information can be fetched inside this method using the Google Plus libraries.
+*  `OnConnectionFailedListener`: This interface implements `onConnectionFailed()` method that can be used to perform tasks that are to be done after the connection authentication fails.
+* `ResultCallback<LoadPeopleResult>` : This interface implements `onResult()` method where the information about the user’s friends can be extracted.
+
+A consent screen pops out when the user tries to login using Google+. This provides the user with the ability to give access to particular friend circles. The google+ People API has a method called `loadConnected()` that can extract friends list of the user who are using this app. This helps us to filter out all unwanted information regarding friends.
+
+
 ## Account Managment and Administration
 
 Team Members:
