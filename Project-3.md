@@ -25,11 +25,11 @@ For CheckIn of the android client using ImageProcessing, digit recognition is pr
   
 Digit Recognition on android using OpenCV libraries involves training and testing of the selected classifier. In this project, the k-Nearest Neighbor(KNN) classifier is used. In training phase, the training data (i.e., Samples and their responses) for training the classifier is created and stored in a bitmap file and in testing phase, digits are extracted from the raw image and fed to the trained-KNN classifier in the appropriate format to get the recognised number. The implementation involves following steps  
     
-#### Getting Binary Image of digits from Raw Data  
+#### Getting Binary Image of digits from Raw Image  
 1. Image Preprocessing  
     (a) Get Binary Image of input image using either adaptive threshold or Simple Threshold or Inrange functions  
         For example:   
-`Imgproc.adaptiveThreshold(inputimage, thresholded_image, maxValue, Imgproc.ADAPTIVE_THRESH_MEAN_C, Imgproc.THRESH_BINARY_INV, blockSize, meanOffset);`  
+         `Imgproc.adaptiveThreshold(inputimage, thresholded_image, maxValue, Imgproc.ADAPTIVE_THRESH_MEAN_C, Imgproc.THRESH_BINARY_INV, blockSize, meanOffset);`  
   
     (b) Remove noise and thicken the width of digits by performing the morphological closing followed by opening  
         For example: To Perform Morphology close
@@ -41,8 +41,29 @@ Digit Recognition on android using OpenCV libraries involves training and testin
         `// apply Morphology close`
         `Mor_Close_im = new Mat();`
         `Imgproc.morphologyEx(adpthr_image, Mor_Close_im, Imgproc.MORPH_CLOSE, kernel);`
+ (c) Find Contours of digits and filter the contours so that they point only to digits. Centroid of contours is used for filtering.
+        For example: To find Contours  
 
-####Obtaining Training Data   
+        ` List<MatOfPoint> contours = new ArrayList<MatOfPoint>();`
+        ` Mat hierarchy = new Mat();`
+        ` Imgproc.findContours(dilate_im, contours, hierarchy, Imgproc.RETR_EXTERNAL, Imgproc.CHAIN_APPROX_SIMPLE);`  
+(d)  Approximate contours to polygons and get bounding rectangle for each digit.
+        For example: To find Contours  
+
+        `  MatOfPoint2f approxCurve = new MatOfPoint2f();`
+        `  //Convert contours(i) from MatOfPoint to MatOfPoint2f`
+        `  MatOfPoint2f contour2f = new MatOfPoint2f( mContours.get(i).toArray() );`
+        `  //Processing on mMOP2f1 which is in type MatOfPoint2f`
+        `  double approxDistance = Imgproc.arcLength(contour2f, true)*0.03;//0.02`
+        `  Imgproc.approxPolyDP(contour2f, approxCurve, approxDistance, true);`  
+        `  //Convert back to MatOfPoint`
+        `  MatOfPoint points = new MatOfPoint( approxCurve.toArray() );`
+        `  // Get bounding rect of contour`
+        `  Rect rect = Imgproc.boundingRect(points);`
+       
+
+  
+####Creating Training Data   
 1. Preprocess the Image   
 (a) Get Binary Image using Adaptive threshold  
 (b) Apply morphology closing followed by opening to remove the noise and thicken the width of numbers
