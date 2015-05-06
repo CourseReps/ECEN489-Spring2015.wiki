@@ -64,16 +64,16 @@ Digit Recognition on android using OpenCV libraries involves training and testin
 
   
 ####Creating Training Data   
-1. Preprocess the Image   
-(a) Get Binary Image using Adaptive threshold  
-(b) Apply morphology closing followed by opening to remove the noise and thicken the width of numbers
-  
-2. Get binary image of digits   
-(c) Find Contours of the Connected objects  
-(d) Find the Bounding box of contours  
-(d) Filter the Bounding Boxes. So that they point only to digits  
-  
-3. Resize the digits to (50,50) and convert it into floating point and reshape it to (1,1) Matrix
+1. Resize the cropped digits to (50,50) and convert it into floating point (32FC1) and reshape it to (1,1) Matrix  
+
+        `  Mat trainData = new Mat(); Mat response_array = new Mat();`
+        `  img = Highgui.imread("path of training image"); img.convertTo(img, CvType.CV_32FC1); Size dsize = new Size(50, 50); Imgproc.resize(img, img, dsize);  img.convertTo(img, CvType.CV_32FC1);`
+        `  imgResized = img.reshape(1, 1);   trainData.push_back(imgResized);`
+        `  response_array.push_back(new Mat (1,1,CvType.CV_32FC1,new Scalar(i)));`
+        `  Mat response = new Mat(); Mat tmp; tmp=response_array.reshape(1,1); //make continuous  `
+        `  tmp.convertTo(response,CvType.CV_32FC1); // Convert  to float`  
+        `  CvKNearest knn = new CvKNearest();knn.train(trainData, response);`
+
 
 
 #### Storing Training Data
