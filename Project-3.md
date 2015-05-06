@@ -77,7 +77,13 @@ Digit Recognition on android using OpenCV libraries involves training and testin
         ` catch (FileNotFoundException e) { e.printStackTrace(); } catch (IOException e) {e.printStackTrace();}`
                           
 2. For Accessing training data in BMP file,   
-  
+
+        `  BitmapFactory.Options o = new BitmapFactory.Options(); o.inScaled = false;`
+        ` Bitmap blankBitmap = BitmapFactory.decodeResource(getResources(), R.drawable.train,o);`
+        `  int trainWidth = blankBitmap.getWidth(); int trainHeight = blankBitmap.getHeight(); Mat trainData2 = new Mat();`
+        `  Utils.bitmapToMat(blankBitmap,trainData2);  Mat trainData3 = new Mat(); `
+        ` Imgproc.cvtColor(trainData2,trainData2,Imgproc.COLOR_BGRA2GRAY); // 1. change the number of channels; trainData2.convertTo(trainData3,CvType.CV_32FC1);  CvKNearest knn2 = new CvKNearest();  knn2.train(trainData3, response3);`
+                            
 #### Issues with OpenCV on Android
 1. No FileStorage class to write and read XML files from Mat Objects  
 2. Edit the ASynchronousJavaHelper.class file in OpenCV library to run the application on Android 5 versions
