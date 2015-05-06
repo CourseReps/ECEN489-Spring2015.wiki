@@ -21,7 +21,10 @@ Team Members:
 
 ### Android Client CheckIn Using Digit Recognition  
   
-To do Digit Recognition on android using Opencv, the first step is to get the training data for training the classifier and the k-Nearest Neighbor(KNN) classifier is used for this project. Then for testing the classifier, extract digits from raw image and pass it through the classifier to recognise the number. 
+For CheckIn of the android client using ImageProcessing, digit recognition is preferred over image processing techniques as this can distinguish several CheckIn Locations. 
+  
+Digit Recognition on android using OpenCV libraries involves training and testing of the selected classifier. In this project, the k-Nearest Neighbor(KNN) classifier is used. In training phase, the training data (i.e., Samples and their responses) for training the classifier is created and stored in a bitmap file and in testing phase, digits are extracted from the raw image and fed to the trained-KNN classifier in the appropriate format to get the recognised number. 
+  
   
 #### Obtaining Training Data   
 1. Preprocess the Image   
