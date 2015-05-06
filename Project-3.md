@@ -50,19 +50,12 @@ Digit Recognition on android using OpenCV libraries involves training and testin
 (d)  Approximate contours to polygons and get bounding rectangle for each digit.
         For example: To find Contours  
 
-        `  MatOfPoint2f approxCurve = new MatOfPoint2f();`
-        `  //Convert contours(i) from MatOfPoint to MatOfPoint2f`
-        `  MatOfPoint2f contour2f = new MatOfPoint2f( mContours.get(i).toArray() );`
-        `  //Processing on mMOP2f1 which is in type MatOfPoint2f`
-        `  double approxDistance = Imgproc.arcLength(contour2f, true)*0.03;//0.02`
-        `  Imgproc.approxPolyDP(contour2f, approxCurve, approxDistance, true);`  
-        `  //Convert back to MatOfPoint`
-        `  MatOfPoint points = new MatOfPoint( approxCurve.toArray() );`
-        `  // Get bounding rect of contour`
-        `  Rect rect = Imgproc.boundingRect(points);`
+        `  MatOfPoint2f approxCurve = new MatOfPoint2f(); //Convert contours(i) from MatOfPoint to MatOfPoint2f;  MatOfPoint2f contour2f = new MatOfPoint2f( mContours.get(i).toArray() );`
+        
+        `  //Processing on mMOP2f1 which is in type MatOfPoint2f   double approxDistance = Imgproc.arcLength(contour2f, true)*0.03;//0.02;   Imgproc.approxPolyDP(contour2f, approxCurve, approxDistance, true);    //Convert back to MatOfPoint   MatOfPoint points = new MatOfPoint( approxCurve.toArray() );`
        
-
-  
+        `   // Get bounding rect of contour    Rect rect = Imgproc.boundingRect(points);`
+                
 ####Creating Training Data   
 1. Resize the cropped digits to (50,50) and convert it into floating point (32FC1) and reshape it to (1,1) Matrix  
 
@@ -73,8 +66,6 @@ Digit Recognition on android using OpenCV libraries involves training and testin
         `  Mat response = new Mat(); Mat tmp; tmp=response_array.reshape(1,1); //make continuous  `
         `  tmp.convertTo(response,CvType.CV_32FC1); // Convert  to float`  
         `  CvKNearest knn = new CvKNearest();knn.train(trainData, response);`
-
-
 
 #### Storing Training Data
   
