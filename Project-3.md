@@ -70,8 +70,9 @@ Log4j API is used to log the errors that can occur on hosted web service. These 
 #### Client side network API
 
 As already specified above, any programming platform developer can use our web services to develop their clients.
-Code for Java HTTPS Web Services client can be found here.
-Code for Android HTTPS Web Services client can be found here. 
+
+* Code for Java HTTPS Web Services client can be found [here](https://github.com/CourseReps/ECEN489-Spring2015/tree/master/Students/nranudeep1990/Project3/WebServiceClient).
+* Code for Android HTTPS Web Services client can be found [here](https://github.com/CourseReps/ECEN489-Spring2015/blob/master/Students/jacano23/GoogleSignIn/app/src/main/java/com/ecen489/slidermenu/WebServiceHttps.java). 
 
 #### Issues
 
